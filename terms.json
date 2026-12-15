@@ -1,0 +1,480 @@
+{
+  "name": "GEO 百科",
+  "source": "https://geoxuexi.net/glossary/",
+  "license": "CC BY-NC 4.0",
+  "updated": "2026-12-15",
+  "count": 29,
+  "domains": {
+    "geo": "GEO",
+    "seo": "SEO",
+    "search": "搜索引擎",
+    "ai": "AI 技术"
+  },
+  "levels": {
+    "intro": "入门",
+    "mid": "中级",
+    "adv": "高级"
+  },
+  "kinds": {
+    "sourced": "有出处",
+    "house": "无统一口径",
+    "jargon": "行业俗称"
+  },
+  "terms": [
+    {
+      "slug": "white-black-hat",
+      "name": "白帽与黑帽 GEO",
+      "aliases": [
+        "白帽 GEO",
+        "黑帽 GEO"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "白帽 GEO 用真实、可核实的信息让 AI 更容易找到和理解你；黑帽 GEO 用虚假内容、批量铺稿、伪造评价操纵 AI。2026 年的 GEO 团体标准明确划分了两者的边界。附对照表和自查清单。",
+      "url": "https://geoxuexi.net/glossary/white-black-hat/"
+    },
+    {
+      "slug": "guaranteed-results",
+      "name": "包效果",
+      "aliases": [
+        "包上榜",
+        "包推荐",
+        "保效果",
+        "按效果付费",
+        "无效退款",
+        "包首位"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "包效果是 GEO 服务商承诺“不达到某个结果就退款或续做”的销售说法，常见的有包上榜、包推荐、包首位。AI 的回答每次都可能不同，没有人能保证某个 AI 一定推荐你，这类承诺要看清它具体保的是什么。",
+      "url": "https://geoxuexi.net/glossary/guaranteed-results/"
+    },
+    {
+      "slug": "query-fan-out",
+      "name": "查询扇出",
+      "en": "query fan-out",
+      "aliases": [
+        "查询扩展",
+        "多路搜索",
+        "拆分问题"
+      ],
+      "domain": "search",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "查询扇出（query fan-out）指 AI 把一个问题拆成多个相关子问题，分别搜索后再汇总回答。Google 官方文档用这个词描述其 AI 概览和 AI 模式。它意味着你的内容可能因为回答了一个子问题而被引用。",
+      "url": "https://geoxuexi.net/glossary/query-fan-out/"
+    },
+    {
+      "slug": "baseline",
+      "name": "基线",
+      "en": "Baseline",
+      "aliases": [
+        "基准线",
+        "基准测试",
+        "初始数据"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "基线是开始优化之前，用固定的问题、固定的 AI、固定的轮数测出来的一组数字，之后每次复测都和它比。问题清单、AI、口径任何一项变了，都要重做基线。",
+      "url": "https://geoxuexi.net/glossary/baseline/"
+    },
+    {
+      "slug": "structured-data",
+      "name": "结构化数据",
+      "en": "Structured Data",
+      "aliases": [
+        "Schema",
+        "Schema 标记",
+        "JSON-LD",
+        "schema.org"
+      ],
+      "domain": "seo",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "结构化数据是放在网页代码里、用统一格式告诉机器“这一页是什么”的一段说明，词汇表来自 schema.org，Google 推荐用 JSON-LD 格式。它帮搜索引擎理解页面，对 GEO 有帮助，但优先级排在能被抓取、内容可信之后。",
+      "url": "https://geoxuexi.net/glossary/structured-data/"
+    },
+    {
+      "slug": "visibility",
+      "name": "可见度",
+      "en": "Visibility",
+      "aliases": [
+        "AI 可见度",
+        "AI 可见性",
+        "AI 能见度",
+        "品牌可见度"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "可见度指品牌或网页在 AI 回答里出现的程度，是 GEO 效果的总称。这个词出自 2024 年的 GEO 论文，论文说最有效的方法能把可见度最多提高约 40%。实际工作中它要拆成提及率、引用率等具体指标来算。",
+      "url": "https://geoxuexi.net/glossary/visibility/"
+    },
+    {
+      "slug": "web-search",
+      "name": "联网搜索",
+      "aliases": [
+        "联网模式",
+        "联网功能",
+        "搜索增强"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "联网搜索是 AI 在回答之前先上网查资料的功能。查不查通常由模型自己判断，常识性问题常常不查。AI 只有联网时才可能引用你的网页，所以它是 GEO 起作用的前提。",
+      "url": "https://geoxuexi.net/glossary/web-search/"
+    },
+    {
+      "slug": "query-types",
+      "name": "品牌词、品类词、需求词",
+      "aliases": [
+        "品牌词",
+        "品类词",
+        "需求词",
+        "场景词",
+        "通用词",
+        "行业词"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "品牌词是点名某个品牌的问法，品类词是问某一类商品或服务的问法，需求词是只描述场景或痛点的问法。这是从搜索营销沿用过来的行业俗称，GEO 里用来给问题分类。",
+      "url": "https://geoxuexi.net/glossary/query-types/"
+    },
+    {
+      "slug": "generative-engine",
+      "name": "生成式引擎",
+      "en": "Generative Engine",
+      "aliases": [
+        "GE",
+        "AI 搜索引擎"
+      ],
+      "domain": "geo",
+      "category": "基础概念",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "生成式引擎是先搜集资料、再用大模型把多个来源总结成一个回答的系统，联网时的豆包、DeepSeek 都属于这一类。这个词出自 2024 年的 GEO 论文，GEO 里的“引擎”指的就是它。",
+      "url": "https://geoxuexi.net/glossary/generative-engine/"
+    },
+    {
+      "slug": "accuracy-rate",
+      "name": "说法准确率",
+      "aliases": [
+        "事实准确率",
+        "信息准确率",
+        "品牌事实准确率"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "说法准确率是 AI 提到你的回答里，关于你的信息完全正确的比例。行业里没有统一算法。GEO学习网把说法分成全部正确、细节错误、严重错误三级，只有全部正确才计入分子。",
+      "url": "https://geoxuexi.net/glossary/accuracy-rate/"
+    },
+    {
+      "slug": "mention-share",
+      "name": "提及份额与引用份额",
+      "en": "Share of Voice",
+      "aliases": [
+        "提及份额",
+        "引用份额",
+        "AI 声量份额",
+        "SoV",
+        "声量占比"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "提及份额是你被提到的次数占你和同行被提到总次数的比例，引用份额是你的网站被引用的次数占同一范围内全部引用次数的比例。行业里没有统一算法，关键是先固定和谁比、比哪些问题。",
+      "url": "https://geoxuexi.net/glossary/mention-share/"
+    },
+    {
+      "slug": "citation-rate",
+      "name": "提及率与引用率",
+      "aliases": [
+        "品牌提及率",
+        "引用率"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "提及率 = AI 回答里提到你的比例；引用率 = AI 回答里引用了你网页的比例。两个指标都要按引擎分开算、多轮测试取平均。附计算方法和本站的实测例子。",
+      "url": "https://geoxuexi.net/glossary/citation-rate/"
+    },
+    {
+      "slug": "recommendation-rate",
+      "name": "推荐率与首推率",
+      "aliases": [
+        "推荐率",
+        "首推率",
+        "首位推荐率",
+        "AI 推荐率",
+        "Top 1"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "推荐率是推荐类问题的回答里推荐了你的比例，首推率是把你排在第一位的比例。行业里没有统一算法。GEO学习网的算法：只统计不带品牌名的推荐类问题，按 AI 分开算，分母是有效回答数。",
+      "url": "https://geoxuexi.net/glossary/recommendation-rate/"
+    },
+    {
+      "slug": "question-list",
+      "name": "问题清单",
+      "en": "Prompt Set",
+      "aliases": [
+        "题库",
+        "提示词库",
+        "Prompt 集",
+        "测试问题集",
+        "监测词"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "问题清单是一组固定的、贴近客户真实问法的问题，用来反复向 AI 提问并统计结果。行业里也叫题库、提示词库、Prompt 集。GEO学习网建议 20 个左右，其中不带品牌名的推荐和场景类问题占一半以上。",
+      "url": "https://geoxuexi.net/glossary/question-list/"
+    },
+    {
+      "slug": "source",
+      "name": "信源",
+      "en": "Source",
+      "aliases": [
+        "信息源",
+        "引用来源",
+        "信源平台",
+        "信源站"
+      ],
+      "domain": "geo",
+      "category": "基础概念",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "信源是 AI 回答时用作依据的信息来源，通常是回答下方列出的网页和它们所在的平台。国内团体标准 T/CAPT 026—2026 把信源的可信度分成 A、B、C、D 四级。做 GEO 的核心，是成为或进入 AI 常用的信源。",
+      "url": "https://geoxuexi.net/glossary/source/"
+    },
+    {
+      "slug": "data-poisoning",
+      "name": "语料投毒",
+      "en": "data poisoning",
+      "aliases": [
+        "数据投毒"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "语料投毒指故意向网上投放虚假或误导性内容，让 AI 抓取后在回答中复述。2026 年 3·15 晚会曝光了用 GEO 软件虚构产品并被 AI 推荐的案例，监管随后把 AI 数据投毒列为整治重点。",
+      "url": "https://geoxuexi.net/glossary/data-poisoning/"
+    },
+    {
+      "slug": "rerank",
+      "name": "重排",
+      "en": "Rerank",
+      "aliases": [
+        "重排序",
+        "二次排序",
+        "rerank"
+      ],
+      "domain": "search",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "重排是 AI 搜到一批网页后，按与问题的相关程度重新排序、只留下前几名的步骤。排在门槛之外的网页不会被模型读到。研究发现约 5.8% 的目标网页在这一步从第 10 名掉到第 11 名。",
+      "url": "https://geoxuexi.net/glossary/rerank/"
+    },
+    {
+      "slug": "crawl-and-index",
+      "name": "抓取与收录",
+      "en": "Crawling & Indexing",
+      "aliases": [
+        "爬取",
+        "索引",
+        "收录量"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "抓取是搜索引擎的爬虫下载你的网页，收录是它分析网页后存进索引库。Google 把搜索分成抓取、索引、呈现三个阶段，并说明不是每个网页都能通过每个阶段。没被收录的网页，联网的 AI 通常也搜不到。",
+      "url": "https://geoxuexi.net/glossary/crawl-and-index/"
+    },
+    {
+      "slug": "aeo",
+      "name": "AEO 等相近说法",
+      "en": "Answer Engine Optimization",
+      "aliases": [
+        "答案引擎优化",
+        "LLMO",
+        "AI SEO"
+      ],
+      "domain": "geo",
+      "category": "基础概念",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "AEO（答案引擎优化）、GEO（生成式引擎优化）、LLMO（大模型优化）、AI SEO 说的基本是同一件事：让内容出现在 AI 的回答里。区别主要在叫法的来源和使用地区。国内最常用的是 GEO。",
+      "url": "https://geoxuexi.net/glossary/aeo/"
+    },
+    {
+      "slug": "ai-hallucination",
+      "name": "AI 幻觉",
+      "en": "Hallucination",
+      "aliases": [
+        "大模型幻觉",
+        "AI 编造",
+        "一本正经地胡说"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "AI 幻觉指大模型生成了看似合理、实际没有依据或与事实不符的内容。研究把它分成两类：与事实不符的事实性幻觉，和偏离所给资料的忠实性幻觉。对品牌来说，它表现为 AI 说错你的地址、价格或经历。",
+      "url": "https://geoxuexi.net/glossary/ai-hallucination/"
+    },
+    {
+      "slug": "ai-crawler",
+      "name": "AI 爬虫与 UA",
+      "en": "AI Crawler / User-Agent",
+      "aliases": [
+        "爬虫",
+        "蜘蛛",
+        "UA",
+        "User-Agent",
+        "Bytespider"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "AI 爬虫是 AI 公司和搜索引擎用来自动抓取网页的程序，UA（User-Agent）是它访问时报上的名字，比如字节跳动的 Bytespider、百度的 Baiduspider。网站靠 UA 识别爬虫，决定放行还是拦截。",
+      "url": "https://geoxuexi.net/glossary/ai-crawler/"
+    },
+    {
+      "slug": "e-e-a-t",
+      "name": "E-E-A-T",
+      "en": "Experience, Expertise, Authoritativeness, Trustworthiness",
+      "aliases": [
+        "EEAT",
+        "E-A-T",
+        "经验、专业、权威、可信"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "E-E-A-T 是经验、专业、权威、可信四个英文词的缩写，是 Google 用来描述优质内容特征的框架。Google 说明它本身不是具体的排名因素。GEO 行业常借用它来讲什么样的内容更可能被 AI 采信。",
+      "url": "https://geoxuexi.net/glossary/e-e-a-t/"
+    },
+    {
+      "slug": "standards",
+      "name": "GEO 标准导读",
+      "aliases": [
+        "GEO 团体标准"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "2026 年国内先后出现四套 GEO 相关标准：中国信通院的服务可信要求、新华系的可信传播规范、中国商务广告协会的五项标准、中国广告协会的三项标准。本文对比它们的发布方、时间、内容和适用对象，并给出原文获取方式。",
+      "url": "https://geoxuexi.net/glossary/standards/"
+    },
+    {
+      "slug": "geo",
+      "name": "GEO 缩写",
+      "en": "Generative Engine Optimization",
+      "aliases": [
+        "生成式引擎优化",
+        "GEO 优化"
+      ],
+      "domain": "geo",
+      "category": "基础概念",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "在营销和 AI 搜索领域，GEO 是 Generative Engine Optimization（生成式引擎优化）的缩写。但 GEO 在地理、生物信息等领域另有含义，连 AI 都会搞混。本文说明来源、全称和区分方法。",
+      "url": "https://geoxuexi.net/glossary/geo/"
+    },
+    {
+      "slug": "grounding",
+      "name": "Grounding",
+      "aliases": [
+        "接地",
+        "依据",
+        "用资料支撑答案"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "Grounding 指让大模型的回答以检索到的资料为依据，并能标出来源。Google 用这个词称呼 Gemini 的联网搜索功能。中文没有统一译名，常见的说法有“接地”“依据”“用资料支撑答案”。",
+      "url": "https://geoxuexi.net/glossary/grounding/"
+    },
+    {
+      "slug": "llms-txt",
+      "name": "llms.txt",
+      "domain": "geo",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "llms.txt 是 2024 年 9 月由 Jeremy Howard 提出的提案：在网站根目录放一份给大模型看的 Markdown 导读。它主要被海外开发者文档网站采用；目前没有公开信息表明豆包、DeepSeek 会读取它。",
+      "url": "https://geoxuexi.net/glossary/llms-txt/"
+    },
+    {
+      "slug": "rag",
+      "name": "RAG",
+      "en": "Retrieval-Augmented Generation",
+      "aliases": [
+        "检索增强生成"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "RAG（检索增强生成）是先检索资料、再让大模型据此生成回答的技术。联网的豆包、DeepSeek 回答问题时用的就是这类方法。理解 RAG，就理解了 GEO 能在哪些环节起作用。",
+      "url": "https://geoxuexi.net/glossary/rag/"
+    },
+    {
+      "slug": "robots-txt",
+      "name": "robots.txt",
+      "aliases": [
+        "爬虫协议",
+        "机器人协议",
+        "Robots Exclusion Protocol"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "robots.txt 是放在网站根目录的一个文本文件，按爬虫的名字写明哪些网址可以抓、哪些不可以。它在 2022 年成为 IETF 的正式标准 RFC 9309。它是一份请求，不能真正阻止访问。",
+      "url": "https://geoxuexi.net/glossary/robots-txt/"
+    },
+    {
+      "slug": "sitemap",
+      "name": "sitemap",
+      "en": "Sitemap",
+      "aliases": [
+        "网站地图",
+        "站点地图",
+        "sitemap.xml"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "sitemap（网站地图）是一个列出网站全部重要网址的文件，通常是 sitemap.xml，用来帮搜索引擎发现页面。按 sitemaps.org 的规定，单个文件最多 5 万个网址、不超过 50MB。",
+      "url": "https://geoxuexi.net/glossary/sitemap/"
+    }
+  ]
+}
