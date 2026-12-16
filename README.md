@@ -4,8 +4,8 @@
 
 **GEO（生成式引擎优化）中文术语词典：每个词一句话讲清楚，并标明出处**
 
-[![词条](https://img.shields.io/badge/词条-29-2563eb)](https://geoxuexi.net/glossary/)
-[![更新](https://img.shields.io/badge/更新-2026--12--15-16a34a)](https://geoxuexi.net/glossary/)
+[![词条](https://img.shields.io/badge/词条-49-2563eb)](https://geoxuexi.net/glossary/)
+[![更新](https://img.shields.io/badge/更新-2026--12--16-16a34a)](https://geoxuexi.net/glossary/)
 [![目标](https://img.shields.io/badge/目标-300_个-f59e0b)](#这是什么)
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-64748b)](LICENSE)
 [![网站](https://img.shields.io/badge/网站-geoxuexi.net-0ea5e9)](https://geoxuexi.net/)
@@ -16,7 +16,7 @@
 
 ## 这是什么
 
-GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 29 个词条，目标 300 个，每天更新。
+GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 49 个词条，目标 300 个，每天更新。
 
 本仓库只放**词条名、一句话定义和链接**。完整的解释（例子、和 GEO 有什么关系、容易混淆的地方、参考来源）在 [GEO学习网](https://geoxuexi.net/glossary/) 的词条页，点词条名就能打开。
 
@@ -30,15 +30,15 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 
 ## 目录
 
-- [基础概念](#基础概念)（4）
-- [AI 怎么回答](#ai-怎么回答)（6）
+- [基础概念](#基础概念)（6）
+- [AI 怎么回答](#ai-怎么回答)（7）
 - [网站技术](#网站技术)（6）
-- [内容与渠道](#内容与渠道)（1）
-- [指标与测量](#指标与测量)（7）
-- [行业与黑话](#行业与黑话)（2）
-- [合规](#合规)（3）
+- [内容与渠道](#内容与渠道)（3）
+- [指标与测量](#指标与测量)（15）
+- [行业与黑话](#行业与黑话)（7）
+- [合规](#合规)（5）
 
-按领域：GEO 17 · SEO 2 · 搜索引擎 6 · AI 技术 4
+按领域：GEO 37 · SEO 2 · 搜索引擎 6 · AI 技术 4
 
 ## 基础概念
 
@@ -46,7 +46,9 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 |---|---|---|---|---|
 | [**生成式引擎**](https://geoxuexi.net/glossary/generative-engine/) | Generative Engine、GE、AI 搜索引擎 | 生成式引擎是先搜集资料、再用大模型把多个来源总结成一个回答的系统，联网时的豆包、DeepSeek 都属于这一类。 | 入门 | 有出处 |
 | [**信源**](https://geoxuexi.net/glossary/source/) | Source、信息源、引用来源 | 信源是 AI 回答时用作依据的信息来源，通常是回答下方列出的网页和它们所在的平台。 | 入门 | 有出处 |
+| [**知识型问题与推荐型问题**](https://geoxuexi.net/glossary/question-kinds/) | Informational vs. Recommendation Prompts、知识型问题、推荐型问题 | 知识型问题是想弄懂一件事的问题，比如“猫呕吐怎么办”；推荐型问题是想让 AI 帮忙挑选的问题，比如“哪家宠物医院好”。 | 入门 | 无统一口径 |
 | [**AEO 等相近说法**](https://geoxuexi.net/glossary/aeo/) | Answer Engine Optimization、答案引擎优化、LLMO | AEO（答案引擎优化）、GEO（生成式引擎优化）、LLMO（大模型优化）、AI SEO 说的基本是同一件事：让内容出现在 AI 的回答里。 | 入门 | 行业俗称 |
+| [**AI 搜索与答案引擎**](https://geoxuexi.net/glossary/ai-search/) | AI Search / Answer Engine、AI 搜索、答案引擎 | AI 搜索是由大模型先上网查资料、再把多个网页的内容写成一段回答并附上来源的搜索方式。 | 入门 | 有出处 |
 | [**GEO 缩写**](https://geoxuexi.net/glossary/geo/) | Generative Engine Optimization、生成式引擎优化、GEO 优化 | 在营销和 AI 搜索领域，GEO 是 Generative Engine Optimization（生成式引擎优化）的缩写。 | 入门 | 有出处 |
 
 ## AI 怎么回答
@@ -55,6 +57,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 |---|---|---|---|---|
 | [**查询扇出**](https://geoxuexi.net/glossary/query-fan-out/) | query fan-out、查询扩展、多路搜索 | 查询扇出（query fan-out）指 AI 把一个问题拆成多个相关子问题，分别搜索后再汇总回答。 | 入门 | 有出处 |
 | [**联网搜索**](https://geoxuexi.net/glossary/web-search/) | 联网模式、联网功能 | 联网搜索是 AI 在回答之前先上网查资料的功能。 | 入门 | 有出处 |
+| [**搜索层与回答层**](https://geoxuexi.net/glossary/search-vs-answer-layer/) | Search Layer vs. Answer Layer、搜索层、回答层 | 搜索层是 AI 联网时去搜索、拿回一批候选网页的那一步，回答层是模型读完这些网页、写出回答并标出引用的那一步。 | 中级 | 无统一口径 |
 | [**重排**](https://geoxuexi.net/glossary/rerank/) | Rerank、重排序、二次排序 | 重排是 AI 搜到一批网页后，按与问题的相关程度重新排序、只留下前几名的步骤。 | 中级 | 有出处 |
 | [**AI 幻觉**](https://geoxuexi.net/glossary/ai-hallucination/) | Hallucination、大模型幻觉、AI 编造 | AI 幻觉指大模型生成了看似合理、实际没有依据或与事实不符的内容。 | 入门 | 有出处 |
 | [**Grounding**](https://geoxuexi.net/glossary/grounding/) | 接地、依据 | Grounding 指让大模型的回答以检索到的资料为依据，并能标出来源。 | 中级 | 有出处 |
@@ -75,33 +78,50 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 
 | 词条 | 英文 / 别名 | 一句话定义 | 级别 | 出处 |
 |---|---|---|---|---|
+| [**高权重平台**](https://geoxuexi.net/glossary/high-authority-platform/) | 高权重平台、高权重站点 | 高权重平台是 GEO 行业对“内容更容易被 AI 引用的网站”的俗称，没有权威定义，各家 AI 也没有公布过这样的名单。 | 入门 | 行业俗称 |
+| [**软文与发稿**](https://geoxuexi.net/glossary/paid-placement/) | 软文、发稿 | 软文是写得像普通文章的推广稿，发稿是付费把稿件发布到媒体网站和内容平台上。 | 入门 | 行业俗称 |
 | [**E-E-A-T**](https://geoxuexi.net/glossary/e-e-a-t/) | Experience, Expertise, Authoritativeness, Trustworthiness、EEAT、E-A-T | E-E-A-T 是经验、专业、权威、可信四个英文词的缩写，是 Google 用来描述优质内容特征的框架。 | 入门 | 有出处 |
 
 ## 指标与测量
 
 | 词条 | 英文 / 别名 | 一句话定义 | 级别 | 出处 |
 |---|---|---|---|---|
+| [**多轮测试与回答波动**](https://geoxuexi.net/glossary/multi-round-testing/) | Multi-round Testing、多轮测试、回答波动 | 回答波动指同一个问题、同一个 AI、同样的设置，隔一段时间再问，回答和引用的网页都会变。 | 入门 | 无统一口径 |
+| [**归因**](https://geoxuexi.net/glossary/attribution/) | Attribution、效果归因、来源归因 | 归因是判断一个客户、一笔订单是由哪个渠道带来的。 | 中级 | 无统一口径 |
 | [**基线**](https://geoxuexi.net/glossary/baseline/) | Baseline、基准线、基准测试 | 基线是开始优化之前，用固定的问题、固定的 AI、固定的轮数测出来的一组数字，之后每次复测都和它比。 | 入门 | 无统一口径 |
+| [**竞品对比**](https://geoxuexi.net/glossary/competitor-comparison/) | Competitor Comparison、竞品分析、同行对比 | 竞品对比是在 GEO 测量里，用同一份问题清单同时记录你和选定同行的表现，并专门测“A 和 B 哪个好”这类对比问题。 | 中级 | 无统一口径 |
 | [**可见度**](https://geoxuexi.net/glossary/visibility/) | Visibility、AI 可见度、AI 可见性 | 可见度指品牌或网页在 AI 回答里出现的程度，是 GEO 效果的总称。 | 入门 | 有出处 |
+| [**品牌问题与非品牌问题**](https://geoxuexi.net/glossary/branded-vs-unbranded/) | Branded vs. Unbranded Prompts、品牌问题、非品牌问题 | 品牌问题是问法里带着你的品牌名的问题，非品牌问题是不带品牌名、只说品类或需求的问题。 | 入门 | 无统一口径 |
+| [**平均排名与 Top 3**](https://geoxuexi.net/glossary/average-rank/) | Average Position / Top 3、平均排名、平均位置 | 平均排名是 AI 在推荐名单里把你排在第几位的平均值，Top 3 率是把你排进前三位的回答所占的比例。 | 中级 | 无统一口径 |
+| [**情感倾向**](https://geoxuexi.net/glossary/sentiment/) | Sentiment、情感分析、情感得分 | 情感倾向是 AI 提到你的回答里，对你的态度是正面、中性还是负面。 | 中级 | 无统一口径 |
 | [**说法准确率**](https://geoxuexi.net/glossary/accuracy-rate/) | 事实准确率、信息准确率 | 说法准确率是 AI 提到你的回答里，关于你的信息完全正确的比例。 | 入门 | 无统一口径 |
 | [**提及份额与引用份额**](https://geoxuexi.net/glossary/mention-share/) | Share of Voice、提及份额、引用份额 | 提及份额是你被提到的次数占你和同行被提到总次数的比例，引用份额是你的网站被引用的次数占同一范围内全部引用次数的比例。 | 中级 | 无统一口径 |
 | [**提及率与引用率**](https://geoxuexi.net/glossary/citation-rate/) | 品牌提及率、引用率 | 提及率 = AI 回答里提到你的比例；引用率 = AI 回答里引用了你网页的比例。 | 入门 | 无统一口径 |
 | [**推荐率与首推率**](https://geoxuexi.net/glossary/recommendation-rate/) | 推荐率、首推率 | 推荐率是推荐类问题的回答里推荐了你的比例，首推率是把你排在第一位的比例。 | 入门 | 无统一口径 |
 | [**问题清单**](https://geoxuexi.net/glossary/question-list/) | Prompt Set、题库、提示词库 | 问题清单是一组固定的、贴近客户真实问法的问题，用来反复向 AI 提问并统计结果。 | 入门 | 行业俗称 |
+| [**引用位置**](https://geoxuexi.net/glossary/citation-position/) | Citation Position、引用位置、出现位置 | 引用位置是你的品牌或网页出现在 AI 回答里的先后位置。 | 中级 | 无统一口径 |
+| [**有效回答**](https://geoxuexi.net/glossary/valid-answer/) | Valid Answer、有效回答数、有效样本 | 有效回答是 AI 正常给出、可以用来统计的回答，是提及率、引用率、推荐率等指标的分母。 | 中级 | 无统一口径 |
 
 ## 行业与黑话
 
 | 词条 | 英文 / 别名 | 一句话定义 | 级别 | 出处 |
 |---|---|---|---|---|
+| [**“AI 排名”**](https://geoxuexi.net/glossary/ai-ranking/) | AI 排名、AI 搜索排名 | “AI 排名”是把品牌在 AI 推荐名单里出现的先后位置叫作排名的行业俗称，没有权威定义。 | 入门 | 行业俗称 |
+| [**按词收费**](https://geoxuexi.net/glossary/keyword-package/) | 按词收费、按关键词收费 | 按词收费是 GEO 服务商按客户指定的关键词或问题的数量来报价的做法，行业俗称，没有权威定义。 | 入门 | 行业俗称 |
 | [**包效果**](https://geoxuexi.net/glossary/guaranteed-results/) | 包上榜、包推荐 | 包效果是 GEO 服务商承诺“不达到某个结果就退款或续做”的销售说法，常见的有包上榜、包推荐、包首位。 | 入门 | 行业俗称 |
 | [**品牌词、品类词、需求词**](https://geoxuexi.net/glossary/query-types/) | 品牌词、品类词 | 品牌词是点名某个品牌的问法，品类词是问某一类商品或服务的问法，需求词是只描述场景或痛点的问法。 | 入门 | 行业俗称 |
+| [**GEO 服务商与代运营**](https://geoxuexi.net/glossary/geo-provider/) | GEO Service Provider、GEO 服务商、GEO 代运营 | GEO 服务商是替品牌做生成式引擎优化的公司，代运营是其中按月或按年打包代做的合作方式。 | 入门 | 行业俗称 |
+| [**GEO 监测工具**](https://geoxuexi.net/glossary/geo-monitoring-tool/) | GEO Monitoring Tool、GEO 监测工具、GEO 监测平台 | GEO 监测工具是替你定期向多个 AI 提问、记录回答和引用、算出提及率等指标的软件，行业里也叫 AI 可见度监测平台。 | 入门 | 行业俗称 |
+| [**GEO 优化师**](https://geoxuexi.net/glossary/geo-optimizer/) | GEO Specialist、GEO 运营、AI 搜索优化师 | GEO 优化师是负责让品牌的真实信息更容易被 AI 找到、正确理解和引用的岗位。 | 入门 | 行业俗称 |
 
 ## 合规
 
 | 词条 | 英文 / 别名 | 一句话定义 | 级别 | 出处 |
 |---|---|---|---|---|
 | [**白帽与黑帽 GEO**](https://geoxuexi.net/glossary/white-black-hat/) | 白帽 GEO、黑帽 GEO | 白帽 GEO 用真实、可核实的信息让 AI 更容易找到和理解你；黑帽 GEO 用虚假内容、批量铺稿、伪造评价操纵 AI。 | 入门 | 有出处 |
+| [**广告标识**](https://geoxuexi.net/glossary/ad-disclosure/) | Ad Disclosure、广告标注、标明广告 | 广告标识是在付费推广的内容上显著标明“广告”二字，让读者能认出它是广告。 | 入门 | 有出处 |
 | [**语料投毒**](https://geoxuexi.net/glossary/data-poisoning/) | data poisoning、数据投毒 | 语料投毒指故意向网上投放虚假或误导性内容，让 AI 抓取后在回答中复述。 | 入门 | 有出处 |
+| [**AI 生成内容标识**](https://geoxuexi.net/glossary/ai-content-label/) | AI-Generated Content Labeling、AI 标识、AIGC 标识 | AI 生成内容标识是给人工智能生成的文字、图片、音频、视频加上的标记，分为用户看得见的显式标识和写在文件数据里的隐式标识。 | 入门 | 有出处 |
 | [**GEO 标准导读**](https://geoxuexi.net/glossary/standards/) | GEO 团体标准 | 2026 年国内先后出现四套 GEO 相关标准：中国信通院的服务可信要求、新华系的可信传播规范、中国商务广告协会的五项标准、中国广告协会的三项标准。 | 中级 | 有出处 |
 
 ## 数据文件
