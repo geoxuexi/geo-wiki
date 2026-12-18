@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-17",
-  "count": 69,
+  "updated": "2026-12-18",
+  "count": 89,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -209,6 +209,24 @@
       "url": "https://geoxuexi.net/glossary/high-authority-platform/"
     },
     {
+      "slug": "keyword-stuffing",
+      "name": "关键词堆砌",
+      "en": "Keyword Stuffing",
+      "aliases": [
+        "堆砌关键词",
+        "关键词堆积",
+        "堆词",
+        "Keyword Stuffing",
+        "关键词密度"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "关键词堆砌是在网页里反复塞入关键词或数字，企图操纵搜索排名的做法。Google 的垃圾内容政策把它列为违规行为。在 AI 回答里它同样无效：GEO 论文的实验中，堆砌关键词让内容的可见度下降了约 8%。",
+      "url": "https://geoxuexi.net/glossary/keyword-stuffing/"
+    },
+    {
       "slug": "ad-disclosure",
       "name": "广告标识",
       "en": "Ad Disclosure",
@@ -379,6 +397,26 @@
       "url": "https://geoxuexi.net/glossary/citability/"
     },
     {
+      "slug": "dark-traffic-utm",
+      "name": "来源不明流量与 UTM",
+      "en": "Dark Traffic & UTM",
+      "aliases": [
+        "暗流量",
+        "直接访问",
+        "Direct",
+        "UTM",
+        "UTM 参数",
+        "来源标记",
+        "带参数链接"
+      ],
+      "domain": "seo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "来源不明流量是统计工具认不出从哪里来的访问，通常被记成“直接访问”，行业里俗称暗流量。UTM 是加在网址末尾的一组参数，用来写明这次访问的来源、媒介和活动，Google Analytics 等统计工具都能识别。在自己发布的链接上加 UTM，可以减少一部分来源不明的访问。",
+      "url": "https://geoxuexi.net/glossary/dark-traffic-utm/"
+    },
+    {
       "slug": "web-search",
       "name": "联网搜索",
       "aliases": [
@@ -392,6 +430,40 @@
       "kind": "sourced",
       "definition": "联网搜索是 AI 在回答之前先上网查资料的功能。查不查通常由模型自己判断，常识性问题常常不查。AI 只有联网时才可能引用你的网页，所以它是 GEO 起作用的前提。",
       "url": "https://geoxuexi.net/glossary/web-search/"
+    },
+    {
+      "slug": "zero-click",
+      "name": "零点击",
+      "en": "Zero-click",
+      "aliases": [
+        "零点击搜索",
+        "Zero-click Search",
+        "无点击搜索",
+        "搜而不点"
+      ],
+      "domain": "search",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "零点击是用户搜索或提问之后，没有点开任何结果链接就结束了。SparkToro 2024 年的研究估计，美国约 58.5% 的 Google 搜索以零点击结束。皮尤研究中心 2025 年的数据显示，结果页出现 AI 摘要时，用户点击普通搜索结果的比例从 15% 降到 8%。",
+      "url": "https://geoxuexi.net/glossary/zero-click/"
+    },
+    {
+      "slug": "content-decay",
+      "name": "内容衰减",
+      "en": "Content Decay",
+      "aliases": [
+        "内容衰退",
+        "流量衰减",
+        "内容老化",
+        "Content Decay"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "内容衰减是一个页面发布一段时间后，搜索流量和排名逐渐下滑的现象。这是 SEO 行业的俗称，没有权威定义。常见原因有四个：内容变旧、同行写出了更好的、用户想要的东西变了、自己的页面互相抢位置。在 AI 回答里，一个页面也会从被引用变成不被引用。",
+      "url": "https://geoxuexi.net/glossary/content-decay/"
     },
     {
       "slug": "content-freshness",
@@ -501,6 +573,43 @@
       "url": "https://geoxuexi.net/glossary/sentiment/"
     },
     {
+      "slug": "deduplication",
+      "name": "去重",
+      "en": "Deduplication",
+      "aliases": [
+        "内容去重",
+        "重复内容",
+        "排重",
+        "消重",
+        "Duplicate Content"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "去重是搜索引擎把内容相同或高度相似的网页合并，只展示其中最相关的一个。Google 的排名系统指南把它列为一套独立的系统。大模型整理训练数据时也要去重。同一篇稿子发到几十个网站，在搜索结果和 AI 回答里通常只算一份。",
+      "url": "https://geoxuexi.net/glossary/deduplication/"
+    },
+    {
+      "slug": "authority-signals",
+      "name": "权威性信号",
+      "en": "Authority Signals",
+      "aliases": [
+        "权威信号",
+        "信任信号",
+        "可信度信号",
+        "Authority Signals",
+        "Trust Signals",
+        "站外权威信号"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "权威性信号是搜索引擎和 AI 用来推断一个网站或一篇内容是否可信的各种线索，比如有没有其他知名网站链接或提到它。这是行业俗称，没有一份官方清单。Google 公开说明，它的系统会寻找能体现专业性、权威性和可信度的信号，其中一项是其他知名网站是否链接或引用这篇内容。",
+      "url": "https://geoxuexi.net/glossary/authority-signals/"
+    },
+    {
       "slug": "paid-placement",
       "name": "软文与发稿",
       "aliases": [
@@ -520,6 +629,23 @@
       "url": "https://geoxuexi.net/glossary/paid-placement/"
     },
     {
+      "slug": "product-card",
+      "name": "商品卡与出卡率",
+      "aliases": [
+        "出卡",
+        "出卡率",
+        "商品卡片",
+        "直播间卡",
+        "转化卡"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "商品卡是 AI 回答里插入的可点击卡片，上面是一件商品或一个直播间，点进去就到了电商平台；出卡率是一批回答里出现了自家商品卡的比例。两个词都是行业俗称，没有权威定义，分母怎么取各家不一样。出不出卡由 AI 产品和电商平台决定，平台没有公布规则。",
+      "url": "https://geoxuexi.net/glossary/product-card/"
+    },
+    {
       "slug": "generative-engine",
       "name": "生成式引擎",
       "en": "Generative Engine",
@@ -533,6 +659,24 @@
       "kind": "sourced",
       "definition": "生成式引擎是先搜集资料、再用大模型把多个来源总结成一个回答的系统，联网时的豆包、DeepSeek 都属于这一类。这个词出自 2024 年的 GEO 论文，GEO 里的“引擎”指的就是它。",
       "url": "https://geoxuexi.net/glossary/generative-engine/"
+    },
+    {
+      "slug": "query-freshness",
+      "name": "时效性",
+      "en": "Query Freshness",
+      "aliases": [
+        "查询时效性",
+        "时效性需求",
+        "QDF",
+        "Query Deserves Freshness",
+        "新鲜度需求"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "时效性是搜索引擎对一个查询需不需要新内容的判断：新闻、价格、赛事这类问题优先展示新近的网页，定义、原理这类问题则不必。Google 把这类系统叫“查询值得新鲜度”（query deserves freshness）。AI 联网回答先靠搜索取回网页，所以同样受它影响。",
+      "url": "https://geoxuexi.net/glossary/query-freshness/"
     },
     {
       "slug": "accuracy-rate",
@@ -569,6 +713,25 @@
       "url": "https://geoxuexi.net/glossary/search-vs-answer-layer/"
     },
     {
+      "slug": "search-intent",
+      "name": "搜索意图",
+      "en": "Search Intent",
+      "aliases": [
+        "用户意图",
+        "查询意图",
+        "搜索需求",
+        "Search Intent",
+        "User Intent",
+        "意图识别"
+      ],
+      "domain": "search",
+      "category": "基础概念",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "搜索意图是用户发出一次搜索或提问时真正想达到的目的。经典的分法来自 Andrei Broder 2002 年的论文，把查询分为导航型、信息型和交易型三类。搜索引擎排序前先判断意图，AI 回答问题前也一样，所以内容要对上意图，才有机会被选中。",
+      "url": "https://geoxuexi.net/glossary/search-intent/"
+    },
+    {
       "slug": "mention-share",
       "name": "提及份额与引用份额",
       "en": "Share of Voice",
@@ -599,6 +762,25 @@
       "kind": "house",
       "definition": "提及率 = AI 回答里提到你的比例；引用率 = AI 回答里引用了你网页的比例。两个指标都要按引擎分开算、多轮测试取平均。附计算方法和本站的实测例子。",
       "url": "https://geoxuexi.net/glossary/citation-rate/"
+    },
+    {
+      "slug": "prompt",
+      "name": "提示词",
+      "en": "Prompt",
+      "aliases": [
+        "Prompt",
+        "提示语",
+        "指令",
+        "提示词工程",
+        "Prompt Engineering",
+        "咒语"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "提示词是用户或开发者交给大模型的输入文字，包括问题、要求、背景材料和示例，模型根据它生成回答。把指令写得让模型稳定地产出合格结果，叫提示词工程。对做 GEO 的人来说，客户向 AI 提的每一个问题都是一条提示词，测量和写内容都从它出发。",
+      "url": "https://geoxuexi.net/glossary/prompt/"
     },
     {
       "slug": "feeding",
@@ -634,6 +816,27 @@
       "url": "https://geoxuexi.net/glossary/recommendation-rate/"
     },
     {
+      "slug": "site-authority",
+      "name": "网站权重",
+      "en": "Site Authority",
+      "aliases": [
+        "权重",
+        "百度权重",
+        "域名权重",
+        "DA",
+        "DR",
+        "Domain Authority",
+        "Domain Rating",
+        "站点权重"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "网站权重是行业里对一个网站在搜索引擎眼中综合分量的俗称，没有权威定义。常说的“百度权重”是第三方站长工具按预估搜索流量划分的等级，国外的 DA、DR 是工具公司按外链算出的分数，都不是搜索引擎或 AI 公司给的评分。",
+      "url": "https://geoxuexi.net/glossary/site-authority/"
+    },
+    {
       "slug": "question-list",
       "name": "问题清单",
       "en": "Prompt Set",
@@ -667,6 +870,42 @@
       "kind": "jargon",
       "definition": "洗稿是把别人的文章换词、调序、改写之后当成自己的原创发布，用软件批量做时也叫伪原创。这是行业俗称，没有权威定义。谷歌的垃圾内容政策把稍作修改后重新发布他人内容列为违规。洗出来的稿子没有新信息，AI 没有理由引用它。",
       "url": "https://geoxuexi.net/glossary/content-spinning/"
+    },
+    {
+      "slug": "system-prompt",
+      "name": "系统提示词",
+      "en": "System Prompt",
+      "aliases": [
+        "系统提示",
+        "系统指令",
+        "System Prompt",
+        "开发者消息",
+        "预设提示词"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "系统提示词是 AI 产品在每次对话开始前交给模型的一段说明，规定它的身份、能做什么、回答的规矩，用户通常看不到。它的优先级高于用户输入的内容。同一个模型配上不同的系统提示词，表现可以差很多，这是 App 和开发者接口测出的结果不一样的原因之一。",
+      "url": "https://geoxuexi.net/glossary/system-prompt/"
+    },
+    {
+      "slug": "news-source",
+      "name": "新闻源",
+      "en": "News Source",
+      "aliases": [
+        "百度新闻源",
+        "新闻源收录",
+        "新闻源网站",
+        "新闻源发稿",
+        "媒体源"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "新闻源原指被百度新闻收入独立数据库的媒体网站，上面的文章会进入百度新闻搜索。百度在 2017 年 3 月宣布取消这个独立的新闻源数据库。现在发稿行业里说的“新闻源”是沿用下来的俗称，泛指稿件能被搜索引擎当作新闻收录的媒体网站，没有权威定义。",
+      "url": "https://geoxuexi.net/glossary/news-source/"
     },
     {
       "slug": "source",
@@ -719,6 +958,25 @@
       "url": "https://geoxuexi.net/glossary/false-advertising/"
     },
     {
+      "slug": "training-data-cutoff",
+      "name": "训练数据与知识截止",
+      "en": "Training Data & Knowledge Cutoff",
+      "aliases": [
+        "训练数据",
+        "训练语料",
+        "知识截止",
+        "知识截止日期",
+        "Knowledge Cutoff",
+        "Training Cutoff"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "训练数据是大模型在训练阶段读过的全部资料；知识截止是这些资料收集到的最后日期，模型不联网时，对这之后发生的事并不知情。各家 AI 公司会公布每个模型的截止日期。研究发现，模型对不同话题实际掌握到的时间点，常常早于公布的日期。",
+      "url": "https://geoxuexi.net/glossary/training-data-cutoff/"
+    },
+    {
       "slug": "first-party-data",
       "name": "一手数据",
       "aliases": [
@@ -733,6 +991,24 @@
       "kind": "jargon",
       "definition": "一手数据是你自己测量、记录或调查得到的数据，别处查不到，别人要用只能引用你。这是内容和 GEO 圈的行业俗称，没有权威定义。它要写明怎么得来的，否则和编的数字没有区别。",
       "url": "https://geoxuexi.net/glossary/first-party-data/"
+    },
+    {
+      "slug": "referral-traffic",
+      "name": "引荐流量",
+      "en": "Referral Traffic",
+      "aliases": [
+        "推荐流量",
+        "外部链接流量",
+        "Referral",
+        "来路流量",
+        "AI 引荐流量"
+      ],
+      "domain": "seo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "引荐流量是用户点击其他网站或应用里的非广告链接来到你网站的访问。Google Analytics 把它定义为 Referral 渠道，并另设了“AI 助手”渠道，统计来自 ChatGPT、DeepSeek 等的访问。ChatGPT 会在链接上自动加 utm_source=chatgpt.com 方便识别；国内 AI 助手没有公开类似的约定。",
+      "url": "https://geoxuexi.net/glossary/referral-traffic/"
     },
     {
       "slug": "citation-list",
@@ -822,6 +1098,23 @@
       "url": "https://geoxuexi.net/glossary/valid-answer/"
     },
     {
+      "slug": "qualified-lead",
+      "name": "有效询盘",
+      "en": "Qualified Lead",
+      "aliases": [
+        "有效线索",
+        "有效咨询",
+        "有效留资",
+        "询盘"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "有效询盘是能联系上、问的是你在卖的东西、又在你服务范围内的客户咨询。行业里没有统一口径，各家对“有效”的标准不同。GEO学习网的算法：三个条件同时满足才算有效；来自 AI 的部分按客户自述和带标记的链接分开统计，并写明这是下限。",
+      "url": "https://geoxuexi.net/glossary/qualified-lead/"
+    },
+    {
       "slug": "data-poisoning",
       "name": "语料投毒",
       "en": "data poisoning",
@@ -851,6 +1144,24 @@
       "kind": "jargon",
       "definition": "占位是 GEO 和 SEO 圈的口头说法，指某个问题下还没有像样的内容时，先把自己的内容放上去，等 AI 或搜索引擎来取。这个词没有权威定义。占到的是“有内容可以被引用”的机会，AI 的回答里没有可以买断的固定位置。",
       "url": "https://geoxuexi.net/glossary/position-holding/"
+    },
+    {
+      "slug": "long-tail-question",
+      "name": "长尾问题",
+      "en": "Long-tail Question",
+      "aliases": [
+        "长尾词",
+        "长尾关键词",
+        "长尾查询",
+        "Long-tail Keyword",
+        "长尾提问"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "长尾问题是单个来看问的人很少、内容却很具体的问题，比如“滨江晚上十点后还接诊的宠物医院”。这是从 SEO 的“长尾关键词”沿用来的行业俗称，没有权威定义。“长尾”一词出自克里斯·安德森 2004 年发表在《连线》杂志上的文章。",
+      "url": "https://geoxuexi.net/glossary/long-tail-question/"
     },
     {
       "slug": "question-kinds",
@@ -886,6 +1197,24 @@
       "kind": "sourced",
       "definition": "重排是 AI 搜到一批网页后，按与问题的相关程度重新排序、只留下前几名的步骤。排在门槛之外的网页不会被模型读到。研究发现约 5.8% 的目标网页在这一步从第 10 名掉到第 11 名。",
       "url": "https://geoxuexi.net/glossary/rerank/"
+    },
+    {
+      "slug": "topical-authority",
+      "name": "主题权威",
+      "en": "Topical Authority",
+      "aliases": [
+        "话题权威",
+        "主题权威性",
+        "Topical Authority",
+        "Topic Authority",
+        "垂直权威"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "主题权威是说一个网站在某个特定话题上内容全面、可信，因而在这个话题的搜索结果和 AI 回答里反复被选作来源。这是 SEO 行业的俗称，没有权威定义，也没有公开的分数。Google 官方只在新闻领域确认过一套“主题权威性”系统。",
+      "url": "https://geoxuexi.net/glossary/topical-authority/"
     },
     {
       "slug": "crawl-and-index",
@@ -935,6 +1264,25 @@
       "kind": "jargon",
       "definition": "AEO（答案引擎优化）、GEO（生成式引擎优化）、LLMO（大模型优化）、AI SEO 说的基本是同一件事：让内容出现在 AI 的回答里。区别主要在叫法的来源和使用地区。国内最常用的是 GEO。",
       "url": "https://geoxuexi.net/glossary/aeo/"
+    },
+    {
+      "slug": "ai-overviews",
+      "name": "AI 概览与 AI 模式",
+      "en": "AI Overviews & AI Mode",
+      "aliases": [
+        "AI Overviews",
+        "AI Mode",
+        "AI 概览",
+        "AI 模式",
+        "AIO",
+        "谷歌 AI 摘要"
+      ],
+      "domain": "search",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "AI 概览（AI Overviews）是 Google 在搜索结果页顶部给出的一段 AI 生成的回答，附带来源链接；AI 模式（AI Mode）是 Google 搜索里一个单独的对话式入口。AI 概览 2024 年 5 月在美国向所有用户推出，AI 模式 2025 年 5 月在美国推出。Google 官方说明，网页要作为链接出现在其中，必须已被编入索引并且能显示摘要。",
+      "url": "https://geoxuexi.net/glossary/ai-overviews/"
     },
     {
       "slug": "ai-hallucination",
@@ -1023,6 +1371,25 @@
       "kind": "sourced",
       "definition": "E-E-A-T 是经验、专业、权威、可信四个英文词的缩写，是 Google 用来描述优质内容特征的框架。Google 说明它本身不是具体的排名因素。GEO 行业常借用它来讲什么样的内容更可能被 AI 采信。",
       "url": "https://geoxuexi.net/glossary/e-e-a-t/"
+    },
+    {
+      "slug": "faq-page",
+      "name": "FAQ 页",
+      "en": "FAQ Page",
+      "aliases": [
+        "FAQ",
+        "常见问题",
+        "常见问答",
+        "FAQPage",
+        "问答页",
+        "Q&A"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "FAQ 页是把客户常问的问题和答案一条条列出来的页面或页面区块，可以用 schema.org 的 FAQPage 类型做结构化标记。Google 在 2026 年 5 月 7 日停止在搜索结果里展示 FAQ 富媒体结果。问答这种写法本身仍然有用，因为它和用户向 AI 提问的方式一致。",
+      "url": "https://geoxuexi.net/glossary/faq-page/"
     },
     {
       "slug": "standards",
