@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-18",
-  "count": 89,
+  "updated": "2026-12-19",
+  "count": 109,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -122,6 +122,26 @@
       "url": "https://geoxuexi.net/glossary/answer-first/"
     },
     {
+      "slug": "llm",
+      "name": "大模型（LLM）",
+      "en": "Large Language Model",
+      "aliases": [
+        "大语言模型",
+        "LLM",
+        "Large Language Model",
+        "大模型",
+        "语言模型",
+        "基础模型",
+        "AI 模型"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "大模型，全称大语言模型，是用海量文字训练出来、靠预测下一个词来生成文字的程序。豆包、DeepSeek、通义千问这些 AI 产品的核心都是它。它的知识停在训练截止的那一天，要回答新问题得靠联网搜索。做 GEO，就是让你的信息出现在它读过的资料和它搜到的网页里。",
+      "url": "https://geoxuexi.net/glossary/llm/"
+    },
+    {
       "slug": "third-party-endorsement",
       "name": "第三方背书",
       "en": "Third-Party Endorsement",
@@ -137,6 +157,24 @@
       "kind": "jargon",
       "definition": "第三方背书是指由你之外的人或机构为你作证：媒体报道、行业奖项、检测报告、用户评价、专家推荐。这是营销圈的行业俗称，没有权威定义。在 GEO 里，它对应的是 AI 用多个独立来源互相印证一个说法的做法。背书必须真实，虚构背书违法。",
       "url": "https://geoxuexi.net/glossary/third-party-endorsement/"
+    },
+    {
+      "slug": "ctr",
+      "name": "点击率（CTR）",
+      "en": "Click-Through Rate",
+      "aliases": [
+        "点击率",
+        "CTR",
+        "点击通过率",
+        "Click-Through Rate",
+        "点展比"
+      ],
+      "domain": "seo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "点击率是点击次数除以展示次数，说明看到你的链接的人里有多少点了进来。Google Search Console 的定义就是这个算式。AI 直接给答案之后，展示还在、点击变少，国内 AI 又不提供点击数据，所以做 GEO 不能只拿点击率衡量效果。",
+      "url": "https://geoxuexi.net/glossary/ctr/"
     },
     {
       "slug": "multi-round-testing",
@@ -209,6 +247,46 @@
       "url": "https://geoxuexi.net/glossary/high-authority-platform/"
     },
     {
+      "slug": "tool-calling",
+      "name": "工具调用",
+      "en": "Tool Calling",
+      "aliases": [
+        "函数调用",
+        "Function Calling",
+        "Tool Use",
+        "Tool Calling",
+        "工具使用",
+        "调用工具",
+        "插件调用"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "工具调用是大模型在回答过程中请求使用外部功能的机制，比如联网搜索、查天气、查商品。模型只负责提出“我要调用哪个工具、参数是什么”，真正执行的是产品背后的程序。AI 的联网搜索就是一种工具调用，所以搜不搜、搜什么词，都由模型当场决定。",
+      "url": "https://geoxuexi.net/glossary/tool-calling/"
+    },
+    {
+      "slug": "keyword-cannibalization",
+      "name": "关键词蚕食",
+      "en": "Keyword Cannibalization",
+      "aliases": [
+        "关键词内耗",
+        "关键词自相竞争",
+        "关键词冲突",
+        "Keyword Cannibalization",
+        "内容蚕食",
+        "页面内耗",
+        "关键词同类相食"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "关键词蚕食，指同一个网站上有多个页面针对相同或相近的搜索词，互相竞争，结果哪个都排不好。这是 SEO 行业的俗称，没有权威定义，搜索引擎的官方文档里没有这个术语。对 GEO 来说，它提醒你一个问题只用一个页面回答，别让 AI 在你自己的几篇文章之间选。",
+      "url": "https://geoxuexi.net/glossary/keyword-cannibalization/"
+    },
+    {
       "slug": "keyword-stuffing",
       "name": "关键词堆砌",
       "en": "Keyword Stuffing",
@@ -225,6 +303,26 @@
       "kind": "sourced",
       "definition": "关键词堆砌是在网页里反复塞入关键词或数字，企图操纵搜索排名的做法。Google 的垃圾内容政策把它列为违规行为。在 AI 回答里它同样无效：GEO 论文的实验中，堆砌关键词让内容的可见度下降了约 8%。",
       "url": "https://geoxuexi.net/glossary/keyword-stuffing/"
+    },
+    {
+      "slug": "keyword-research",
+      "name": "关键词研究",
+      "en": "Keyword Research",
+      "aliases": [
+        "关键词调研",
+        "关键词挖掘",
+        "选词",
+        "拓词",
+        "Keyword Research",
+        "关键词规划",
+        "问题研究"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "关键词研究是在写内容之前，先调查目标用户搜索时用哪些词、每个词有多少人搜、背后想要什么。SEO 里它靠搜索引擎提供的工具来做。到了 GEO，研究的对象从短词变成完整的问题，产出是一份问题清单，而 AI 这边没有官方的提问量数据可查。",
+      "url": "https://geoxuexi.net/glossary/keyword-research/"
     },
     {
       "slug": "ad-disclosure",
@@ -310,6 +408,26 @@
       "kind": "sourced",
       "definition": "结构化数据是放在网页代码里、用统一格式告诉机器“这一页是什么”的一段说明，词汇表来自 schema.org，Google 推荐用 JSON-LD 格式。它帮搜索引擎理解页面，对 GEO 有帮助，但优先级排在能被抓取、内容可信之后。",
       "url": "https://geoxuexi.net/glossary/structured-data/"
+    },
+    {
+      "slug": "featured-snippet",
+      "name": "精选摘要",
+      "en": "Featured Snippet",
+      "aliases": [
+        "精选摘要",
+        "精选片段",
+        "Featured Snippet",
+        "答案框",
+        "第 0 位",
+        "Position Zero",
+        "摘要框"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "精选摘要是搜索引擎从某个网页里摘出一小段、放在搜索结果最上方直接回答问题的方框，下面附着来源网页的链接。Google 的系统自动挑选，站长不能自己标记。它是 AI 回答的前身：同样是把答案直接给用户，同样偏爱开头就给出答案、结构清楚的内容。",
+      "url": "https://geoxuexi.net/glossary/featured-snippet/"
     },
     {
       "slug": "competitor-comparison",
@@ -466,6 +584,26 @@
       "url": "https://geoxuexi.net/glossary/content-decay/"
     },
     {
+      "slug": "content-watermark",
+      "name": "内容水印",
+      "en": "Content Watermark",
+      "aliases": [
+        "数字水印",
+        "AI 水印",
+        "隐式水印",
+        "文本水印",
+        "SynthID",
+        "去水印",
+        "Watermark"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "内容水印是嵌在文字、图片、音频、视频里的记号，用来标明内容的来历，可以肉眼可见，也可以只有机器检测得出。我国《人工智能生成合成内容标识办法》鼓励服务提供者给 AI 生成内容加数字水印。做 GEO 的人用 AI 写稿、做图时，不要去动这些记号。",
+      "url": "https://geoxuexi.net/glossary/content-watermark/"
+    },
+    {
       "slug": "content-freshness",
       "name": "内容新鲜度",
       "en": "Content Freshness",
@@ -481,6 +619,26 @@
       "kind": "jargon",
       "definition": "内容新鲜度指一篇内容离现在有多近、里面的信息是否还成立。这是行业俗称，没有统一的衡量办法。2025 年的一项研究发现，用大模型给检索结果排序时，标注日期更新的段落会被排得更靠前。",
       "url": "https://geoxuexi.net/glossary/content-freshness/"
+    },
+    {
+      "slug": "ranking-algorithm",
+      "name": "排序算法",
+      "en": "Ranking Algorithm",
+      "aliases": [
+        "搜索排序",
+        "排名算法",
+        "搜索算法",
+        "排序系统",
+        "Ranking System",
+        "排名因素",
+        "排序因子"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "排序算法是搜索引擎从海量网页里挑出与一次查询相关的结果、并决定先后顺序的一整套规则。它由很多个系统组合而成，没有单一的公式。Google 公开讲过它看五类因素：查询的含义、内容的相关性、质量、易用性和用户的情境。联网的 AI 先搜索再回答，搜索这一步怎么排，决定了哪些网页有机会被 AI 读到。",
+      "url": "https://geoxuexi.net/glossary/ranking-algorithm/"
     },
     {
       "slug": "query-types",
@@ -646,6 +804,25 @@
       "url": "https://geoxuexi.net/glossary/product-card/"
     },
     {
+      "slug": "context-window",
+      "name": "上下文窗口",
+      "en": "Context Window",
+      "aliases": [
+        "上下文长度",
+        "上下文",
+        "Context Window",
+        "Context Length",
+        "窗口大小",
+        "工作记忆"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "上下文窗口是大模型生成回答时一次能参考的全部文字，包括问题、对话历史、搜到的资料和它正在写的回答，按 Token 计量，有上限。Anthropic 的文档把它比作模型的工作记忆。对 GEO 来说，它意味着搜到的网页只有一小部分能被读到，而且塞得越多读得越不准。",
+      "url": "https://geoxuexi.net/glossary/context-window/"
+    },
+    {
       "slug": "generative-engine",
       "name": "生成式引擎",
       "en": "Generative Engine",
@@ -677,6 +854,26 @@
       "kind": "sourced",
       "definition": "时效性是搜索引擎对一个查询需不需要新内容的判断：新闻、价格、赛事这类问题优先展示新近的网页，定义、原理这类问题则不必。Google 把这类系统叫“查询值得新鲜度”（query deserves freshness）。AI 联网回答先靠搜索取回网页，所以同样受它影响。",
       "url": "https://geoxuexi.net/glossary/query-freshness/"
+    },
+    {
+      "slug": "entity-knowledge-graph",
+      "name": "实体与知识图谱",
+      "en": "Entity & Knowledge Graph",
+      "aliases": [
+        "实体",
+        "知识图谱",
+        "Knowledge Graph",
+        "Entity",
+        "品牌实体",
+        "实体识别",
+        "知识面板"
+      ],
+      "domain": "search",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "实体是现实中一个可以单独指认的对象，比如一家公司、一个人、一个地点；知识图谱是把大量实体和它们之间的关系存成一张网的数据库。Google 在 2012 年推出知识图谱，口号是“事物，而非字符串”。对做 GEO 的人来说，它意味着先让机器认准你是哪一个，再谈推荐。",
+      "url": "https://geoxuexi.net/glossary/entity-knowledge-graph/"
     },
     {
       "slug": "accuracy-rate",
@@ -711,6 +908,26 @@
       "kind": "house",
       "definition": "搜索层是 AI 联网时去搜索、拿回一批候选网页的那一步，回答层是模型读完这些网页、写出回答并标出引用的那一步。这是 GEO学习网为了说明测量口径用的分法，行业里没有统一叫法。搜索层搜到了你，回答层不一定用你。",
       "url": "https://geoxuexi.net/glossary/search-vs-answer-layer/"
+    },
+    {
+      "slug": "serp",
+      "name": "搜索结果页（SERP）",
+      "en": "Search Engine Results Page",
+      "aliases": [
+        "搜索结果页",
+        "SERP",
+        "SERPs",
+        "结果页",
+        "Search Engine Results Page",
+        "搜索结果页面",
+        "十条蓝链"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "搜索结果页是用户搜索之后看到的那个页面，英文缩写 SERP。上面除了一条条网页链接，还有图片、视频、相关问题、答案框和 AI 写的回答等多种模块。SEO 争的是这一页上的位置和点击。AI 的回答相当于一张新的结果页：位置更少，每次内容不同，而且人人看到的不一样。",
+      "url": "https://geoxuexi.net/glossary/serp/"
     },
     {
       "slug": "search-intent",
@@ -816,6 +1033,27 @@
       "url": "https://geoxuexi.net/glossary/recommendation-rate/"
     },
     {
+      "slug": "backlink-brand-mention",
+      "name": "外链与品牌提及",
+      "en": "Backlinks & Brand Mentions",
+      "aliases": [
+        "外链",
+        "反向链接",
+        "反链",
+        "Backlink",
+        "品牌提及",
+        "Brand Mention",
+        "无链接提及",
+        "外链建设"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "外链是别的网站上指向你网站的链接，品牌提及是别的网页在文字里写到你的名字，不一定带链接。外链是传统搜索排序的重要依据；AI 回答问题时读的是文字，所以对 GEO 来说，带实质内容的提及比一条光秃秃的链接有用。",
+      "url": "https://geoxuexi.net/glossary/backlink-brand-mention/"
+    },
+    {
       "slug": "site-authority",
       "name": "网站权重",
       "en": "Site Authority",
@@ -888,6 +1126,27 @@
       "kind": "sourced",
       "definition": "系统提示词是 AI 产品在每次对话开始前交给模型的一段说明，规定它的身份、能做什么、回答的规矩，用户通常看不到。它的优先级高于用户输入的内容。同一个模型配上不同的系统提示词，表现可以差很多，这是 App 和开发者接口测出的结果不一样的原因之一。",
       "url": "https://geoxuexi.net/glossary/system-prompt/"
+    },
+    {
+      "slug": "embedding",
+      "name": "向量与嵌入",
+      "en": "Embedding",
+      "aliases": [
+        "嵌入",
+        "向量",
+        "向量化",
+        "Embedding",
+        "词向量",
+        "文本向量",
+        "向量表示",
+        "Embeddings"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "嵌入是把一个词、一段话转换成一串数字（向量）的做法，意思相近的文字，转换出来的向量距离也近。机器靠比较向量之间的距离来判断两段话像不像。AI 搜资料时常用这种办法找“意思对得上”的段落，所以做 GEO 时每一段话的意思要完整、集中。",
+      "url": "https://geoxuexi.net/glossary/embedding/"
     },
     {
       "slug": "news-source",
@@ -1129,6 +1388,28 @@
       "url": "https://geoxuexi.net/glossary/data-poisoning/"
     },
     {
+      "slug": "semantic-vs-keyword-search",
+      "name": "语义检索与关键词检索",
+      "en": "Semantic vs. Keyword Search",
+      "aliases": [
+        "语义检索",
+        "语义搜索",
+        "关键词检索",
+        "向量检索",
+        "稠密检索",
+        "稀疏检索",
+        "BM25",
+        "混合检索",
+        "Semantic Search"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "关键词检索按字面找：查询里的词在哪些文档里出现、出现得多不多。语义检索按意思找：把查询和文档都变成向量，取意思最接近的。两种办法各有长处，搜索系统常常一起用。对 GEO 来说，标题和小标题要照顾字面匹配，正文段落要照顾意思匹配。",
+      "url": "https://geoxuexi.net/glossary/semantic-vs-keyword-search/"
+    },
+    {
       "slug": "position-holding",
       "name": "占位",
       "aliases": [
@@ -1199,6 +1480,26 @@
       "url": "https://geoxuexi.net/glossary/rerank/"
     },
     {
+      "slug": "indexnow",
+      "name": "主动推送与 IndexNow",
+      "en": "URL Submission & IndexNow",
+      "aliases": [
+        "主动推送",
+        "主动提交",
+        "链接提交",
+        "API 推送",
+        "IndexNow",
+        "普通收录",
+        "URL 提交"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "主动推送是网站在新增或修改页面后，主动把网址提交给搜索引擎，不必等爬虫自己发现。IndexNow 是其中一套公开协议，必应、Yandex 等搜索引擎参与，提交一次会在参与方之间共享。推送只是通知，不保证收录。对 GEO 来说，它缩短的是新内容进入搜索系统的等待时间。",
+      "url": "https://geoxuexi.net/glossary/indexnow/"
+    },
+    {
       "slug": "topical-authority",
       "name": "主题权威",
       "en": "Topical Authority",
@@ -1231,6 +1532,25 @@
       "kind": "sourced",
       "definition": "抓取是搜索引擎的爬虫下载你的网页，收录是它分析网页后存进索引库。Google 把搜索分成抓取、索引、呈现三个阶段，并说明不是每个网页都能通过每个阶段。没被收录的网页，联网的 AI 通常也搜不到。",
       "url": "https://geoxuexi.net/glossary/crawl-and-index/"
+    },
+    {
+      "slug": "cvr",
+      "name": "转化率（CVR）",
+      "en": "Conversion Rate",
+      "aliases": [
+        "转化率",
+        "CVR",
+        "Conversion Rate",
+        "成交转化率",
+        "留资率",
+        "询盘转化率"
+      ],
+      "domain": "seo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "转化率是完成目标动作的次数除以访问或点击的次数，目标动作可以是下单、留电话、预约。什么算“转化”、分母用什么，要自己先定义。对 GEO 来说，转化率用来回答 AI 带来的访客值不值钱，它和提及率、引用率分属两段，不能互相替代。",
+      "url": "https://geoxuexi.net/glossary/cvr/"
     },
     {
       "slug": "self-media-account",
@@ -1355,6 +1675,26 @@
       "kind": "sourced",
       "definition": "AI 搜索是由大模型先上网查资料、再把多个网页的内容写成一段回答并附上来源的搜索方式。答案引擎是它的另一个叫法，强调直接给答案；学术论文里对应的名词是生成式引擎。联网时的豆包、DeepSeek，和 Google 搜索里的 AI 概览都属于这一类。",
       "url": "https://geoxuexi.net/glossary/ai-search/"
+    },
+    {
+      "slug": "canonical",
+      "name": "canonical（规范网址）",
+      "en": "Canonical URL",
+      "aliases": [
+        "规范网址",
+        "规范链接",
+        "规范标签",
+        "rel=canonical",
+        "canonical 标签",
+        "权威链接",
+        "规范化"
+      ],
+      "domain": "seo",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "canonical 是网页头部的一个标记，用来告诉搜索引擎：内容相同或高度相似的几个网址里，哪一个是你希望被收录的正本。它在 2012 年写入 IETF 的 RFC 6596。搜索引擎把它当作提示，不保证照办。对 GEO 来说，它帮你把分散在几个网址上的信号集中到一个页面。",
+      "url": "https://geoxuexi.net/glossary/canonical/"
     },
     {
       "slug": "e-e-a-t",
@@ -1501,6 +1841,23 @@
       "url": "https://geoxuexi.net/glossary/llms-txt/"
     },
     {
+      "slug": "pagerank",
+      "name": "PageRank",
+      "aliases": [
+        "PR 值",
+        "网页排名",
+        "佩奇排名",
+        "链接分析",
+        "PR"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "PageRank 是 Google 创始人在 1998 年提出的算法，按“有多少网页链接到你、这些网页自身分量多重”给每个网页算一个分数。Google 说它至今仍是核心排序系统的一部分，但算法已经变了很多。做 GEO 的人要懂它，因为“权重”“外链”这些说法都从这里来。",
+      "url": "https://geoxuexi.net/glossary/pagerank/"
+    },
+    {
       "slug": "rag",
       "name": "RAG",
       "en": "Retrieval-Augmented Generation",
@@ -1544,6 +1901,45 @@
       "kind": "sourced",
       "definition": "sitemap（网站地图）是一个列出网站全部重要网址的文件，通常是 sitemap.xml，用来帮搜索引擎发现页面。按 sitemaps.org 的规定，单个文件最多 5 万个网址、不超过 50MB。",
       "url": "https://geoxuexi.net/glossary/sitemap/"
+    },
+    {
+      "slug": "tdk",
+      "name": "TDK（标题、描述、关键词）",
+      "en": "TDK (Title, Description, Keywords)",
+      "aliases": [
+        "TDK",
+        "标题描述关键词",
+        "三大标签",
+        "meta 标签",
+        "title 标签",
+        "meta description",
+        "meta keywords",
+        "页面标题"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "TDK 是国内 SEO 圈对网页三个标签的合称：T 是标题（title），D 是描述（description），K 是关键词（keywords）。这是行业俗称，没有权威定义。三者今天的分量差别很大：标题和描述仍然要紧，关键词标签 Google 早在 2009 年就说过不用于排名。对 GEO 来说，标题和描述决定页面能不能被 AI 的搜索找到。",
+      "url": "https://geoxuexi.net/glossary/tdk/"
+    },
+    {
+      "slug": "token",
+      "name": "Token",
+      "aliases": [
+        "词元",
+        "令牌",
+        "Tokens",
+        "分词",
+        "Tokenizer",
+        "Token 数"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "Token 是大模型处理文字时使用的基本单位，一段话先被切成一个个 Token 再交给模型。DeepSeek 的文档给的估算是 1 个中文字符约 0.6 个 Token。模型一次能读多少、调用接口花多少钱，都按 Token 算。对 GEO 来说，它提醒你模型读的篇幅有限，要紧的话放在前面。",
+      "url": "https://geoxuexi.net/glossary/token/"
     }
   ]
 }
