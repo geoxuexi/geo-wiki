@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-20",
-  "count": 129,
+  "updated": "2026-12-21",
+  "count": 149,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -40,6 +40,23 @@
       "url": "https://geoxuexi.net/glossary/ai-ranking/"
     },
     {
+      "slug": "genai-interim-measures",
+      "name": "《生成式人工智能服务管理暂行办法》",
+      "aliases": [
+        "生成式人工智能服务管理暂行办法",
+        "生成式 AI 暂行办法",
+        "暂行办法",
+        "AIGC 监管",
+        "国家网信办令第15号"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "《生成式人工智能服务管理暂行办法》是国家网信办等七部门发布的部门规章，2023 年 8 月 15 日起施行，管的是向境内公众提供生成文字、图片、音视频服务的 AI 提供者。它要求训练数据来源合法、提高生成内容的准确性、对生成内容做标识。做 GEO 的人读它，是为了理解 AI 平台为什么重视信息的真实和来源。",
+      "url": "https://geoxuexi.net/glossary/genai-interim-measures/"
+    },
+    {
       "slug": "redirect-301",
       "name": "301 重定向",
       "en": "301 Redirect",
@@ -57,6 +74,28 @@
       "kind": "sourced",
       "definition": "301 重定向是服务器对一个旧网址的回应：这个页面已经永久搬到新网址，请以后都用新的。301 是 HTTP 标准 RFC 9110 定义的状态码。搜索引擎看到它，会在结果里改用新网址，并把它当作新网址是正本的信号。对 GEO 来说，它让旧网址上积累的链接和引用在改版、合并文章后不至于作废。",
       "url": "https://geoxuexi.net/glossary/redirect-301/"
+    },
+    {
+      "slug": "404-dead-link",
+      "name": "404 与死链",
+      "en": "404 Not Found and dead links",
+      "aliases": [
+        "404",
+        "404 页面",
+        "404 错误",
+        "死链",
+        "死链接",
+        "失效链接",
+        "410",
+        "软 404",
+        "soft 404"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "404 是服务器告诉访问者“这个网址没有内容”的状态码，死链是指向这类打不开页面的链接。搜索引擎不会收录返回 404 的网址，已收录的会被移除。对做 GEO 的人来说，被 AI 引用过的页面一旦删除或改了网址，引用就失效了，改版时要用 301 重定向把旧网址接到新网址上。",
+      "url": "https://geoxuexi.net/glossary/404-dead-link/"
     },
     {
       "slug": "keyword-package",
@@ -107,6 +146,46 @@
       "kind": "jargon",
       "definition": "包效果是 GEO 服务商承诺“不达到某个结果就退款或续做”的销售说法，常见的有包上榜、包推荐、包首位。AI 的回答每次都可能不同，没有人能保证某个 AI 一定推荐你，这类承诺要看清它具体保的是什么。",
       "url": "https://geoxuexi.net/glossary/guaranteed-results/"
+    },
+    {
+      "slug": "local-seo",
+      "name": "本地 SEO",
+      "en": "Local SEO",
+      "aliases": [
+        "本地搜索优化",
+        "本地搜索",
+        "地图优化",
+        "地图排名",
+        "商家资料",
+        "门店信息",
+        "同城搜索",
+        "附近搜索"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "本地 SEO 是让实体门店在“附近的××”“某地哪家好”这类带地点的搜索里被找到的一套做法，核心是把地图、点评等平台上的商家资料填完整、保持一致，并积累真实评价。AI 回答本地问题时用的正是这些公开资料。对本地商家来说，本地 SEO 做过的功课，大部分可以直接算作 GEO 的基础。",
+      "url": "https://geoxuexi.net/glossary/local-seo/"
+    },
+    {
+      "slug": "parameters",
+      "name": "参数",
+      "en": "Parameters",
+      "aliases": [
+        "模型参数",
+        "参数量",
+        "权重",
+        "模型权重",
+        "千亿参数",
+        "weights"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "参数是大模型内部可以调整的数字，训练的过程就是反复调整它们；模型学到的语言规律和事实都分散存在这些数字里。常说的“千亿参数”指的是这些数字的个数。对做 GEO 的人来说，参数里的印象改不了、查不到，能下功夫的是模型回答时读到的资料。",
+      "url": "https://geoxuexi.net/glossary/parameters/"
     },
     {
       "slug": "query-rewriting",
@@ -179,6 +258,24 @@
       "kind": "sourced",
       "definition": "大模型，全称大语言模型，是用海量文字训练出来、靠预测下一个词来生成文字的程序。豆包、DeepSeek、通义千问这些 AI 产品的核心都是它。它的知识停在训练截止的那一天，要回答新问题得靠联网搜索。做 GEO，就是让你的信息出现在它读过的资料和它搜到的网页里。",
       "url": "https://geoxuexi.net/glossary/llm/"
+    },
+    {
+      "slug": "model-filing",
+      "name": "大模型备案",
+      "aliases": [
+        "生成式人工智能服务备案",
+        "生成式 AI 备案",
+        "模型备案",
+        "大模型登记",
+        "算法备案",
+        "网信办备案"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "大模型备案是指面向公众、具有舆论属性或社会动员能力的生成式人工智能服务，按规定向网信部门办理备案；直接调用已备案模型的应用则办理登记。截至 2026 年 10 月 31 日，累计 1,245 款服务完成备案。对做 GEO 的人来说，备案名单能帮你确认监测对象和合作方说法的真假，但备案不代表官方推荐。",
+      "url": "https://geoxuexi.net/glossary/model-filing/"
     },
     {
       "slug": "inverted-index",
@@ -270,6 +367,28 @@
       "url": "https://geoxuexi.net/glossary/publishing-platform/"
     },
     {
+      "slug": "waf-anti-bot",
+      "name": "防火墙与反爬",
+      "en": "WAF and anti-bot protection",
+      "aliases": [
+        "WAF",
+        "Web 应用防火墙",
+        "网站防火墙",
+        "反爬虫",
+        "反爬",
+        "Bot 管理",
+        "机器人防护",
+        "CC 防护",
+        "CDN 拦截"
+      ],
+      "domain": "seo",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "网站防火墙（WAF）和反爬功能是架在网站前面的一层安全防护，会按来访者的身份、频率和行为拦截可疑请求。它们常把搜索引擎和 AI 的爬虫当成恶意流量一起拦掉，robots.txt 放行了也没用。做 GEO 的人要知道这是和 robots.txt 并列的第二道门，要单独检查。",
+      "url": "https://geoxuexi.net/glossary/waf-anti-bot/"
+    },
+    {
       "slug": "chunking",
       "name": "分块",
       "en": "Chunking",
@@ -288,6 +407,29 @@
       "kind": "sourced",
       "definition": "分块是把长文档切成一段段较短的文字、再分别存起来供检索的做法。检索增强生成（RAG）系统找资料时，取回的单位通常是块，整篇文档系统一般不会全取。一块文字离开上下文后还能不能看懂，决定了它能不能被找到、被用上。",
       "url": "https://geoxuexi.net/glossary/chunking/"
+    },
+    {
+      "slug": "ssr-js-rendering",
+      "name": "服务端渲染与 JS 渲染",
+      "en": "Server-side rendering vs. client-side (JavaScript) rendering",
+      "aliases": [
+        "SSR",
+        "CSR",
+        "服务端渲染",
+        "服务器端渲染",
+        "客户端渲染",
+        "JS 渲染",
+        "预渲染",
+        "静态生成",
+        "单页应用",
+        "SPA"
+      ],
+      "domain": "seo",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "服务端渲染是服务器把带正文的完整网页直接发给访问者；JS 渲染（客户端渲染）是先发一个空壳，再由浏览器运行 JavaScript 把正文拼出来。很多爬虫不运行 JavaScript，只能读到空壳。2024 年 12 月的一项研究发现，主要的 AI 爬虫当时都不渲染 JavaScript，所以正文要直接写在网页源代码里。",
+      "url": "https://geoxuexi.net/glossary/ssr-js-rendering/"
     },
     {
       "slug": "negative-suppression",
@@ -579,6 +721,26 @@
       "url": "https://geoxuexi.net/glossary/developer-community/"
     },
     {
+      "slug": "open-vs-closed-model",
+      "name": "开源与闭源模型",
+      "en": "Open-source vs. closed-source models",
+      "aliases": [
+        "开源模型",
+        "闭源模型",
+        "开源大模型",
+        "开放权重",
+        "open weights",
+        "私有化部署",
+        "本地部署"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "开源模型是把训练好的模型文件公开、允许别人下载和自行部署的大模型，闭源模型只能通过厂商的 App 或接口使用。开源的程度各家不同，要看许可证。对做 GEO 的人来说，开源模型会被许多产品各自部署并接上不同的搜索，同一个名字的模型在不同地方的回答可能不一样。",
+      "url": "https://geoxuexi.net/glossary/open-vs-closed-model/"
+    },
+    {
       "slug": "visibility",
       "name": "可见度",
       "en": "Visibility",
@@ -702,6 +864,24 @@
       "kind": "sourced",
       "definition": "锚文本是一条链接上看得见、能点击的那段文字，也叫链接文字。搜索引擎用它来理解链接指向的网页讲的是什么，Google 的文档要求它具体、简洁、和两端页面相关。对 GEO 来说，它是别人和你自己替一个页面写下的一句说明。",
       "url": "https://geoxuexi.net/glossary/anchor-text/"
+    },
+    {
+      "slug": "breadcrumb",
+      "name": "面包屑",
+      "en": "Breadcrumb",
+      "aliases": [
+        "面包屑导航",
+        "面包屑路径",
+        "BreadcrumbList",
+        "路径导航",
+        "层级导航"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "面包屑是网页顶部一行按层级排列的链接，形如“首页 > 课程 > 第 5 天”，表明当前页面在网站结构里的位置。它还可以用 BreadcrumbList 结构化数据写给搜索引擎看。对做 GEO 的人来说，面包屑让机器明白一个页面属于哪个栏目、讲的是哪类主题，是成本很低的一项基础设置。",
+      "url": "https://geoxuexi.net/glossary/breadcrumb/"
     },
     {
       "slug": "internal-link",
@@ -1047,6 +1227,27 @@
       "url": "https://geoxuexi.net/glossary/accuracy-rate/"
     },
     {
+      "slug": "search-api",
+      "name": "搜索 API",
+      "en": "Search API",
+      "aliases": [
+        "搜索接口",
+        "联网搜索 API",
+        "联网搜索接口",
+        "网页搜索 API",
+        "Web Search API",
+        "搜索服务",
+        "豆包搜索",
+        "Bing Search API"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "搜索 API 是搜索引擎开放给程序调用的接口：程序发去一个搜索词，接口返回一组结果，每条带标题、网址、摘要等信息。AI 产品联网回答时，就是通过这类接口拿到网页的。对做 GEO 的人来说，它既说明了 AI 读到的首先是标题和摘要，也是一个能单独检查“搜不搜得到你”的工具。",
+      "url": "https://geoxuexi.net/glossary/search-api/"
+    },
+    {
       "slug": "search-vs-answer-layer",
       "name": "搜索层与回答层",
       "en": "Search Layer vs. Answer Layer",
@@ -1250,6 +1451,27 @@
       "url": "https://geoxuexi.net/glossary/backlink-brand-mention/"
     },
     {
+      "slug": "page-snapshot",
+      "name": "网页快照",
+      "en": "Cached page / page snapshot",
+      "aliases": [
+        "快照",
+        "百度快照",
+        "网页缓存",
+        "缓存页面",
+        "Google Cache",
+        "cache",
+        "noarchive",
+        "索引副本"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "网页快照是搜索引擎抓取网页时保存下来的一份副本，记录的是抓取那一刻页面的样子。给用户看的“快照”链接已经陆续取消，Google 在 2024 年初停用了它。但搜索引擎和 AI 回答问题时，用的仍是索引里存下的那份副本，所以你改了网页，AI 说的可能还是旧内容，要等重新抓取之后才会更新。",
+      "url": "https://geoxuexi.net/glossary/page-snapshot/"
+    },
+    {
       "slug": "site-authority",
       "name": "网站权重",
       "en": "Site Authority",
@@ -1269,6 +1491,42 @@
       "kind": "jargon",
       "definition": "网站权重是行业里对一个网站在搜索引擎眼中综合分量的俗称，没有权威定义。常说的“百度权重”是第三方站长工具按预估搜索流量划分的等级，国外的 DA、DR 是工具公司按外链算出的分数，都不是搜索引擎或 AI 公司给的评分。",
       "url": "https://geoxuexi.net/glossary/site-authority/"
+    },
+    {
+      "slug": "fine-tuning",
+      "name": "微调",
+      "en": "Fine-tuning",
+      "aliases": [
+        "精调",
+        "模型微调",
+        "模型精调",
+        "模型调优",
+        "专属模型"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "微调是在已经预训练好的模型上，用一批专门的资料继续训练，让它更适应某项任务或某种说话方式。微调改的是你自己那一份模型，改不了大家在豆包、DeepSeek 里用的那一份。做 GEO 的人要知道：公开的 AI 怎么说你，靠的是它读到的公开资料，微调帮不上忙。",
+      "url": "https://geoxuexi.net/glossary/fine-tuning/"
+    },
+    {
+      "slug": "temperature",
+      "name": "温度",
+      "en": "Temperature",
+      "aliases": [
+        "temperature",
+        "采样温度",
+        "温度参数",
+        "top_p",
+        "随机性"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "温度是调用大模型时的一个设置项，控制模型挑选下一个词时有多随机：数值低，回答更集中、更稳定；数值高，回答更多样。它是同一个问题每次回答不一样的原因之一。做 GEO 测量的人要知道，温度由 App 或调用方设定，普通用户看不到也改不了，所以每个问题要多问几轮。",
+      "url": "https://geoxuexi.net/glossary/temperature/"
     },
     {
       "slug": "question-list",
@@ -1472,6 +1730,29 @@
       "url": "https://geoxuexi.net/glossary/training-data-cutoff/"
     },
     {
+      "slug": "core-web-vitals",
+      "name": "页面体验（Core Web Vitals）",
+      "en": "Core Web Vitals",
+      "aliases": [
+        "核心 Web 指标",
+        "核心网页指标",
+        "页面体验",
+        "网页体验",
+        "CWV",
+        "LCP",
+        "INP",
+        "CLS",
+        "网页速度",
+        "打开速度"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "Core Web Vitals（核心 Web 指标）是 Google 提出的一组衡量网页实际体验的指标，目前有三项：LCP 看加载快不快，INP 看操作有没有及时反应，CLS 看版面稳不稳。没有公开证据表明 AI 挑选引用来源时使用这些分数。对做 GEO 的人来说，它的意义在于保证爬虫取得到页面、访客留得下来。",
+      "url": "https://geoxuexi.net/glossary/core-web-vitals/"
+    },
+    {
       "slug": "first-party-data",
       "name": "一手数据",
       "aliases": [
@@ -1486,6 +1767,27 @@
       "kind": "jargon",
       "definition": "一手数据是你自己测量、记录或调查得到的数据，别处查不到，别人要用只能引用你。这是内容和 GEO 圈的行业俗称，没有权威定义。它要写明怎么得来的，否则和编的数字没有区别。",
       "url": "https://geoxuexi.net/glossary/first-party-data/"
+    },
+    {
+      "slug": "mobile-friendly",
+      "name": "移动适配",
+      "en": "Mobile-friendly / mobile-first indexing",
+      "aliases": [
+        "移动端适配",
+        "手机适配",
+        "响应式设计",
+        "自适应设计",
+        "移动优先索引",
+        "优先将移动版网站编入索引",
+        "手机版网站",
+        "m 站"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "移动适配是让网页在手机上也能正常阅读和操作的做法，常见方式是同一个网址按屏幕大小自动调整版面。Google 用手机版爬虫抓到的内容来收录和排序，手机版上没有的内容等于不存在。对做 GEO 的人来说，手机版不能删减正文，因为搜索引擎和从 AI 回答点进来的访客看到的都是这一版。",
+      "url": "https://geoxuexi.net/glossary/mobile-friendly/"
     },
     {
       "slug": "referral-traffic",
@@ -1644,6 +1946,24 @@
       "kind": "sourced",
       "definition": "关键词检索按字面找：查询里的词在哪些文档里出现、出现得多不多。语义检索按意思找：把查询和文档都变成向量，取意思最接近的。两种办法各有长处，搜索系统常常一起用。对 GEO 来说，标题和小标题要照顾字面匹配，正文段落要照顾意思匹配。",
       "url": "https://geoxuexi.net/glossary/semantic-vs-keyword-search/"
+    },
+    {
+      "slug": "pretraining",
+      "name": "预训练",
+      "en": "Pre-training",
+      "aliases": [
+        "预训练模型",
+        "预训练语料",
+        "模型训练",
+        "基础模型训练",
+        "GPT 里的 P"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "预训练是大模型在投入使用前，用海量没有人工标注的文字先训练一遍的阶段，模型的语言能力和常识都在这一步形成。预训练有截止时间，之后发生的事模型不知道。做 GEO 的人要分清两条路：进入预训练资料见效慢且无法验证，被联网搜索读到则可以检查、可以改。",
+      "url": "https://geoxuexi.net/glossary/pretraining/"
     },
     {
       "slug": "position-holding",
@@ -1993,6 +2313,26 @@
       "url": "https://geoxuexi.net/glossary/ai-search/"
     },
     {
+      "slug": "alt-text",
+      "name": "alt 文本",
+      "en": "Alt text",
+      "aliases": [
+        "替代文本",
+        "替代文字",
+        "alt 属性",
+        "alt 标签",
+        "图片 alt",
+        "图片描述",
+        "图片 SEO"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "alt 文本是写在图片代码里的一段文字说明，图片加载不出来或读者看不见图片时，由它代替图片传达内容。搜索引擎靠它理解图片讲的是什么。AI 回答时主要读文字，价目表、流程图、营业时间如果只在图片里，就要靠 alt 文本和正文把内容再写一遍。",
+      "url": "https://geoxuexi.net/glossary/alt-text/"
+    },
+    {
       "slug": "api",
       "name": "API",
       "en": "API (Application Programming Interface)",
@@ -2188,6 +2528,25 @@
       "url": "https://geoxuexi.net/glossary/heading-tags/"
     },
     {
+      "slug": "hreflang",
+      "name": "hreflang",
+      "aliases": [
+        "hreflang 标签",
+        "hreflang 标注",
+        "多语言标注",
+        "语言版本标注",
+        "x-default",
+        "多语言 SEO",
+        "国际化 SEO"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "hreflang 是写在网页代码里的一组标注，告诉搜索引擎同一个页面有哪些语言或地区版本、各自的网址是什么，让不同地方的用户看到合适的那一版。它只对有多语言、多地区版本的网站有用。做出海业务的人做 GEO 时，要靠它让海外的搜索和 AI 找到对应语言的那一版页面。",
+      "url": "https://geoxuexi.net/glossary/hreflang/"
+    },
+    {
       "slug": "llms-txt",
       "name": "llms.txt",
       "domain": "geo",
@@ -2215,6 +2574,25 @@
       "kind": "sourced",
       "definition": "MCP（模型上下文协议）是一套开源标准，规定 AI 应用怎样连接外部的数据源和工具。它由 Anthropic 在 2024 年 11 月发布，2025 年 12 月捐给 Linux 基金会旗下的基金会。有了它，一个数据源只要按标准接一次，支持 MCP 的各种 AI 应用都能用。对 GEO 来说，它是网页之外，信息进入 AI 回答的另一条路。",
       "url": "https://geoxuexi.net/glossary/mcp/"
+    },
+    {
+      "slug": "nofollow",
+      "name": "nofollow",
+      "aliases": [
+        "rel=nofollow",
+        "nofollow 标签",
+        "nofollow 链接",
+        "sponsored",
+        "ugc 标记",
+        "dofollow",
+        "不传权重"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "nofollow 是加在链接上的一个标记，告诉搜索引擎“不要把这条链接当作我对目标网页的认可”。它在 2005 年为对付垃圾评论而推出，2019 年又新增了 sponsored 和 ugc 两个标记。对做 GEO 的人来说，很多平台上的外链都带这类标记，传不了多少搜索权重，但文字里提到你的品牌，AI 照样读得到。",
+      "url": "https://geoxuexi.net/glossary/nofollow/"
     },
     {
       "slug": "pagerank",
@@ -2316,6 +2694,23 @@
       "kind": "sourced",
       "definition": "Token 是大模型处理文字时使用的基本单位，一段话先被切成一个个 Token 再交给模型。DeepSeek 的文档给的估算是 1 个中文字符约 0.6 个 Token。模型一次能读多少、调用接口花多少钱，都按 Token 算。对 GEO 来说，它提醒你模型读的篇幅有限，要紧的话放在前面。",
       "url": "https://geoxuexi.net/glossary/token/"
+    },
+    {
+      "slug": "transformer",
+      "name": "Transformer",
+      "aliases": [
+        "Transformer 架构",
+        "Transformer 模型",
+        "注意力机制",
+        "自注意力",
+        "Attention Is All You Need"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "Transformer 是一种神经网络结构，靠“注意力”机制让一句话里的每个词都能直接参考其他所有词。它出自 2017 年 6 月的论文《Attention Is All You Need》，今天的大模型几乎都建立在它之上。对做 GEO 的人来说，知道它按上下文关系理解文字，就能明白内容为什么要把主语和结论写在一起。",
+      "url": "https://geoxuexi.net/glossary/transformer/"
     },
     {
       "slug": "url-structure",
