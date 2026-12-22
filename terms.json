@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-21",
-  "count": 149,
+  "updated": "2026-12-22",
+  "count": 169,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -38,6 +38,25 @@
       "kind": "jargon",
       "definition": "“AI 排名”是把品牌在 AI 推荐名单里出现的先后位置叫作排名的行业俗称，没有权威定义。AI 的回答每次重新生成，没有一个固定的、可以查询的名次，所以它只能用多次提问的统计结果来描述，比如首推率和平均排名。",
       "url": "https://geoxuexi.net/glossary/ai-ranking/"
+    },
+    {
+      "slug": "ai-indexing",
+      "name": "“AI 收录”",
+      "aliases": [
+        "AI 收录",
+        "豆包收录",
+        "DeepSeek 收录",
+        "大模型收录",
+        "AI 收录查询",
+        "被 AI 收录",
+        "收录率"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "“AI 收录”是行业里的口头说法，指一个网页已经进入某个 AI 联网搜索时能搜到的范围。这个词没有权威定义，豆包、DeepSeek 等也没有公开的收录查询入口。被搜到只是第一步，搜到之后还要被选中、被引用。",
+      "url": "https://geoxuexi.net/glossary/ai-indexing/"
     },
     {
       "slug": "genai-interim-measures",
@@ -128,6 +147,27 @@
       "kind": "sourced",
       "definition": "白帽 GEO 用真实、可核实的信息让 AI 更容易找到和理解你；黑帽 GEO 用虚假内容、批量铺稿、伪造评价操纵 AI。2026 年的 GEO 团体标准明确划分了两者的边界。附对照表和自查清单。",
       "url": "https://geoxuexi.net/glossary/white-black-hat/"
+    },
+    {
+      "slug": "listicle-article",
+      "name": "榜单文章",
+      "en": "Listicle",
+      "aliases": [
+        "榜单文",
+        "排行榜文章",
+        "推荐榜",
+        "十大品牌",
+        "盘点文",
+        "榜单稿",
+        "软文榜单",
+        "Top 10 文章"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "榜单文章是把同一品类的若干品牌或产品排成名单、逐个点评的文章，常见标题是“某某推荐榜”“十大品牌”。这是行业俗称，没有权威定义。AI 回答“哪家好”时常引用这类文章；由商家自己出钱发布却不标明广告的榜单，属于伪装成中立内容的广告。",
+      "url": "https://geoxuexi.net/glossary/listicle-article/"
     },
     {
       "slug": "guaranteed-results",
@@ -222,6 +262,47 @@
       "kind": "sourced",
       "definition": "查询扇出（query fan-out）指 AI 把一个问题拆成多个相关子问题，分别搜索后再汇总回答。Google 官方文档用这个词描述其 AI 概览和 AI 模式。它意味着你的内容可能因为回答了一个子问题而被引用。",
       "url": "https://geoxuexi.net/glossary/query-fan-out/"
+    },
+    {
+      "slug": "programmatic-seo",
+      "name": "程序化 SEO",
+      "en": "Programmatic SEO",
+      "aliases": [
+        "pSEO",
+        "Programmatic SEO",
+        "批量建页",
+        "模板建页",
+        "聚合页",
+        "城市页",
+        "批量生成页面",
+        "规模化内容"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "adv",
+      "kind": "jargon",
+      "definition": "程序化 SEO 是用一套页面模板加一份结构化数据，自动生成大量针对不同搜索词的网页的做法，英文是 Programmatic SEO。这是行业俗称，没有权威定义。每个页面都有真实、独有的数据时它是正当的；只换几个词的空壳页面属于 Google 垃圾内容政策里的规模化内容滥用。AI 引用看的是单个页面有没有别处没有的信息。",
+      "url": "https://geoxuexi.net/glossary/programmatic-seo/"
+    },
+    {
+      "slug": "vertical-search",
+      "name": "垂直搜索",
+      "en": "Vertical Search",
+      "aliases": [
+        "垂直搜索引擎",
+        "垂类搜索",
+        "站内搜索",
+        "专业搜索",
+        "Vertical Search",
+        "垂直引擎",
+        "行业搜索"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "垂直搜索是把搜索范围限定在某一个主题或某一类内容上的搜索，比如只搜商品、只搜本地商家、只搜视频、只搜论文。它和什么都搜的通用搜索相对。AI 回答购物、本地、视频类问题时，引用的常常是这些垂直来源里的内容，所以商家在对应平台上的资料和官网同样重要。",
+      "url": "https://geoxuexi.net/glossary/vertical-search/"
     },
     {
       "slug": "answer-first",
@@ -350,6 +431,47 @@
       "url": "https://geoxuexi.net/glossary/multi-round-testing/"
     },
     {
+      "slug": "multimodal-search",
+      "name": "多模态搜索",
+      "en": "Multimodal Search",
+      "aliases": [
+        "多模态检索",
+        "以图搜图",
+        "拍照搜索",
+        "图文搜索",
+        "视觉搜索",
+        "Multisearch",
+        "多模态"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "多模态搜索是用文字以外的输入（图片、语音、视频）来搜索，或者让搜索结果同时包含文字、图片和视频的搜索方式。它依靠能把图片和文字放进同一套向量里比较的模型，代表性的研究是 OpenAI 在 2021 年发表的 CLIP。对 GEO 来说，图片和视频里的信息要配上文字，AI 才读得到。",
+      "url": "https://geoxuexi.net/glossary/multimodal-search/"
+    },
+    {
+      "slug": "multi-agent",
+      "name": "多智能体",
+      "en": "Multi-agent System",
+      "aliases": [
+        "多智能体系统",
+        "多 Agent",
+        "Multi-agent",
+        "多代理",
+        "子智能体",
+        "Subagent",
+        "智能体协作",
+        "编排者与执行者"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "多智能体是让多个智能体分工协作完成一项任务的系统，常见的结构是一个主智能体拆解任务、派出几个子智能体并行去查，再把结果汇总。Anthropic 在 2025 年公开过这样一套研究系统的做法和代价：它消耗的 Token 约为普通对话的 15 倍。对 GEO 来说，一个问题会变成许多路并行的搜索，各自去找不同侧面的资料。",
+      "url": "https://geoxuexi.net/glossary/multi-agent/"
+    },
+    {
       "slug": "publishing-platform",
       "name": "发稿平台",
       "aliases": [
@@ -449,6 +571,23 @@
       "url": "https://geoxuexi.net/glossary/negative-suppression/"
     },
     {
+      "slug": "retest",
+      "name": "复测",
+      "aliases": [
+        "重测",
+        "再测",
+        "定期复测",
+        "效果复测",
+        "周期性监测"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "复测是隔一段时间，用和基线完全相同的问题、AI、设置和轮数，把 AI 的回答再测一遍，用来比较前后变化。行业里没有统一口径。GEO学习网的做法：发布后两到四周做第一次完整复测，之后每周或每两周一次，只和自己的基线比。",
+      "url": "https://geoxuexi.net/glossary/retest/"
+    },
+    {
       "slug": "high-authority-platform",
       "name": "高权重平台",
       "aliases": [
@@ -465,6 +604,25 @@
       "kind": "jargon",
       "definition": "高权重平台是 GEO 行业对“内容更容易被 AI 引用的网站”的俗称，没有权威定义，各家 AI 也没有公布过这样的名单。GEO学习网实测，四个国产 AI 最常引用的网站几乎不重合，所以不存在一份对所有 AI 都通用的高权重平台清单。",
       "url": "https://geoxuexi.net/glossary/high-authority-platform/"
+    },
+    {
+      "slug": "ai-search-backends",
+      "name": "各 AI 用的是哪家搜索",
+      "aliases": [
+        "AI 搜索后端",
+        "AI 背后的搜索引擎",
+        "豆包用什么搜索",
+        "DeepSeek 用什么搜索",
+        "元宝用什么搜索",
+        "搜索供应商",
+        "索引层"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "intro",
+      "kind": "house",
+      "definition": "各家 AI 联网回答时要调用一个搜索系统来找网页，用的是哪一家各不相同。DeepSeek 的官方文档写明用自研搜索引擎，豆包用字节跳动的豆包搜索，百度的接口用百度搜索，元宝和千问的来源没有在本站查到的官方文档里写明。行业里没有一张权威的对照表，本页是 GEO学习网按“官方写明、第三方梳理、未公开”三档整理的结果。",
+      "url": "https://geoxuexi.net/glossary/ai-search-backends/"
     },
     {
       "slug": "tool-calling",
@@ -601,6 +759,26 @@
       "url": "https://geoxuexi.net/glossary/attribution/"
     },
     {
+      "slug": "synthetic-data",
+      "name": "合成数据",
+      "en": "Synthetic Data",
+      "aliases": [
+        "生成数据",
+        "人工合成数据",
+        "AI 生成数据",
+        "模型崩溃",
+        "Model Collapse",
+        "模型自噬",
+        "数据回流"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "合成数据是由模型或程序生成、而非从真实世界采集的数据，可以用来补充训练材料。2023 年的一项研究发现，模型反复用上一代模型生成的内容来训练，会逐代丢掉原始数据里少见的部分，作者称之为模型崩溃。对 GEO 来说，网上 AI 生成的雷同内容越多，真实的一手信息越值钱。",
+      "url": "https://geoxuexi.net/glossary/synthetic-data/"
+    },
+    {
       "slug": "baseline",
       "name": "基线",
       "en": "Baseline",
@@ -631,6 +809,29 @@
       "kind": "sourced",
       "definition": "极限词是对广告里“最好”“第一”“顶级”这类绝对化用语的俗称。《广告法》第九条第三项规定，广告不得使用“国家级”“最高级”“最佳”等用语，违反的对广告主处 20 万元以上 100 万元以下的罚款。市场监管总局的执法指南列出了不适用和可以不处罚的情形。",
       "url": "https://geoxuexi.net/glossary/superlative-terms/"
+    },
+    {
+      "slug": "penalty",
+      "name": "降权与惩罚",
+      "en": "Search Penalty",
+      "aliases": [
+        "降权",
+        "网站降权",
+        "被 K",
+        "K 站",
+        "搜索惩罚",
+        "人工处置",
+        "人工处罚",
+        "Manual Action",
+        "算法惩罚",
+        "Google Penalty"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "降权是站长对“网站排名或流量突然大幅下降”的俗称，惩罚指搜索引擎因网站违反规则而压低其排名或把它移出搜索结果。“降权”是行业俗称，没有权威定义；有明确官方定义的是 Google 的人工处置：人工审核员认定网站违反垃圾内容政策后采取的措施。被搜索引擎移出结果的网页，AI 联网搜索时也搜不到。",
+      "url": "https://geoxuexi.net/glossary/penalty/"
     },
     {
       "slug": "structured-data",
@@ -1033,6 +1234,28 @@
       "url": "https://geoxuexi.net/glossary/average-rank/"
     },
     {
+      "slug": "benchmark",
+      "name": "评测基准",
+      "en": "Benchmark",
+      "aliases": [
+        "基准测试",
+        "模型评测",
+        "评测集",
+        "跑分",
+        "榜单",
+        "Benchmark",
+        "MMLU",
+        "GEO-bench",
+        "模型排行榜"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "评测基准是一套固定的题目和评分办法，用来在同样的条件下比较不同的 AI 模型或方法，英文叫 benchmark。常见的有 2020 年发布、覆盖 57 个科目的 MMLU；GEO 的开山论文也自建了一套 GEO-bench 来检验优化方法。对 GEO 来说，榜单分数说明不了模型会不会推荐你，你自己的问题清单才是你的评测基准。",
+      "url": "https://geoxuexi.net/glossary/benchmark/"
+    },
+    {
       "slug": "content-flooding",
       "name": "铺量与霸屏",
       "aliases": [
@@ -1123,6 +1346,27 @@
       "url": "https://geoxuexi.net/glossary/paid-placement/"
     },
     {
+      "slug": "sandbox",
+      "name": "沙盒期",
+      "en": "Sandbox",
+      "aliases": [
+        "沙盒",
+        "沙盒效应",
+        "新站考察期",
+        "考察期",
+        "新站观察期",
+        "Google Sandbox",
+        "Sandbox Effect",
+        "新站期"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "沙盒期是 SEO 行业的俗称，指新网站上线后的一段时间里很难获得搜索排名和流量的现象，也叫考察期。这个词没有权威定义，Google 的搜索代言人公开说过不存在沙盒这样的机制，同时承认对新网站需要时间来了解。对 GEO 来说，新网站要先被搜索系统收录和信任，才谈得上被 AI 引用。",
+      "url": "https://geoxuexi.net/glossary/sandbox/"
+    },
+    {
       "slug": "product-card",
       "name": "商品卡与出卡率",
       "aliases": [
@@ -1157,6 +1401,27 @@
       "kind": "sourced",
       "definition": "上下文窗口是大模型生成回答时一次能参考的全部文字，包括问题、对话历史、搜到的资料和它正在写的回答，按 Token 计量，有上限。Anthropic 的文档把它比作模型的工作记忆。对 GEO 来说，它意味着搜到的网页只有一小部分能被读到，而且塞得越多读得越不准。",
       "url": "https://geoxuexi.net/glossary/context-window/"
+    },
+    {
+      "slug": "deep-thinking-deep-research",
+      "name": "深度思考与深度研究",
+      "en": "Thinking Mode / Deep Research",
+      "aliases": [
+        "深度思考",
+        "深度研究",
+        "思考模式",
+        "推理模式",
+        "推理模型",
+        "Deep Research",
+        "深入研究",
+        "思维链"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "深度思考是模型在给出回答之前先写出一段推理过程的模式；深度研究是 AI 自己分多步上网查资料、读几十上百个网页、最后写成带引用的报告的功能。前者多想，后者多查。两种模式下 AI 读的网页和引用的来源都可能和普通模式不同，测 GEO 效果时要固定用哪一种。",
+      "url": "https://geoxuexi.net/glossary/deep-thinking-deep-research/"
     },
     {
       "slug": "generative-engine",
@@ -1210,6 +1475,24 @@
       "kind": "sourced",
       "definition": "实体是现实中一个可以单独指认的对象，比如一家公司、一个人、一个地点；知识图谱是把大量实体和它们之间的关系存成一张网的数据库。Google 在 2012 年推出知识图谱，口号是“事物，而非字符串”。对做 GEO 的人来说，它意味着先让机器认准你是哪一个，再谈推荐。",
       "url": "https://geoxuexi.net/glossary/entity-knowledge-graph/"
+    },
+    {
+      "slug": "brand-correction",
+      "name": "说法纠错",
+      "aliases": [
+        "纠错",
+        "品牌说法纠错",
+        "AI 纠错",
+        "信息纠错",
+        "错误信息更正",
+        "AI 说错了"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "house",
+      "definition": "说法纠错是发现 AI 把品牌的事实说错之后，顺着回答的引用找到出错的网页并改正，让 AI 以后读到正确信息的工作。行业里没有统一流程。GEO学习网的做法：先确认和存证，再查源头，按事实错误、张冠李戴、编造内容分别处理，两到四周后复测。",
+      "url": "https://geoxuexi.net/glossary/brand-correction/"
     },
     {
       "slug": "accuracy-rate",
@@ -1428,6 +1711,26 @@
       "kind": "house",
       "definition": "推荐率是推荐类问题的回答里推荐了你的比例，首推率是把你排在第一位的比例。行业里没有统一算法。GEO学习网的算法：只统计不带品牌名的推荐类问题，按 AI 分开算，分母是有效回答数。",
       "url": "https://geoxuexi.net/glossary/recommendation-rate/"
+    },
+    {
+      "slug": "inference",
+      "name": "推理",
+      "en": "Inference",
+      "aliases": [
+        "模型推理",
+        "AI 推理",
+        "推理阶段",
+        "推断",
+        "Inference",
+        "推理成本",
+        "推理和训练"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "推理是训练好的模型拿到新的输入、运行并生成结果的过程，英文是 inference。训练是模型学习的阶段，推理是模型干活的阶段；推理时模型只运用已经学到的东西，不会学进新知识。对 GEO 来说，AI 每次回答都是一次独立的推理，你的网页是在这一刻被搜到、读到的，没有被模型“记住”。",
+      "url": "https://geoxuexi.net/glossary/inference/"
     },
     {
       "slug": "backlink-brand-mention",
@@ -1730,6 +2033,26 @@
       "url": "https://geoxuexi.net/glossary/training-data-cutoff/"
     },
     {
+      "slug": "training-corpus-copyright",
+      "name": "训练语料与版权",
+      "en": "Training Data and Copyright",
+      "aliases": [
+        "训练数据版权",
+        "语料版权",
+        "AI 训练版权",
+        "训练数据合法来源",
+        "拒绝 AI 训练",
+        "GPTBot",
+        "AI 训练退出"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "训练语料与版权，指 AI 公司用网上的文章、图片等内容训练模型时涉及的著作权问题。中国的《生成式人工智能服务管理暂行办法》第七条要求训练数据来源合法、不得侵害他人的知识产权。网站可以在 robots.txt 里单独拒绝用于训练的爬虫；拒绝训练和拒绝被搜索引用是两个独立的开关。",
+      "url": "https://geoxuexi.net/glossary/training-corpus-copyright/"
+    },
+    {
       "slug": "core-web-vitals",
       "name": "页面体验（Core Web Vitals）",
       "en": "Core Web Vitals",
@@ -1966,6 +2289,23 @@
       "url": "https://geoxuexi.net/glossary/pretraining/"
     },
     {
+      "slug": "raw-answer",
+      "name": "原始回答",
+      "aliases": [
+        "原始回答记录",
+        "回答原文",
+        "原始数据",
+        "回答存档",
+        "原始回答截图"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "原始回答是 AI 在某一次提问中给出的完整回答原文，连同引用链接和提问条件一起保存下来的记录。行业里没有统一的格式。GEO学习网的做法：每条记录包含问题原文、AI 和模式、时间、回答全文、引用链接和轮次，所有汇总数字都能回到这些记录上核对。",
+      "url": "https://geoxuexi.net/glossary/raw-answer/"
+    },
+    {
       "slug": "position-holding",
       "name": "占位",
       "aliases": [
@@ -2020,6 +2360,26 @@
       "kind": "jargon",
       "definition": "长尾问题是单个来看问的人很少、内容却很具体的问题，比如“滨江晚上十点后还接诊的宠物医院”。这是从 SEO 的“长尾关键词”沿用来的行业俗称，没有权威定义。“长尾”一词出自克里斯·安德森 2004 年发表在《连线》杂志上的文章。",
       "url": "https://geoxuexi.net/glossary/long-tail-question/"
+    },
+    {
+      "slug": "knowledge-base",
+      "name": "知识库",
+      "en": "Knowledge Base",
+      "aliases": [
+        "企业知识库",
+        "AI 知识库",
+        "私有知识库",
+        "RAG 知识库",
+        "文档库",
+        "外挂知识库",
+        "Knowledge Base"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "知识库是整理好、建了索引、供 AI 在回答前检索的一批资料，通常是企业自己的文档。它是 RAG 的资料那一端：2020 年提出 RAG 的论文把这部分叫作模型参数之外的记忆。企业自建的知识库只服务自己的应用，公开的 AI 助手联网时查的是整个互联网，没有可以替它上传资料的公共知识库。",
+      "url": "https://geoxuexi.net/glossary/knowledge-base/"
     },
     {
       "slug": "question-kinds",
@@ -2236,6 +2596,26 @@
       "url": "https://geoxuexi.net/glossary/ai-hallucination/"
     },
     {
+      "slug": "ai-browser",
+      "name": "AI 浏览器",
+      "en": "AI Browser",
+      "aliases": [
+        "智能体浏览器",
+        "Agentic Browser",
+        "AI 原生浏览器",
+        "浏览器智能体",
+        "Comet",
+        "ChatGPT Atlas",
+        "AI 代操作"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "AI 浏览器是内置了 AI 助手的网页浏览器，助手能读懂当前打开的网页，并替用户执行点击、填表、比较、下单等操作。代表产品有 Perplexity 在 2025 年 7 月发布的 Comet；OpenAI 在 2025 年 10 月发布的 ChatGPT Atlas 已于 2026 年停止服务，相关能力并入 ChatGPT。对 GEO 来说，访问你网站的可能是替用户办事的 AI。",
+      "url": "https://geoxuexi.net/glossary/ai-browser/"
+    },
+    {
       "slug": "ai-crawler",
       "name": "AI 爬虫与 UA",
       "en": "AI Crawler / User-Agent",
@@ -2351,6 +2731,25 @@
       "kind": "sourced",
       "definition": "API 是一个软件开放给其他软件调用的接口，规定了怎样发请求、会得到什么样的回复。大模型的 API 让程序不经过 App，直接把问题发给模型并取回回答。GEO 监测工具大多通过 API 批量提问，得到的结果和用户在 App 里看到的可能不同，两种口径的数字不能混着比。",
       "url": "https://geoxuexi.net/glossary/api/"
+    },
+    {
+      "slug": "app-vs-api",
+      "name": "App 口径与接口口径",
+      "aliases": [
+        "App 口径",
+        "接口口径",
+        "API 口径",
+        "客户端口径",
+        "App 测试",
+        "API 测试",
+        "测量口径"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "App 口径是在 AI 的手机或网页应用里像普通用户一样提问得到的结果，接口口径是通过开发者接口（API）用程序提问得到的结果。两种口径的回答和引用可能差别很大，行业里没有统一规定用哪一种。GEO学习网的做法：一份报告只用一种口径并写明，换口径就重做基线。",
+      "url": "https://geoxuexi.net/glossary/app-vs-api/"
     },
     {
       "slug": "canonical",
