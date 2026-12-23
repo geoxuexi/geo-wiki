@@ -4,8 +4,8 @@
 
 **GEO（生成式引擎优化）中文术语词典：每个词一句话讲清楚，并标明出处**
 
-[![词条](https://img.shields.io/badge/词条-169-2563eb)](https://geoxuexi.net/glossary/)
-[![更新](https://img.shields.io/badge/更新-2026--12--22-16a34a)](https://geoxuexi.net/glossary/)
+[![词条](https://img.shields.io/badge/词条-189-2563eb)](https://geoxuexi.net/glossary/)
+[![更新](https://img.shields.io/badge/更新-2026--12--23-16a34a)](https://geoxuexi.net/glossary/)
 [![目标](https://img.shields.io/badge/目标-300_个-f59e0b)](#这是什么)
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-64748b)](LICENSE)
 [![网站](https://img.shields.io/badge/网站-geoxuexi.net-0ea5e9)](https://geoxuexi.net/)
@@ -16,7 +16,7 @@
 
 ## 这是什么
 
-GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 169 个词条，目标 300 个，每天更新。
+GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 189 个词条，目标 300 个，每天更新。
 
 本仓库只放**词条名、一句话定义和链接**。完整的解释（例子、和 GEO 有什么关系、容易混淆的地方、参考来源）在 [GEO学习网](https://geoxuexi.net/glossary/) 的词条页，点词条名就能打开。
 
@@ -31,17 +31,17 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 ## 目录
 
 - [基础概念](#基础概念)（7）
-- [AI 怎么回答](#ai-怎么回答)（13）
-- [网站技术](#网站技术)（11）
-- [内容与渠道](#内容与渠道)（20）
-- [指标与测量](#指标与测量)（24）
+- [AI 怎么回答](#ai-怎么回答)（14）
+- [网站技术](#网站技术)（12）
+- [内容与渠道](#内容与渠道)（27）
+- [指标与测量](#指标与测量)（32）
 - [行业与黑话](#行业与黑话)（15）
-- [合规](#合规)（13）
+- [合规](#合规)（15）
 - [SEO 基础](#seo-基础)（27）
-- [搜索引擎原理](#搜索引擎原理)（13）
+- [搜索引擎原理](#搜索引擎原理)（14）
 - [AI 模型与应用](#ai-模型与应用)（26）
 
-按领域：GEO 65 · SEO 43 · 搜索引擎 24 · AI 技术 37
+按领域：GEO 82 · SEO 45 · 搜索引擎 25 · AI 技术 37
 
 ## 基础概念
 
@@ -65,6 +65,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**深度思考与深度研究**](https://geoxuexi.net/glossary/deep-thinking-deep-research/) | Thinking Mode / Deep Research、深度思考、深度研究 | 深度思考是模型在给出回答之前先写出一段推理过程的模式；深度研究是 AI 自己分多步上网查资料、读几十上百个网页、最后写成带引用的报告的功能。 | 入门 | 有出处 |
 | [**实体与知识图谱**](https://geoxuexi.net/glossary/entity-knowledge-graph/) | Entity & Knowledge Graph、实体、知识图谱 | 实体是现实中一个可以单独指认的对象，比如一家公司、一个人、一个地点；知识图谱是把大量实体和它们之间的关系存成一张网的数据库。 | 中级 | 有出处 |
 | [**搜索层与回答层**](https://geoxuexi.net/glossary/search-vs-answer-layer/) | Search Layer vs. Answer Layer、搜索层、回答层 | 搜索层是 AI 联网时去搜索、拿回一批候选网页的那一步，回答层是模型读完这些网页、写出回答并标出引用的那一步。 | 中级 | 无统一口径 |
+| [**同名混淆**](https://geoxuexi.net/glossary/brand-disambiguation/) | 张冠李戴、同名品牌 | 同名混淆是 AI 把名字相同或相近的两个品牌、两家店当成同一个，把别家的地址、评价或负面信息安到你头上。 | 入门 | 无统一口径 |
 | [**训练数据与知识截止**](https://geoxuexi.net/glossary/training-data-cutoff/) | Training Data & Knowledge Cutoff、训练数据、训练语料 | 训练数据是大模型在训练阶段读过的全部资料；知识截止是这些资料收集到的最后日期，模型不联网时，对这之后发生的事并不知情。 | 入门 | 有出处 |
 | [**引用列表**](https://geoxuexi.net/glossary/citation-list/) | 参考资料、来源列表 | 引用列表是 AI 回答旁边或下方列出的那组参考网页链接，各家产品叫“参考资料”“来源”“搜索结果”等。 | 入门 | 行业俗称 |
 | [**重排**](https://geoxuexi.net/glossary/rerank/) | Rerank、重排序、二次排序 | 重排是 AI 搜到一批网页后，按与问题的相关程度重新排序、只留下前几名的步骤。 | 中级 | 有出处 |
@@ -85,6 +86,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**抓取与收录**](https://geoxuexi.net/glossary/crawl-and-index/) | Crawling & Indexing、爬取、索引 | 抓取是搜索引擎的爬虫下载你的网页，收录是它分析网页后存进索引库。 | 入门 | 有出处 |
 | [**AI 爬虫与 UA**](https://geoxuexi.net/glossary/ai-crawler/) | AI Crawler / User-Agent、爬虫、蜘蛛 | AI 爬虫是 AI 公司和搜索引擎用来自动抓取网页的程序，UA（User-Agent）是它访问时报上的名字，比如字节跳动的 Bytespider、百度的 Baiduspider。 | 入门 | 有出处 |
 | [**canonical（规范网址）**](https://geoxuexi.net/glossary/canonical/) | Canonical URL、规范网址、规范链接 | canonical 是网页头部的一个标记，用来告诉搜索引擎：内容相同或高度相似的几个网址里，哪一个是你希望被收录的正本。 | 中级 | 有出处 |
+| [**ICP 备案**](https://geoxuexi.net/glossary/icp-filing/) | 网站备案、域名备案 | ICP 备案是非经营性网站依照《互联网信息服务管理办法》向电信主管部门办理的备案手续，网站首页底部的“某 ICP 备某号”就是备案编号。 | 入门 | 有出处 |
 | [**llms.txt**](https://geoxuexi.net/glossary/llms-txt/) | — | llms.txt 是 2024 年 9 月由 Jeremy Howard 提出的提案：在网站根目录放一份给大模型看的 Markdown 导读。 | 入门 | 有出处 |
 | [**robots.txt**](https://geoxuexi.net/glossary/robots-txt/) | 爬虫协议、机器人协议 | robots.txt 是放在网站根目录的一个文本文件，按爬虫的名字写明哪些网址可以抓、哪些不可以。 | 入门 | 有出处 |
 | [**sitemap**](https://geoxuexi.net/glossary/sitemap/) | Sitemap、网站地图、站点地图 | sitemap（网站地图）是一个列出网站全部重要网址的文件，通常是 sitemap.xml，用来帮搜索引擎发现页面。 | 入门 | 有出处 |
@@ -93,24 +95,31 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 
 | 词条 | 英文 / 别名 | 一句话定义 | 级别 | 出处 |
 |---|---|---|---|---|
+| [**百科词条**](https://geoxuexi.net/glossary/encyclopedia-entry/) | 百度百科、抖音百科 | 百科词条是百度百科、抖音百科这类网络百科上介绍一个人、一家公司或一个概念的页面，由用户编辑、平台审核。 | 入门 | 行业俗称 |
 | [**榜单文章**](https://geoxuexi.net/glossary/listicle-article/) | Listicle、榜单文、排行榜文章 | 榜单文章是把同一品类的若干品牌或产品排成名单、逐个点评的文章，常见标题是“某某推荐榜”“十大品牌”。 | 入门 | 行业俗称 |
 | [**答案前置**](https://geoxuexi.net/glossary/answer-first/) | 结论先行、先给答案 | 答案前置是一种写法：文章和每个小节的开头，先用一两句话直接回答问题，再展开理由和细节。 | 入门 | 行业俗称 |
 | [**第三方背书**](https://geoxuexi.net/glossary/third-party-endorsement/) | Third-Party Endorsement、背书、信任背书 | 第三方背书是指由你之外的人或机构为你作证：媒体报道、行业奖项、检测报告、用户评价、专家推荐。 | 入门 | 行业俗称 |
+| [**点评平台**](https://geoxuexi.net/glossary/review-platform/) | 点评网站、点评类平台 | 点评平台是让顾客给商家打分、写评价，并展示商家地址、营业时间、价格等资料的网站和 App，比如大众点评、美团。 | 入门 | 行业俗称 |
+| [**对比页与替代页**](https://geoxuexi.net/glossary/comparison-page/) | Comparison Page、对比页、替代页 | 对比页是把自家产品和某个竞品逐项比较的网页，替代页是回答“某产品有什么替代品”的网页。 | 中级 | 行业俗称 |
 | [**发稿平台**](https://geoxuexi.net/glossary/publishing-platform/) | 软文平台、软文发布平台 | 发稿平台是代客户把稿件发布到新闻网站、门户频道和自媒体号上的中介服务，通常按篇收费，也叫软文发布平台。 | 入门 | 行业俗称 |
 | [**高权重平台**](https://geoxuexi.net/glossary/high-authority-platform/) | 高权重平台、高权重站点 | 高权重平台是 GEO 行业对“内容更容易被 AI 引用的网站”的俗称，没有权威定义，各家 AI 也没有公布过这样的名单。 | 入门 | 行业俗称 |
+| [**官网**](https://geoxuexi.net/glossary/official-site/) | Official Website、官方网站、企业官网 | 官网是企业自己拥有域名、自己决定内容的网站。 | 入门 | 行业俗称 |
 | [**开发者社区**](https://geoxuexi.net/glossary/developer-community/) | 技术社区、阿里云开发者社区 | 开发者社区是面向程序员的技术内容平台，注册用户可以自己发文章，如阿里云开发者社区、腾讯云开发者社区、CSDN。 | 入门 | 行业俗称 |
 | [**可引用性**](https://geoxuexi.net/glossary/citability/) | Citability、可摘录性、可引用 | 可引用性指一段内容有多容易被 AI 原样摘出来、放进回答并标注出处。 | 入门 | 行业俗称 |
 | [**内容新鲜度**](https://geoxuexi.net/glossary/content-freshness/) | Content Freshness、新鲜度、内容时效 | 内容新鲜度指一篇内容离现在有多近、里面的信息是否还成立。 | 入门 | 行业俗称 |
+| [**品牌事实表**](https://geoxuexi.net/glossary/brand-fact-sheet/) | 事实表、产品事实表 | 品牌事实表是一页公开的网页，用文字写明关于品牌或产品的基本事实：标准名称和别名、一句话定义、适合谁、版本和价格、地址电话等，并标明更新日期。 | 中级 | 无统一口径 |
 | [**软文与发稿**](https://geoxuexi.net/glossary/paid-placement/) | 软文、发稿 | 软文是写得像普通文章的推广稿，发稿是付费把稿件发布到媒体网站和内容平台上。 | 入门 | 行业俗称 |
 | [**说法纠错**](https://geoxuexi.net/glossary/brand-correction/) | 纠错、品牌说法纠错 | 说法纠错是发现 AI 把品牌的事实说错之后，顺着回答的引用找到出错的网页并改正，让 AI 以后读到正确信息的工作。 | 入门 | 无统一口径 |
 | [**外链与品牌提及**](https://geoxuexi.net/glossary/backlink-brand-mention/) | Backlinks & Brand Mentions、外链、反向链接 | 外链是别的网站上指向你网站的链接，品牌提及是别的网页在文字里写到你的名字，不一定带链接。 | 入门 | 有出处 |
 | [**网站权重**](https://geoxuexi.net/glossary/site-authority/) | Site Authority、权重、百度权重 | 网站权重是行业里对一个网站在搜索引擎眼中综合分量的俗称，没有权威定义。 | 入门 | 行业俗称 |
+| [**问答平台**](https://geoxuexi.net/glossary/qa-platform/) | 问答社区、问答网站 | 问答平台是用户提问、其他用户回答的网站，比如知乎、百度知道。 | 入门 | 行业俗称 |
 | [**新闻源**](https://geoxuexi.net/glossary/news-source/) | News Source、百度新闻源、新闻源收录 | 新闻源原指被百度新闻收入独立数据库的媒体网站，上面的文章会进入百度新闻搜索。 | 入门 | 行业俗称 |
 | [**一手数据**](https://geoxuexi.net/glossary/first-party-data/) | 原创数据、独家数据 | 一手数据是你自己测量、记录或调查得到的数据，别处查不到，别人要用只能引用你。 | 入门 | 行业俗称 |
 | [**用户生成内容（UGC）**](https://geoxuexi.net/glossary/ugc/) | User-Generated Content、用户生成内容、用户原创内容 | UGC 是用户生成内容的缩写，指普通用户而非专业机构创作并公开发布的内容，如问答、帖子、评价、笔记。 | 入门 | 有出处 |
 | [**长尾问题**](https://geoxuexi.net/glossary/long-tail-question/) | Long-tail Question、长尾词、长尾关键词 | 长尾问题是单个来看问的人很少、内容却很具体的问题，比如“滨江晚上十点后还接诊的宠物医院”。 | 入门 | 行业俗称 |
 | [**主题权威**](https://geoxuexi.net/glossary/topical-authority/) | Topical Authority、话题权威、主题权威性 | 主题权威是说一个网站在某个特定话题上内容全面、可信，因而在这个话题的搜索结果和 AI 回答里反复被选作来源。 | 中级 | 行业俗称 |
 | [**自媒体号**](https://geoxuexi.net/glossary/self-media-account/) | 自媒体账号、搜狐号 | 自媒体号是个人或机构在内容平台上开设、自己发布内容的账号，如搜狐号、百家号、头条号、网易号。 | 入门 | 行业俗称 |
+| [**作者署名**](https://geoxuexi.net/glossary/author-byline/) | Byline、署名、作者信息 | 作者署名是在文章显眼的位置写明作者是谁，并说明其身份和专业背景。 | 入门 | 有出处 |
 | [**E-E-A-T**](https://geoxuexi.net/glossary/e-e-a-t/) | Experience, Expertise, Authoritativeness, Trustworthiness、EEAT、E-A-T | E-E-A-T 是经验、专业、权威、可信四个英文词的缩写，是 Google 用来描述优质内容特征的框架。 | 入门 | 有出处 |
 | [**FAQ 页**](https://geoxuexi.net/glossary/faq-page/) | FAQ Page、FAQ、常见问题 | FAQ 页是把客户常问的问题和答案一条条列出来的页面或页面区块，可以用 schema.org 的 FAQPage 类型做结构化标记。 | 入门 | 有出处 |
 
@@ -119,6 +128,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | 词条 | 英文 / 别名 | 一句话定义 | 级别 | 出处 |
 |---|---|---|---|---|
 | [**点击率（CTR）**](https://geoxuexi.net/glossary/ctr/) | Click-Through Rate、点击率、CTR | 点击率是点击次数除以展示次数，说明看到你的链接的人里有多少点了进来。 | 入门 | 有出处 |
+| [**对照组**](https://geoxuexi.net/glossary/control-group/) | Control Group、对照、对照实验 | 对照组是一组你没有动过的测量对象，用来和你做了改动的那一组比较，分辨变化来自你的工作还是来自别的原因。 | 中级 | 无统一口径 |
 | [**多轮测试与回答波动**](https://geoxuexi.net/glossary/multi-round-testing/) | Multi-round Testing、多轮测试、回答波动 | 回答波动指同一个问题、同一个 AI、同样的设置，隔一段时间再问，回答和引用的网页都会变。 | 入门 | 无统一口径 |
 | [**复测**](https://geoxuexi.net/glossary/retest/) | 重测、再测 | 复测是隔一段时间，用和基线完全相同的问题、AI、设置和轮数，把 AI 的回答再测一遍，用来比较前后变化。 | 入门 | 无统一口径 |
 | [**归因**](https://geoxuexi.net/glossary/attribution/) | Attribution、效果归因、来源归因 | 归因是判断一个客户、一笔订单是由哪个渠道带来的。 | 中级 | 无统一口径 |
@@ -126,22 +136,29 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**竞品对比**](https://geoxuexi.net/glossary/competitor-comparison/) | Competitor Comparison、竞品分析、同行对比 | 竞品对比是在 GEO 测量里，用同一份问题清单同时记录你和选定同行的表现，并专门测“A 和 B 哪个好”这类对比问题。 | 中级 | 无统一口径 |
 | [**可见度**](https://geoxuexi.net/glossary/visibility/) | Visibility、AI 可见度、AI 可见性 | 可见度指品牌或网页在 AI 回答里出现的程度，是 GEO 效果的总称。 | 入门 | 有出处 |
 | [**来源不明流量与 UTM**](https://geoxuexi.net/glossary/dark-traffic-utm/) | Dark Traffic & UTM、暗流量、直接访问 | 来源不明流量是统计工具认不出从哪里来的访问，通常被记成“直接访问”，行业里俗称暗流量。 | 中级 | 有出处 |
+| [**来源类型**](https://geoxuexi.net/glossary/source-type/) | 信源类型、来源分类 | 来源类型是把 AI 回答引用的网页按网站性质分类，比如自己的网站、内容平台、技术社区、垂直网站、媒体新闻、百科和官方，再按 AI 分别统计各类的占比。 | 入门 | 无统一口径 |
 | [**零点击**](https://geoxuexi.net/glossary/zero-click/) | Zero-click、零点击搜索、Zero-click Search | 零点击是用户搜索或提问之后，没有点开任何结果链接就结束了。 | 入门 | 有出处 |
+| [**目标问题**](https://geoxuexi.net/glossary/target-question/) | 重点问题、优先问题 | 目标问题是从问题清单里挑出来、近期集中写内容去争取的那几个问题。 | 入门 | 无统一口径 |
 | [**品牌问题与非品牌问题**](https://geoxuexi.net/glossary/branded-vs-unbranded/) | Branded vs. Unbranded Prompts、品牌问题、非品牌问题 | 品牌问题是问法里带着你的品牌名的问题，非品牌问题是不带品牌名、只说品类或需求的问题。 | 入门 | 无统一口径 |
 | [**平均排名与 Top 3**](https://geoxuexi.net/glossary/average-rank/) | Average Position / Top 3、平均排名、平均位置 | 平均排名是 AI 在推荐名单里把你排在第几位的平均值，Top 3 率是把你排进前三位的回答所占的比例。 | 中级 | 无统一口径 |
 | [**情感倾向**](https://geoxuexi.net/glossary/sentiment/) | Sentiment、情感分析、情感得分 | 情感倾向是 AI 提到你的回答里，对你的态度是正面、中性还是负面。 | 中级 | 无统一口径 |
 | [**说法准确率**](https://geoxuexi.net/glossary/accuracy-rate/) | 事实准确率、信息准确率 | 说法准确率是 AI 提到你的回答里，关于你的信息完全正确的比例。 | 入门 | 无统一口径 |
 | [**提及份额与引用份额**](https://geoxuexi.net/glossary/mention-share/) | Share of Voice、提及份额、引用份额 | 提及份额是你被提到的次数占你和同行被提到总次数的比例，引用份额是你的网站被引用的次数占同一范围内全部引用次数的比例。 | 中级 | 无统一口径 |
 | [**提及率与引用率**](https://geoxuexi.net/glossary/citation-rate/) | 品牌提及率、引用率 | 提及率 = AI 回答里提到你的比例；引用率 = AI 回答里引用了你网页的比例。 | 入门 | 无统一口径 |
+| [**投入产出**](https://geoxuexi.net/glossary/geo-roi/) | ROI、投资回报率 | GEO 的投入产出，是把做 GEO 花的人力和费用，和 AI 这个渠道多带来的客户毛利放在一起比。 | 入门 | 无统一口径 |
 | [**推荐率与首推率**](https://geoxuexi.net/glossary/recommendation-rate/) | 推荐率、首推率 | 推荐率是推荐类问题的回答里推荐了你的比例，首推率是把你排在第一位的比例。 | 入门 | 无统一口径 |
 | [**问题清单**](https://geoxuexi.net/glossary/question-list/) | Prompt Set、题库、提示词库 | 问题清单是一组固定的、贴近客户真实问法的问题，用来反复向 AI 提问并统计结果。 | 入门 | 行业俗称 |
+| [**验收**](https://geoxuexi.net/glossary/acceptance-criteria/) | 验收标准、效果验收 | GEO 验收是在约定的时间点，用开始前定好的问题清单和测量口径，检查服务商或员工交付的工作和结果。 | 入门 | 无统一口径 |
+| [**样本量**](https://geoxuexi.net/glossary/sample-size/) | Sample Size、样本数、回答数 | 样本量是一次测量里拿来计算的有效回答的条数，等于问题数乘以每题的轮数，再减去无效回答。 | 中级 | 无统一口径 |
 | [**引荐流量**](https://geoxuexi.net/glossary/referral-traffic/) | Referral Traffic、推荐流量、外部链接流量 | 引荐流量是用户点击其他网站或应用里的非广告链接来到你网站的访问。 | 中级 | 有出处 |
 | [**引用位置**](https://geoxuexi.net/glossary/citation-position/) | Citation Position、引用位置、出现位置 | 引用位置是你的品牌或网页出现在 AI 回答里的先后位置。 | 中级 | 无统一口径 |
 | [**有效回答**](https://geoxuexi.net/glossary/valid-answer/) | Valid Answer、有效回答数、有效样本 | 有效回答是 AI 正常给出、可以用来统计的回答，是提及率、引用率、推荐率等指标的分母。 | 中级 | 无统一口径 |
 | [**有效询盘**](https://geoxuexi.net/glossary/qualified-lead/) | Qualified Lead、有效线索、有效咨询 | 有效询盘是能联系上、问的是你在卖的东西、又在你服务范围内的客户咨询。 | 中级 | 无统一口径 |
 | [**原始回答**](https://geoxuexi.net/glossary/raw-answer/) | 原始回答记录、回答原文 | 原始回答是 AI 在某一次提问中给出的完整回答原文，连同引用链接和提问条件一起保存下来的记录。 | 入门 | 无统一口径 |
 | [**转化率（CVR）**](https://geoxuexi.net/glossary/cvr/) | Conversion Rate、转化率、CVR | 转化率是完成目标动作的次数除以访问或点击的次数，目标动作可以是下单、留电话、预约。 | 入门 | 有出处 |
+| [**AI 体检**](https://geoxuexi.net/glossary/geo-checkup/) | GEO 体检、AI 品牌体检 | AI 体检是用一组固定的问题去问几个 AI，把回答记下来，查清 AI 认不认识你、推荐时有没有你、说得对不对、引用了哪些来源。 | 入门 | 无统一口径 |
 | [**App 口径与接口口径**](https://geoxuexi.net/glossary/app-vs-api/) | App 口径、接口口径 | App 口径是在 AI 的手机或网页应用里像普通用户一样提问得到的结果，接口口径是通过开发者接口（API）用程序提问得到的结果。 | 中级 | 无统一口径 |
+| [**GEO 效果报告**](https://geoxuexi.net/glossary/geo-report/) | GEO 报告、效果报告 | GEO 效果报告是定期汇总 AI 回答测量结果和当期工作的文件，通常按周或按月出。 | 入门 | 无统一口径 |
 
 ## 行业与黑话
 
@@ -173,9 +190,11 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**广告标识**](https://geoxuexi.net/glossary/ad-disclosure/) | Ad Disclosure、广告标注、标明广告 | 广告标识是在付费推广的内容上显著标明“广告”二字，让读者能认出它是广告。 | 入门 | 有出处 |
 | [**极限词**](https://geoxuexi.net/glossary/superlative-terms/) | 绝对化用语、极限用语 | 极限词是对广告里“最好”“第一”“顶级”这类绝对化用语的俗称。 | 入门 | 有出处 |
 | [**内容水印**](https://geoxuexi.net/glossary/content-watermark/) | Content Watermark、数字水印、AI 水印 | 内容水印是嵌在文字、图片、音频、视频里的记号，用来标明内容的来历，可以肉眼可见，也可以只有机器检测得出。 | 高级 | 有出处 |
+| [**商业诋毁**](https://geoxuexi.net/glossary/commercial-defamation/) | 诋毁竞争对手、贬低同行 | 商业诋毁是经营者编造、传播，或者指使他人编造、传播虚假信息或误导性信息，损害其他经营者的商业信誉、商品声誉的行为，由《反不正当竞争法》第十二条禁止，可处十万元以上的罚款。 | 中级 | 有出处 |
 | [**虚假评价**](https://geoxuexi.net/glossary/fake-reviews/) | 刷好评、刷单 | 虚假评价是编造的、或者用好处换来的用户评价，包括刷好评、好评返现、雇人写“亲测”帖。 | 入门 | 有出处 |
 | [**虚假宣传**](https://geoxuexi.net/glossary/false-advertising/) | 虚假广告、引人误解的宣传 | 虚假宣传是对商品或服务作虚假或者引人误解的宣传，欺骗、误导消费者。 | 入门 | 有出处 |
 | [**训练语料与版权**](https://geoxuexi.net/glossary/training-corpus-copyright/) | Training Data and Copyright、训练数据版权、语料版权 | 训练语料与版权，指 AI 公司用网上的文章、图片等内容训练模型时涉及的著作权问题。 | 中级 | 有出处 |
+| [**医疗广告**](https://geoxuexi.net/glossary/medical-advertising/) | 医疗广告审查、医疗广告审查证明 | 医疗广告是利用各种媒介或形式，直接或间接介绍医疗机构或医疗服务的广告。 | 中级 | 有出处 |
 | [**隐藏文本与提示词注入**](https://geoxuexi.net/glossary/hidden-text-prompt-injection/) | Hidden Text / Prompt Injection、隐藏指令、提示注入 | 隐藏文本是网页里人看不见、机器读得到的文字。 | 中级 | 有出处 |
 | [**语料投毒**](https://geoxuexi.net/glossary/data-poisoning/) | data poisoning、数据投毒 | 语料投毒指故意向网上投放虚假或误导性内容，让 AI 抓取后在回答中复述。 | 入门 | 有出处 |
 | [**AI 生成内容标识**](https://geoxuexi.net/glossary/ai-content-label/) | AI-Generated Content Labeling、AI 标识、AIGC 标识 | AI 生成内容标识是给人工智能生成的文字、图片、音频、视频加上的标记，分为用户看得见的显式标识和写在文件数据里的隐式标识。 | 入门 | 有出处 |
@@ -226,6 +245,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**权威性信号**](https://geoxuexi.net/glossary/authority-signals/) | Authority Signals、权威信号、信任信号 | 权威性信号是搜索引擎和 AI 用来推断一个网站或一篇内容是否可信的各种线索，比如有没有其他知名网站链接或提到它。 | 中级 | 行业俗称 |
 | [**时效性**](https://geoxuexi.net/glossary/query-freshness/) | Query Freshness、查询时效性、时效性需求 | 时效性是搜索引擎对一个查询需不需要新内容的判断：新闻、价格、赛事这类问题优先展示新近的网页，定义、原理这类问题则不必。 | 中级 | 有出处 |
 | [**搜索 API**](https://geoxuexi.net/glossary/search-api/) | Search API、搜索接口、联网搜索 API | 搜索 API 是搜索引擎开放给程序调用的接口：程序发去一个搜索词，接口返回一组结果，每条带标题、网址、摘要等信息。 | 中级 | 有出处 |
+| [**索引库**](https://geoxuexi.net/glossary/search-index/) | Search Index、索引、搜索索引 | 索引库是搜索引擎把抓取到的网页分析之后存起来、供用户搜索时查找的数据库。 | 入门 | 有出处 |
 | [**网页快照**](https://geoxuexi.net/glossary/page-snapshot/) | Cached page / page snapshot、快照、百度快照 | 网页快照是搜索引擎抓取网页时保存下来的一份副本，记录的是抓取那一刻页面的样子。 | 入门 | 有出处 |
 | [**语义检索与关键词检索**](https://geoxuexi.net/glossary/semantic-vs-keyword-search/) | Semantic vs. Keyword Search、语义检索、语义搜索 | 关键词检索按字面找：查询里的词在哪些文档里出现、出现得多不多。 | 中级 | 有出处 |
 | [**抓取配额**](https://geoxuexi.net/glossary/crawl-budget/) | Crawl Budget、抓取预算、爬取预算 | 抓取配额是搜索引擎的爬虫在一段时间内能够并且愿意在一个网站上抓取的网址范围。 | 中级 | 有出处 |

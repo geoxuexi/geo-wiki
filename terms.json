@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-22",
-  "count": 169,
+  "updated": "2026-12-23",
+  "count": 189,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -147,6 +147,26 @@
       "kind": "sourced",
       "definition": "白帽 GEO 用真实、可核实的信息让 AI 更容易找到和理解你；黑帽 GEO 用虚假内容、批量铺稿、伪造评价操纵 AI。2026 年的 GEO 团体标准明确划分了两者的边界。附对照表和自查清单。",
       "url": "https://geoxuexi.net/glossary/white-black-hat/"
+    },
+    {
+      "slug": "encyclopedia-entry",
+      "name": "百科词条",
+      "aliases": [
+        "百度百科",
+        "抖音百科",
+        "百科",
+        "品牌百科",
+        "企业百科",
+        "百科创建",
+        "代做百科",
+        "百科类平台"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "百科词条是百度百科、抖音百科这类网络百科上介绍一个人、一家公司或一个概念的页面，由用户编辑、平台审核。在 GEO 行业里它被当作一类信源，这个用法是行业俗称。百度百科官方多次表示创建和修改词条免费，没有付费代编业务。",
+      "url": "https://geoxuexi.net/glossary/encyclopedia-entry/"
     },
     {
       "slug": "listicle-article",
@@ -411,6 +431,65 @@
       "kind": "sourced",
       "definition": "点击率是点击次数除以展示次数，说明看到你的链接的人里有多少点了进来。Google Search Console 的定义就是这个算式。AI 直接给答案之后，展示还在、点击变少，国内 AI 又不提供点击数据，所以做 GEO 不能只拿点击率衡量效果。",
       "url": "https://geoxuexi.net/glossary/ctr/"
+    },
+    {
+      "slug": "review-platform",
+      "name": "点评平台",
+      "aliases": [
+        "点评网站",
+        "点评类平台",
+        "大众点评",
+        "美团",
+        "团购平台",
+        "本地生活平台",
+        "口碑平台"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "点评平台是让顾客给商家打分、写评价，并展示商家地址、营业时间、价格等资料的网站和 App，比如大众点评、美团。在 GEO 行业里它是一类信源的俗称，没有权威定义。AI 回答“附近哪家好”时常引用这类页面，上面的资料错了，AI 也会跟着说错。",
+      "url": "https://geoxuexi.net/glossary/review-platform/"
+    },
+    {
+      "slug": "comparison-page",
+      "name": "对比页与替代页",
+      "en": "Comparison Page",
+      "aliases": [
+        "对比页",
+        "替代页",
+        "对比文章",
+        "竞品对比页",
+        "替代品页",
+        "A vs B",
+        "选型文章",
+        "Alternatives Page"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "对比页是把自家产品和某个竞品逐项比较的网页，替代页是回答“某产品有什么替代品”的网页。这两个叫法是行业俗称，没有权威定义。它们对应的是用户快要做决定时问 AI 的问题，写的时候受广告法关于不得贬低他人的约束。",
+      "url": "https://geoxuexi.net/glossary/comparison-page/"
+    },
+    {
+      "slug": "control-group",
+      "name": "对照组",
+      "en": "Control Group",
+      "aliases": [
+        "对照",
+        "对照实验",
+        "对照问题",
+        "空白对照",
+        "前后对比",
+        "控制组"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "对照组是一组你没有动过的测量对象，用来和你做了改动的那一组比较，分辨变化来自你的工作还是来自别的原因。GEO 里怎么设对照，行业里没有统一口径。GEO学习网的做法：留一批不做内容的问题一起复测，并看提及份额。",
+      "url": "https://geoxuexi.net/glossary/control-group/"
     },
     {
       "slug": "multi-round-testing",
@@ -723,6 +802,27 @@
       "url": "https://geoxuexi.net/glossary/keyword-research/"
     },
     {
+      "slug": "official-site",
+      "name": "官网",
+      "en": "Official Website",
+      "aliases": [
+        "官方网站",
+        "企业官网",
+        "品牌官网",
+        "自有网站",
+        "自有渠道",
+        "独立站",
+        "站内",
+        "站外"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "官网是企业自己拥有域名、自己决定内容的网站。在 GEO 行业里，官网常被叫作“自有渠道”，和发在别人平台上的“站外”内容相对，这是行业俗称。AI 会引用官网，但更常交叉参考多个来源，所以官网负责提供准确的底稿，站外负责让别处也有关于你的信息。",
+      "url": "https://geoxuexi.net/glossary/official-site/"
+    },
+    {
       "slug": "ad-disclosure",
       "name": "广告标识",
       "en": "Ad Disclosure",
@@ -996,6 +1096,25 @@
       "url": "https://geoxuexi.net/glossary/dark-traffic-utm/"
     },
     {
+      "slug": "source-type",
+      "name": "来源类型",
+      "aliases": [
+        "信源类型",
+        "来源分类",
+        "信源分类",
+        "信源地图",
+        "来源分布",
+        "平台占比",
+        "信源分层"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "来源类型是把 AI 回答引用的网页按网站性质分类，比如自己的网站、内容平台、技术社区、垂直网站、媒体新闻、百科和官方，再按 AI 分别统计各类的占比。怎么分类行业里没有统一口径，这里写的是 GEO学习网的分法。",
+      "url": "https://geoxuexi.net/glossary/source-type/"
+    },
+    {
       "slug": "web-search",
       "name": "联网搜索",
       "aliases": [
@@ -1083,6 +1202,25 @@
       "kind": "sourced",
       "definition": "面包屑是网页顶部一行按层级排列的链接，形如“首页 > 课程 > 第 5 天”，表明当前页面在网站结构里的位置。它还可以用 BreadcrumbList 结构化数据写给搜索引擎看。对做 GEO 的人来说，面包屑让机器明白一个页面属于哪个栏目、讲的是哪类主题，是成本很低的一项基础设置。",
       "url": "https://geoxuexi.net/glossary/breadcrumb/"
+    },
+    {
+      "slug": "target-question",
+      "name": "目标问题",
+      "aliases": [
+        "重点问题",
+        "优先问题",
+        "问题打分",
+        "问题优先级",
+        "价值 × 机会",
+        "选题",
+        "目标关键词"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "目标问题是从问题清单里挑出来、近期集中写内容去争取的那几个问题。怎么挑，行业里没有统一口径。GEO学习网的算法：按价值和机会各打 1 到 3 分，两项相乘，先做 6 分以上的，挑 5 个；AI 说错你的问题不管多少分都排第一。",
+      "url": "https://geoxuexi.net/glossary/target-question/"
     },
     {
       "slug": "internal-link",
@@ -1194,6 +1332,24 @@
       "kind": "jargon",
       "definition": "品牌词是点名某个品牌的问法，品类词是问某一类商品或服务的问法，需求词是只描述场景或痛点的问法。这是从搜索营销沿用过来的行业俗称，GEO 里用来给问题分类。",
       "url": "https://geoxuexi.net/glossary/query-types/"
+    },
+    {
+      "slug": "brand-fact-sheet",
+      "name": "品牌事实表",
+      "aliases": [
+        "事实表",
+        "产品事实表",
+        "品牌事实清单",
+        "品牌资料页",
+        "官方信息页",
+        "Fact Sheet"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "house",
+      "definition": "品牌事实表是一页公开的网页，用文字写明关于品牌或产品的基本事实：标准名称和别名、一句话定义、适合谁、版本和价格、地址电话等，并标明更新日期。行业里没有统一格式，这里写的是 GEO学习网的做法。",
+      "url": "https://geoxuexi.net/glossary/brand-fact-sheet/"
     },
     {
       "slug": "branded-vs-unbranded",
@@ -1382,6 +1538,26 @@
       "kind": "jargon",
       "definition": "商品卡是 AI 回答里插入的可点击卡片，上面是一件商品或一个直播间，点进去就到了电商平台；出卡率是一批回答里出现了自家商品卡的比例。两个词都是行业俗称，没有权威定义，分母怎么取各家不一样。出不出卡由 AI 产品和电商平台决定，平台没有公布规则。",
       "url": "https://geoxuexi.net/glossary/product-card/"
+    },
+    {
+      "slug": "commercial-defamation",
+      "name": "商业诋毁",
+      "aliases": [
+        "诋毁竞争对手",
+        "贬低同行",
+        "抹黑竞品",
+        "商业信誉",
+        "商品声誉",
+        "黑稿",
+        "拉踩",
+        "损害商誉"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "商业诋毁是经营者编造、传播，或者指使他人编造、传播虚假信息或误导性信息，损害其他经营者的商业信誉、商品声誉的行为，由《反不正当竞争法》第十二条禁止，可处十万元以上的罚款。在网上铺同行的负面内容来影响 AI 的回答，属于这一类。",
+      "url": "https://geoxuexi.net/glossary/commercial-defamation/"
     },
     {
       "slug": "context-window",
@@ -1629,6 +1805,26 @@
       "url": "https://geoxuexi.net/glossary/algorithm-update/"
     },
     {
+      "slug": "search-index",
+      "name": "索引库",
+      "en": "Search Index",
+      "aliases": [
+        "索引",
+        "搜索索引",
+        "网页索引",
+        "Google 索引",
+        "百度索引库",
+        "网页库",
+        "Index"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "索引库是搜索引擎把抓取到的网页分析之后存起来、供用户搜索时查找的数据库。Google 把它叫作“Google 索引”，并说明不保证每个处理过的网页都会编入索引。联网的 AI 搜的也是某一个索引库，库里没有的网页，AI 搜不到。",
+      "url": "https://geoxuexi.net/glossary/search-index/"
+    },
+    {
       "slug": "mention-share",
       "name": "提及份额与引用份额",
       "en": "Share of Voice",
@@ -1678,6 +1874,44 @@
       "kind": "sourced",
       "definition": "提示词是用户或开发者交给大模型的输入文字，包括问题、要求、背景材料和示例，模型根据它生成回答。把指令写得让模型稳定地产出合格结果，叫提示词工程。对做 GEO 的人来说，客户向 AI 提的每一个问题都是一条提示词，测量和写内容都从它出发。",
       "url": "https://geoxuexi.net/glossary/prompt/"
+    },
+    {
+      "slug": "brand-disambiguation",
+      "name": "同名混淆",
+      "aliases": [
+        "张冠李戴",
+        "同名品牌",
+        "重名",
+        "品牌混淆",
+        "品牌消歧",
+        "实体消歧",
+        "名称混淆"
+      ],
+      "domain": "geo",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "house",
+      "definition": "同名混淆是 AI 把名字相同或相近的两个品牌、两家店当成同一个，把别家的地址、评价或负面信息安到你头上。这是行业里的口头说法，没有统一口径。GEO学习网把它记作说法错误的一种，按“较急”处理：一周内着手纠正。",
+      "url": "https://geoxuexi.net/glossary/brand-disambiguation/"
+    },
+    {
+      "slug": "geo-roi",
+      "name": "投入产出",
+      "aliases": [
+        "ROI",
+        "投资回报率",
+        "投入产出比",
+        "回本",
+        "GEO 值不值",
+        "GEO 成本",
+        "算账"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "GEO 的投入产出，是把做 GEO 花的人力和费用，和 AI 这个渠道多带来的客户毛利放在一起比。行业里没有统一算法，AI 渠道的客户也很难精确追踪。GEO学习网的算法：先估一个客户值多少、新客户里多少和 AI 有关，投入不超过这个渠道可能带来的毛利。",
+      "url": "https://geoxuexi.net/glossary/geo-roi/"
     },
     {
       "slug": "feeding",
@@ -1830,6 +2064,25 @@
       "kind": "sourced",
       "definition": "温度是调用大模型时的一个设置项，控制模型挑选下一个词时有多随机：数值低，回答更集中、更稳定；数值高，回答更多样。它是同一个问题每次回答不一样的原因之一。做 GEO 测量的人要知道，温度由 App 或调用方设定，普通用户看不到也改不了，所以每个问题要多问几轮。",
       "url": "https://geoxuexi.net/glossary/temperature/"
+    },
+    {
+      "slug": "qa-platform",
+      "name": "问答平台",
+      "aliases": [
+        "问答社区",
+        "问答网站",
+        "知乎",
+        "百度知道",
+        "知乎回答",
+        "知乎专栏",
+        "问答类平台"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "问答平台是用户提问、其他用户回答的网站，比如知乎、百度知道。在 GEO 行业里它是一类信源的俗称，没有权威定义。它有多大用取决于你在意哪个 AI：GEO学习网 2026 年 12 月实测，知乎占千问引用的约 15%，在豆包和 DeepSeek 里只占 2% 以下。",
+      "url": "https://geoxuexi.net/glossary/qa-platform/"
     },
     {
       "slug": "question-list",
@@ -2053,6 +2306,43 @@
       "url": "https://geoxuexi.net/glossary/training-corpus-copyright/"
     },
     {
+      "slug": "acceptance-criteria",
+      "name": "验收",
+      "aliases": [
+        "验收标准",
+        "效果验收",
+        "GEO 验收",
+        "交付验收",
+        "验收依据",
+        "结案验收"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "GEO 验收是在约定的时间点，用开始前定好的问题清单和测量口径，检查服务商或员工交付的工作和结果。行业里没有统一的验收标准。GEO学习网的做法：签约前定清单、先测基线，验收时按 AI 分开看数字，并自己抽查原始回答。",
+      "url": "https://geoxuexi.net/glossary/acceptance-criteria/"
+    },
+    {
+      "slug": "sample-size",
+      "name": "样本量",
+      "en": "Sample Size",
+      "aliases": [
+        "样本数",
+        "回答数",
+        "抽样",
+        "抽样调查",
+        "问多少个问题",
+        "问几轮"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "样本量是一次测量里拿来计算的有效回答的条数，等于问题数乘以每题的轮数，再减去无效回答。问多少才够，行业里没有统一口径。GEO学习网的建议：手工自查 10 到 20 个问题各 2 轮，要汇报时 30 到 50 个问题各 2 到 3 轮，并在报告里写明。",
+      "url": "https://geoxuexi.net/glossary/sample-size/"
+    },
+    {
       "slug": "core-web-vitals",
       "name": "页面体验（Core Web Vitals）",
       "en": "Core Web Vitals",
@@ -2090,6 +2380,24 @@
       "kind": "jargon",
       "definition": "一手数据是你自己测量、记录或调查得到的数据，别处查不到，别人要用只能引用你。这是内容和 GEO 圈的行业俗称，没有权威定义。它要写明怎么得来的，否则和编的数字没有区别。",
       "url": "https://geoxuexi.net/glossary/first-party-data/"
+    },
+    {
+      "slug": "medical-advertising",
+      "name": "医疗广告",
+      "aliases": [
+        "医疗广告审查",
+        "医疗广告审查证明",
+        "医广",
+        "医美广告",
+        "诊所广告",
+        "医疗机构广告"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "医疗广告是利用各种媒介或形式，直接或间接介绍医疗机构或医疗服务的广告。《广告法》规定它在发布前须经审查，不得含有功效和安全性的保证、治愈率或有效率等内容。《医疗广告管理办法》规定未取得《医疗广告审查证明》不得发布。",
+      "url": "https://geoxuexi.net/glossary/medical-advertising/"
     },
     {
       "slug": "mobile-friendly",
@@ -2545,6 +2853,26 @@
       "url": "https://geoxuexi.net/glossary/self-media-account/"
     },
     {
+      "slug": "author-byline",
+      "name": "作者署名",
+      "en": "Byline",
+      "aliases": [
+        "署名",
+        "作者信息",
+        "作者页",
+        "作者简介",
+        "作者介绍",
+        "Byline",
+        "Author Page"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "作者署名是在文章显眼的位置写明作者是谁，并说明其身份和专业背景。Google 的官方文档强烈建议添加准确的作者信息，并提醒不要使用欺骗性的作者信息。对 GEO 来说，署名帮助读者和 AI 判断内容是谁说的、凭什么可信。",
+      "url": "https://geoxuexi.net/glossary/author-byline/"
+    },
+    {
       "slug": "aeo",
       "name": "AEO 等相近说法",
       "en": "Answer Engine Optimization",
@@ -2691,6 +3019,24 @@
       "kind": "sourced",
       "definition": "AI 搜索是由大模型先上网查资料、再把多个网页的内容写成一段回答并附上来源的搜索方式。答案引擎是它的另一个叫法，强调直接给答案；学术论文里对应的名词是生成式引擎。联网时的豆包、DeepSeek，和 Google 搜索里的 AI 概览都属于这一类。",
       "url": "https://geoxuexi.net/glossary/ai-search/"
+    },
+    {
+      "slug": "geo-checkup",
+      "name": "AI 体检",
+      "aliases": [
+        "GEO 体检",
+        "AI 品牌体检",
+        "品牌 AI 体检",
+        "GEO 诊断",
+        "AI 可见度诊断",
+        "GEO 自查"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "AI 体检是用一组固定的问题去问几个 AI，把回答记下来，查清 AI 认不认识你、推荐时有没有你、说得对不对、引用了哪些来源。行业里没有统一口径。GEO学习网的做法：五类问题共 20 个左右，每题至少问 2 轮，第一次的结果就是基线。",
+      "url": "https://geoxuexi.net/glossary/geo-checkup/"
     },
     {
       "slug": "alt-text",
@@ -2873,6 +3219,25 @@
       "url": "https://geoxuexi.net/glossary/geo/"
     },
     {
+      "slug": "geo-report",
+      "name": "GEO 效果报告",
+      "aliases": [
+        "GEO 报告",
+        "效果报告",
+        "监测报告",
+        "月度报告",
+        "周报",
+        "月报",
+        "GEO 月报"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "GEO 效果报告是定期汇总 AI 回答测量结果和当期工作的文件，通常按周或按月出。行业里没有统一格式。GEO学习网的做法：开头写明口径，指标按 AI 分开列，每个数都有本期、上期和基线，并附上可以抽查的原始回答。",
+      "url": "https://geoxuexi.net/glossary/geo-report/"
+    },
+    {
       "slug": "geo-optimizer",
       "name": "GEO 优化师",
       "en": "GEO Specialist",
@@ -2944,6 +3309,25 @@
       "kind": "sourced",
       "definition": "hreflang 是写在网页代码里的一组标注，告诉搜索引擎同一个页面有哪些语言或地区版本、各自的网址是什么，让不同地方的用户看到合适的那一版。它只对有多语言、多地区版本的网站有用。做出海业务的人做 GEO 时，要靠它让海外的搜索和 AI 找到对应语言的那一版页面。",
       "url": "https://geoxuexi.net/glossary/hreflang/"
+    },
+    {
+      "slug": "icp-filing",
+      "name": "ICP 备案",
+      "aliases": [
+        "网站备案",
+        "域名备案",
+        "ICP 备案号",
+        "备案号",
+        "ICP 许可证",
+        "经营性 ICP",
+        "工信部备案"
+      ],
+      "domain": "seo",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "ICP 备案是非经营性网站依照《互联网信息服务管理办法》向电信主管部门办理的备案手续，网站首页底部的“某 ICP 备某号”就是备案编号。该办法规定经营性互联网信息服务实行许可制度，非经营性的实行备案制度，未履行手续不得从事互联网信息服务。",
+      "url": "https://geoxuexi.net/glossary/icp-filing/"
     },
     {
       "slug": "llms-txt",
