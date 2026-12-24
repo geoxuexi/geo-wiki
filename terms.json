@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-23",
-  "count": 189,
+  "updated": "2026-12-24",
+  "count": 209,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -21,6 +21,26 @@
     "jargon": "行业俗称"
   },
   "terms": [
+    {
+      "slug": "about-page",
+      "name": "“关于我们”页",
+      "en": "About Us Page",
+      "aliases": [
+        "关于我们",
+        "公司简介页",
+        "公司介绍页",
+        "品牌介绍页",
+        "联系我们",
+        "基础信息页",
+        "About Us"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "“关于我们”页是官网上介绍“你是谁”的页面，写明名称、成立时间、地址、业务、资质和联系方式。这是网站运营里的习惯叫法，没有权威定义。AI 和搜索引擎介绍一个品牌时需要这些基本事实，这一页写得空，它们就去别处找。",
+      "url": "https://geoxuexi.net/glossary/about-page/"
+    },
     {
       "slug": "ai-ranking",
       "name": "“AI 排名”",
@@ -169,6 +189,27 @@
       "url": "https://geoxuexi.net/glossary/encyclopedia-entry/"
     },
     {
+      "slug": "help-center",
+      "name": "帮助中心与产品文档",
+      "en": "Help Center & Product Documentation",
+      "aliases": [
+        "帮助中心",
+        "产品文档",
+        "帮助文档",
+        "使用手册",
+        "开发者文档",
+        "支持中心",
+        "Help Center",
+        "Docs"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "帮助中心和产品文档是官网上回答“支不支持”“怎么设置”这类具体问题的页面，包括帮助文档、使用手册和开发者文档。这是软件和互联网行业的习惯叫法，没有权威定义。AI 回答功能类问题时用得上它们，前提是不登录就能打开、开头有一句明确的结论。",
+      "url": "https://geoxuexi.net/glossary/help-center/"
+    },
+    {
       "slug": "listicle-article",
       "name": "榜单文章",
       "en": "Listicle",
@@ -246,6 +287,28 @@
       "kind": "sourced",
       "definition": "参数是大模型内部可以调整的数字，训练的过程就是反复调整它们；模型学到的语言规律和事实都分散存在这些数字里。常说的“千亿参数”指的是这些数字的个数。对做 GEO 的人来说，参数里的印象改不了、查不到，能下功夫的是模型回答时读到的资料。",
       "url": "https://geoxuexi.net/glossary/parameters/"
+    },
+    {
+      "slug": "review-article",
+      "name": "测评文章",
+      "en": "Review Article",
+      "aliases": [
+        "测评",
+        "评测文章",
+        "测评稿",
+        "产品测评",
+        "产品评测",
+        "第三方测评",
+        "横评",
+        "实测文章",
+        "亲测"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "测评文章是作者亲自试用商品或服务之后，把过程、数据和感受写出来供别人参考的内容，也叫评测。这是行业俗称，没有权威定义。AI 推荐产品时常引用测评，收了钱的测评要标明广告，没有测过却写成“实测”属于虚假宣传。",
+      "url": "https://geoxuexi.net/glossary/review-article/"
     },
     {
       "slug": "query-rewriting",
@@ -377,6 +440,26 @@
       "kind": "sourced",
       "definition": "大模型备案是指面向公众、具有舆论属性或社会动员能力的生成式人工智能服务，按规定向网信部门办理备案；直接调用已备案模型的应用则办理登记。截至 2026 年 10 月 31 日，累计 1,245 款服务完成备案。对做 GEO 的人来说，备案名单能帮你确认监测对象和合作方说法的真假，但备案不代表官方推荐。",
       "url": "https://geoxuexi.net/glossary/model-filing/"
+    },
+    {
+      "slug": "shopping-guide-site",
+      "name": "导购站",
+      "en": "Shopping Guide Site",
+      "aliases": [
+        "导购网站",
+        "导购平台",
+        "导购测评站",
+        "招生导购站",
+        "返利网站",
+        "榜单站",
+        "电商导购"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "导购站是以推荐商品或服务为主要内容，靠成交佣金、广告费或商家入驻费赚钱的网站，内容多是榜单、测评、选购指南和优惠信息。这是行业俗称，没有权威定义。AI 回答“哪个好”时常引用导购站，上面的内容可信度参差不齐，要逐页看是谁写的。",
+      "url": "https://geoxuexi.net/glossary/shopping-guide-site/"
     },
     {
       "slug": "inverted-index",
@@ -667,6 +750,24 @@
       "url": "https://geoxuexi.net/glossary/retest/"
     },
     {
+      "slug": "rewrite-experiment",
+      "name": "改写实验",
+      "en": "Rewrite Experiment",
+      "aliases": [
+        "改写测试",
+        "改写对比",
+        "内容改写实验",
+        "改前改后对比",
+        "页面改写实验"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "改写实验是在改写一个页面的前后，用同一组问题、同样的 AI 和轮数各测一遍，再对照没动过的问题，判断这次改写有没有用。行业里没有统一做法。GEO学习网的做法：一次只改一处，改前先测，改后和改前比、和对照题比、和平时的波动比，三样都过了才说有用。",
+      "url": "https://geoxuexi.net/glossary/rewrite-experiment/"
+    },
+    {
       "slug": "high-authority-platform",
       "name": "高权重平台",
       "aliases": [
@@ -911,6 +1012,44 @@
       "url": "https://geoxuexi.net/glossary/superlative-terms/"
     },
     {
+      "slug": "price-page",
+      "name": "价格页",
+      "en": "Pricing Page",
+      "aliases": [
+        "定价页",
+        "定价页面",
+        "价格说明页",
+        "价目表",
+        "收费标准页",
+        "Pricing Page"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "价格页是官网上用文字写明价格、收费项目和套餐的页面。这是网站运营里的行业俗称，软件行业多叫定价页，没有权威定义。AI 回答“多少钱”这类问题时会找它；官网上没有，回答里的金额就来自代理商、导购站和旧文章。",
+      "url": "https://geoxuexi.net/glossary/price-page/"
+    },
+    {
+      "slug": "time-to-effect",
+      "name": "见效周期",
+      "en": "Time to Effect",
+      "aliases": [
+        "多久见效",
+        "见效时间",
+        "生效周期",
+        "起效时间",
+        "GEO 多久见效",
+        "几天见效"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "见效周期是从做完一项 GEO 工作，到在 AI 的回答里稳定地看到对应变化所隔的时间。行业里没有统一的说法，GEO学习网也没有找到可靠的研究给出统一周期。本站的做法是分阶段看：收录通常要几天到几周，偶尔被引用要几周到几个月，稳定被引用以月计，至少连续观察四周再下结论。",
+      "url": "https://geoxuexi.net/glossary/time-to-effect/"
+    },
+    {
       "slug": "penalty",
       "name": "降权与惩罚",
       "en": "Search Penalty",
@@ -1076,6 +1215,25 @@
       "url": "https://geoxuexi.net/glossary/citability/"
     },
     {
+      "slug": "case-study",
+      "name": "客户案例",
+      "en": "Case Study",
+      "aliases": [
+        "案例页",
+        "成功案例",
+        "客户故事",
+        "案例研究",
+        "项目案例",
+        "Case Study"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "客户案例是一个页面或一篇文章，写清一位真实客户是谁、遇到什么问题、你怎么做、结果是多少。这是营销和网站运营里的行业俗称，没有权威定义。AI 回答“这家做过类似的吗”“效果怎么样”时需要这样的具体材料，前提是案例真实、客户同意公开。",
+      "url": "https://geoxuexi.net/glossary/case-study/"
+    },
+    {
       "slug": "dark-traffic-utm",
       "name": "来源不明流量与 UTM",
       "en": "Dark Traffic & UTM",
@@ -1113,6 +1271,25 @@
       "kind": "house",
       "definition": "来源类型是把 AI 回答引用的网页按网站性质分类，比如自己的网站、内容平台、技术社区、垂直网站、媒体新闻、百科和官方，再按 AI 分别统计各类的占比。怎么分类行业里没有统一口径，这里写的是 GEO学习网的分法。",
       "url": "https://geoxuexi.net/glossary/source-type/"
+    },
+    {
+      "slug": "source-overlap",
+      "name": "来源重合度",
+      "en": "Source Overlap",
+      "aliases": [
+        "两轮重合度",
+        "引用重合度",
+        "重合率",
+        "两轮引用重合度",
+        "网页重合率",
+        "网站重合率"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "来源重合度是同一个问题问两轮，AI 两次引用的网页里相同的那部分所占的比例。行业里没有统一口径。GEO学习网的算法：两轮都引用的网页数除以两轮引用的网页总数（去重），逐题计算后取平均，按 AI 分开算。2026 年 12 月 9 日实测，豆包 14%，DeepSeek 17%，腾讯混元 22%，通义千问 41%。",
+      "url": "https://geoxuexi.net/glossary/source-overlap/"
     },
     {
       "slug": "web-search",
@@ -1914,6 +2091,26 @@
       "url": "https://geoxuexi.net/glossary/geo-roi/"
     },
     {
+      "slug": "complaint-platform",
+      "name": "投诉平台",
+      "en": "Consumer Complaint Platform",
+      "aliases": [
+        "消费投诉平台",
+        "第三方投诉平台",
+        "投诉网站",
+        "黑猫投诉",
+        "12315",
+        "全国 12315 平台",
+        "投诉公示"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "投诉平台是让消费者公开提交对商家的投诉、并展示商家回复和处理结果的网站，比如政府办的全国 12315 平台和企业办的黑猫投诉。在 GEO 行业里它是一类信源的俗称，没有权威定义。用户点名问一家商家靠不靠谱时，AI 可能引用上面的投诉。",
+      "url": "https://geoxuexi.net/glossary/complaint-platform/"
+    },
+    {
       "slug": "feeding",
       "name": "投喂",
       "aliases": [
@@ -2048,6 +2245,25 @@
       "url": "https://geoxuexi.net/glossary/fine-tuning/"
     },
     {
+      "slug": "citation-troubleshooting",
+      "name": "未被引用的排查",
+      "en": "Citation Troubleshooting",
+      "aliases": [
+        "没被引用怎么办",
+        "未被引用",
+        "不被 AI 引用",
+        "引用排查",
+        "漏斗排查",
+        "逐层排查"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "未被引用的排查，是内容没有出现在 AI 的引用里时，按被收录、被搜到、被选中的顺序一层层查，找出卡在哪一层的做法。行业里没有统一的排查流程。GEO学习网的做法是每一层只问一个问题，卡在哪层修哪层，大多数问题出在前面几层。",
+      "url": "https://geoxuexi.net/glossary/citation-troubleshooting/"
+    },
+    {
       "slug": "temperature",
       "name": "温度",
       "en": "Temperature",
@@ -2083,6 +2299,25 @@
       "kind": "jargon",
       "definition": "问答平台是用户提问、其他用户回答的网站，比如知乎、百度知道。在 GEO 行业里它是一类信源的俗称，没有权威定义。它有多大用取决于你在意哪个 AI：GEO学习网 2026 年 12 月实测，知乎占千问引用的约 15%，在豆包和 DeepSeek 里只占 2% 以下。",
       "url": "https://geoxuexi.net/glossary/qa-platform/"
+    },
+    {
+      "slug": "question-variants",
+      "name": "问法",
+      "en": "Question Variants",
+      "aliases": [
+        "不同问法",
+        "问题措辞",
+        "提问措辞",
+        "同义问法",
+        "问题变体",
+        "换个问法"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "问法是用户表达同一个需求时用的具体措辞，同一件事常有好几种问法。这是 GEO 里的日常说法，行业里没有统一定义。GEO学习网的做法分两头：选题和写标题时，尽量收集客户真实的多种问法；测量时，清单上的问题一个字都不改，新问法作为新问题另加。",
+      "url": "https://geoxuexi.net/glossary/question-variants/"
     },
     {
       "slug": "question-list",
@@ -2199,6 +2434,25 @@
       "url": "https://geoxuexi.net/glossary/embedding/"
     },
     {
+      "slug": "screenshot-proof",
+      "name": "效果截图",
+      "en": "Screenshot Proof",
+      "aliases": [
+        "AI 推荐截图",
+        "截图证明",
+        "截图交付",
+        "截图验收",
+        "案例截图",
+        "对比截图"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "效果截图是把某一次 AI 回答里出现了自己品牌的画面截下来，当作 GEO 效果证明的做法。这是行业里的习惯做法，没有权威定义。它只能说明 AI 在那一次、那个账号上说过这段话，说明不了提到你的比例有多高，也说明不了这是不是优化带来的。",
+      "url": "https://geoxuexi.net/glossary/screenshot-proof/"
+    },
+    {
       "slug": "news-source",
       "name": "新闻源",
       "en": "News Source",
@@ -2215,6 +2469,26 @@
       "kind": "jargon",
       "definition": "新闻源原指被百度新闻收入独立数据库的媒体网站，上面的文章会进入百度新闻搜索。百度在 2017 年 3 月宣布取消这个独立的新闻源数据库。现在发稿行业里说的“新闻源”是沿用下来的俗称，泛指稿件能被搜索引擎当作新闻收录的媒体网站，没有权威定义。",
       "url": "https://geoxuexi.net/glossary/news-source/"
+    },
+    {
+      "slug": "information-consistency",
+      "name": "信息一致性",
+      "en": "Information Consistency",
+      "aliases": [
+        "信息一致",
+        "全网信息一致",
+        "事实一致性",
+        "信息统一",
+        "一致性核对",
+        "NAP 一致性",
+        "NAP"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "信息一致性是指品牌的名称、地址、电话、营业时间、价格等基本事实，在官网、地图、点评平台、百科和各个账号上写得一样。这是行业俗称，没有权威定义。AI 会交叉参考多个来源，各处写得不一样时，它容易说错、把你和别家混淆，或者干脆不提你。",
+      "url": "https://geoxuexi.net/glossary/information-consistency/"
     },
     {
       "slug": "source",
@@ -2265,6 +2539,25 @@
       "kind": "sourced",
       "definition": "虚假宣传是对商品或服务作虚假或者引人误解的宣传，欺骗、误导消费者。《广告法》第四条、第二十八条和《反不正当竞争法》第九条都禁止这种行为。为推销而发布的 GEO 内容同样适用，帮别人做虚假宣传也在禁止之列。本文不构成法律意见。",
       "url": "https://geoxuexi.net/glossary/false-advertising/"
+    },
+    {
+      "slug": "buying-guide",
+      "name": "选购指南",
+      "en": "Buying Guide",
+      "aliases": [
+        "选购攻略",
+        "购买指南",
+        "导购指南",
+        "挑选指南",
+        "怎么选文章",
+        "避坑指南"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "选购指南是教读者怎么挑选某一类商品或服务的文章，先讲要看哪几点，再讲什么情况选什么。这是行业俗称，没有权威定义。AI 回答“某某怎么选”时常引用这类文章，由商家写的选购指南要写明是谁写的。",
+      "url": "https://geoxuexi.net/glossary/buying-guide/"
     },
     {
       "slug": "training-data-cutoff",
@@ -2836,6 +3129,26 @@
       "url": "https://geoxuexi.net/glossary/cvr/"
     },
     {
+      "slug": "qualification-disclosure",
+      "name": "资质公示",
+      "en": "Qualification Disclosure",
+      "aliases": [
+        "亮照经营",
+        "证照公示",
+        "营业执照公示",
+        "资质展示",
+        "资质信息页",
+        "资质页",
+        "许可证公示"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "资质公示是经营者把营业执照、行业许可证等资质信息公开展示在网站首页、店铺页或经营场所。《电子商务法》第十五条要求电子商务经营者在首页显著位置持续公示营业执照信息和相关行政许可信息。AI 回答“正规吗”时会找这些信息。",
+      "url": "https://geoxuexi.net/glossary/qualification-disclosure/"
+    },
+    {
       "slug": "self-media-account",
       "name": "自媒体号",
       "aliases": [
@@ -3185,6 +3498,24 @@
       "url": "https://geoxuexi.net/glossary/geo-provider/"
     },
     {
+      "slug": "geo-contract",
+      "name": "GEO 合同",
+      "en": "GEO Service Contract",
+      "aliases": [
+        "GEO 服务合同",
+        "GEO 代运营合同",
+        "GEO 外包合同",
+        "GEO 合作协议",
+        "GEO 合同条款"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "GEO 合同是品牌方请 GEO 服务商时签的服务合同，约定做哪些工作、用什么办法测效果、怎么验收和结算。行业里没有通用的范本，这个叫法是俗称。GEO学习网建议把问题清单、测哪些 AI、测量口径、基线、交付物、验收办法和退出条件都写进去，不写“保证推荐”。",
+      "url": "https://geoxuexi.net/glossary/geo-contract/"
+    },
+    {
       "slug": "geo-monitoring-tool",
       "name": "GEO 监测工具",
       "en": "GEO Monitoring Tool",
@@ -3202,6 +3533,62 @@
       "kind": "jargon",
       "definition": "GEO 监测工具是替你定期向多个 AI 提问、记录回答和引用、算出提及率等指标的软件，行业里也叫 AI 可见度监测平台。这是行业俗称，各家的测量口径和算法都不统一。判断一个工具可不可信，关键看能不能查到每一次的原始回答。",
       "url": "https://geoxuexi.net/glossary/geo-monitoring-tool/"
+    },
+    {
+      "slug": "geo-paper-methods",
+      "name": "GEO 论文的九种方法",
+      "en": "GEO Methods (Aggarwal et al., 2024)",
+      "aliases": [
+        "GEO 论文",
+        "GEO 九种方法",
+        "九种改写方法",
+        "GEO 论文实验",
+        "GEO methods"
+      ],
+      "domain": "geo",
+      "category": "基础概念",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "GEO 论文的九种方法，是 2024 年 KDD 论文《GEO: Generative Engine Optimization》里测试的九种改写网页内容的办法。在论文自建的 GEO-bench 测试集上，加入引语、加入统计数据、标注引用来源、流畅度优化四种把可见度指标提高了约 27% 到 41%，关键词堆砌下降约 8%。实验做在研究者自己搭的引擎上，论文 2023 年 11 月提交，没有测过国内的 AI。",
+      "url": "https://geoxuexi.net/glossary/geo-paper-methods/"
+    },
+    {
+      "slug": "geo-training-certificate",
+      "name": "GEO 培训与证书",
+      "en": "GEO Training and Certificates",
+      "aliases": [
+        "GEO 培训",
+        "GEO 课程",
+        "GEO 培训班",
+        "GEO 证书",
+        "GEO 优化师证书",
+        "GEO 认证"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "GEO 培训与证书，指市面上教人做 GEO 的各种课程、培训班，以及结业时发的“GEO 优化师”一类证书。这些都是行业里的叫法，没有权威定义。截至 2026 年 12 月，GEO学习网没有查到政府部门颁发的 GEO 职业资格证书，人社部等部门 2026 年 9 月发布的 11 个新职业里也没有 GEO 相关的职业。",
+      "url": "https://geoxuexi.net/glossary/geo-training-certificate/"
+    },
+    {
+      "slug": "geo-scam",
+      "name": "GEO 骗局",
+      "en": "GEO Scams",
+      "aliases": [
+        "GEO 套路",
+        "GEO 智商税",
+        "GEO 割韭菜",
+        "GEO 陷阱",
+        "GEO 避坑",
+        "GEO 乱象"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "GEO 骗局是人们对打着 GEO 名义、收了钱却拿不出可核对效果的服务的统称。这是口头说法，没有权威定义，也不等于法律上认定的诈骗。常见的有四类：保证结果、只给截图或自造指标、按词收高价却不给问题清单、靠批量或虚假内容兑现。GEO 这个方法本身有研究依据。",
+      "url": "https://geoxuexi.net/glossary/geo-scam/"
     },
     {
       "slug": "geo",
