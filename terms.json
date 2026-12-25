@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-24",
-  "count": 209,
+  "updated": "2026-12-25",
+  "count": 229,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -167,6 +167,24 @@
       "kind": "sourced",
       "definition": "白帽 GEO 用真实、可核实的信息让 AI 更容易找到和理解你；黑帽 GEO 用虚假内容、批量铺稿、伪造评价操纵 AI。2026 年的 GEO 团体标准明确划分了两者的边界。附对照表和自查清单。",
       "url": "https://geoxuexi.net/glossary/white-black-hat/"
+    },
+    {
+      "slug": "ai-traffic-analytics",
+      "name": "百度 AI 流量分析",
+      "aliases": [
+        "AI 流量分析",
+        "AI 引用量",
+        "AI 曝光量",
+        "AI 点击量",
+        "AI 点击率",
+        "百度 AI 引用数据"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "AI 流量分析是百度搜索资源平台在 2026 年 9 月新增的一项功能，向站长展示网站页面在百度搜索的 AI 回答里被引用、曝光和点击的次数。它只覆盖百度搜索这一个场景，不含豆包、DeepSeek 等其他 AI 产品。",
+      "url": "https://geoxuexi.net/glossary/ai-traffic-analytics/"
     },
     {
       "slug": "encyclopedia-entry",
@@ -535,6 +553,25 @@
       "url": "https://geoxuexi.net/glossary/review-platform/"
     },
     {
+      "slug": "passage-ranking",
+      "name": "段落排序",
+      "en": "Passage Ranking",
+      "aliases": [
+        "Passage Ranking",
+        "段落排名",
+        "段落索引",
+        "Passage Indexing",
+        "段落级检索",
+        "段落检索"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "段落排序是谷歌搜索的一个排序系统，用 AI 识别网页里的单个段落，据此判断这个网页和搜索词有多相关。谷歌在 2020 年 10 月宣布它，2021 年 2 月先在美国的英文搜索中上线，当时称全面推开后会影响约 7% 的搜索。",
+      "url": "https://geoxuexi.net/glossary/passage-ranking/"
+    },
+    {
       "slug": "comparison-page",
       "name": "对比页与替代页",
       "en": "Comparison Page",
@@ -716,6 +753,26 @@
       "url": "https://geoxuexi.net/glossary/ssr-js-rendering/"
     },
     {
+      "slug": "server-log",
+      "name": "服务器日志",
+      "en": "Server Log",
+      "aliases": [
+        "访问日志",
+        "网站日志",
+        "日志分析",
+        "Access Log",
+        "Nginx 日志",
+        "爬虫日志",
+        "抓取日志"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "服务器日志是网站服务器自动记下的访问记录，每一次请求一行，写着时间、来访的 IP、访问的网址、返回的状态码和来访者自报的身份（UA）。它是判断 AI 爬虫有没有来过、抓了哪些页面、有没有被拦的最直接的证据。",
+      "url": "https://geoxuexi.net/glossary/server-log/"
+    },
+    {
       "slug": "negative-suppression",
       "name": "负面压制",
       "aliases": [
@@ -786,6 +843,25 @@
       "url": "https://geoxuexi.net/glossary/high-authority-platform/"
     },
     {
+      "slug": "personalized-results",
+      "name": "个性化结果",
+      "en": "Personalized Results",
+      "aliases": [
+        "个性化",
+        "个性化推荐",
+        "个性化搜索",
+        "千人千面",
+        "账号状态",
+        "买过的店"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "个性化结果是 AI 根据提问者的账号、位置、历史对话或绑定的其他平台账号，给不同的人返回不同的搜索结果和推荐。豆包的隐私政策写明，绑定抖音账号后可能返回个性化搜索结果。测 GEO 效果时要记下账号状态。",
+      "url": "https://geoxuexi.net/glossary/personalized-results/"
+    },
+    {
       "slug": "ai-search-backends",
       "name": "各 AI 用的是哪家搜索",
       "aliases": [
@@ -823,6 +899,24 @@
       "kind": "sourced",
       "definition": "工具调用是大模型在回答过程中请求使用外部功能的机制，比如联网搜索、查天气、查商品。模型只负责提出“我要调用哪个工具、参数是什么”，真正执行的是产品背后的程序。AI 的联网搜索就是一种工具调用，所以搜不搜、搜什么词，都由模型当场决定。",
       "url": "https://geoxuexi.net/glossary/tool-calling/"
+    },
+    {
+      "slug": "wechat-official-account",
+      "name": "公众号文章",
+      "aliases": [
+        "微信公众号",
+        "公众号",
+        "订阅号",
+        "服务号",
+        "微信文章",
+        "公众号图文"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "公众号文章是发布在微信公众平台上的图文内容，主要在微信内部分发。GEO学习网用开发者接口测了三期，四个 AI 的回答里公众号文章最多只出现过 1 次。腾讯的元宝搜索网页版能搜公众号，它的开发者接口不支持。",
+      "url": "https://geoxuexi.net/glossary/wechat-official-account/"
     },
     {
       "slug": "keyword-cannibalization",
@@ -1292,6 +1386,24 @@
       "url": "https://geoxuexi.net/glossary/source-overlap/"
     },
     {
+      "slug": "search-trigger-rate",
+      "name": "联网率",
+      "aliases": [
+        "联网触发率",
+        "搜索触发率",
+        "未联网",
+        "未联网回答",
+        "联网比例",
+        "平均引用数"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "联网率是一批回答里 AI 触发了联网搜索的比例。行业里没有统一口径。GEO学习网的算法：联网率 = 联网了的回答数 ÷ 正常返回的回答数，按 AI 分开算；没有联网的回答不计入提及率、引用率的分母。",
+      "url": "https://geoxuexi.net/glossary/search-trigger-rate/"
+    },
+    {
       "slug": "web-search",
       "name": "联网搜索",
       "aliases": [
@@ -1754,6 +1866,27 @@
       "kind": "sourced",
       "definition": "上下文窗口是大模型生成回答时一次能参考的全部文字，包括问题、对话历史、搜到的资料和它正在写的回答，按 Token 计量，有上限。Anthropic 的文档把它比作模型的工作记忆。对 GEO 来说，它意味着搜到的网页只有一小部分能被读到，而且塞得越多读得越不准。",
       "url": "https://geoxuexi.net/glossary/context-window/"
+    },
+    {
+      "slug": "in-context-learning",
+      "name": "上下文学习",
+      "en": "In-context Learning",
+      "aliases": [
+        "ICL",
+        "情境学习",
+        "语境学习",
+        "少样本学习",
+        "Few-shot",
+        "零样本",
+        "Zero-shot",
+        "现学现用"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "上下文学习是指大模型不改动自身参数，只凭输入里给的说明、例子或资料，就能当场完成新任务。2020 年的 GPT-3 论文系统展示了这种能力：一个 1750 亿参数的模型，不做任何微调，只靠提示里的几个例子就能做翻译、问答等任务。",
+      "url": "https://geoxuexi.net/glossary/in-context-learning/"
     },
     {
       "slug": "deep-thinking-deep-research",
@@ -2227,6 +2360,26 @@
       "url": "https://geoxuexi.net/glossary/site-authority/"
     },
     {
+      "slug": "site-reputation-abuse",
+      "name": "网站声誉滥用（寄生 SEO）",
+      "en": "Site Reputation Abuse",
+      "aliases": [
+        "寄生 SEO",
+        "Parasite SEO",
+        "网站声誉政策",
+        "Site Reputation Policy",
+        "借权重",
+        "蹭权重",
+        "高权重寄生"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "网站声誉滥用是谷歌垃圾内容政策里的一项：第三方内容发布在一个网站上，主要是为了借用这个网站已有的排名信号，让内容排得比它靠自己能排到的更好。行业里俗称寄生 SEO。新闻稿服务、论坛里的用户内容等不在其列。",
+      "url": "https://geoxuexi.net/glossary/site-reputation-abuse/"
+    },
+    {
       "slug": "fine-tuning",
       "name": "微调",
       "en": "Fine-tuning",
@@ -2432,6 +2585,25 @@
       "kind": "sourced",
       "definition": "嵌入是把一个词、一段话转换成一串数字（向量）的做法，意思相近的文字，转换出来的向量距离也近。机器靠比较向量之间的距离来判断两段话像不像。AI 搜资料时常用这种办法找“意思对得上”的段落，所以做 GEO 时每一段话的意思要完整、集中。",
       "url": "https://geoxuexi.net/glossary/embedding/"
+    },
+    {
+      "slug": "xiaohongshu-note",
+      "name": "小红书笔记",
+      "aliases": [
+        "小红书",
+        "种草笔记",
+        "种草",
+        "笔记",
+        "点点",
+        "小红书点点",
+        "小红书 GEO"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "小红书笔记是用户和商家在小红书发布的图文或视频内容，以真实体验和种草为主。GEO学习网用开发者接口测了三期，四个 AI 的回答里小红书笔记被引用 0 次。小红书站内的 AI 助手点点以笔记为材料，平台已公告整治针对它的违规营销。",
+      "url": "https://geoxuexi.net/glossary/xiaohongshu-note/"
     },
     {
       "slug": "screenshot-proof",
@@ -2714,6 +2886,25 @@
       "url": "https://geoxuexi.net/glossary/mobile-friendly/"
     },
     {
+      "slug": "people-first-content",
+      "name": "以人为本的内容",
+      "en": "People-first Content",
+      "aliases": [
+        "有用内容",
+        "实用内容",
+        "Helpful Content",
+        "用户优先内容",
+        "搜索引擎优先内容",
+        "有用内容更新"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "以人为本的内容是谷歌对一类内容的叫法：主要为人而写，目的不是操纵搜索排名。谷歌的官方文档用“谁写的、怎么写的、为什么写”三个问题帮创作者自查，并把为了排名批量生产、只转述别人不加价值的内容列为警示信号。",
+      "url": "https://geoxuexi.net/glossary/people-first-content/"
+    },
+    {
       "slug": "referral-traffic",
       "name": "引荐流量",
       "en": "Referral Traffic",
@@ -2730,6 +2921,26 @@
       "kind": "sourced",
       "definition": "引荐流量是用户点击其他网站或应用里的非广告链接来到你网站的访问。Google Analytics 把它定义为 Referral 渠道，并另设了“AI 助手”渠道，统计来自 ChatGPT、DeepSeek 等的访问。ChatGPT 会在链接上自动加 utm_source=chatgpt.com 方便识别；国内 AI 助手没有公开类似的约定。",
       "url": "https://geoxuexi.net/glossary/referral-traffic/"
+    },
+    {
+      "slug": "citation-verifiability",
+      "name": "引用可验证性",
+      "en": "Verifiability",
+      "aliases": [
+        "可验证性",
+        "引用准确性",
+        "引用准确率",
+        "引用支持度",
+        "引用错配",
+        "Citation Accuracy",
+        "Attribution"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "引用可验证性是衡量 AI 回答里的每句话有没有引用支撑、每条引用是否真的支持它所标注的那句话。2023 年的一项人工评估发现，四个生成式搜索引擎的回答里只有 51.5% 的句子被引用完全支持，74.5% 的引用支持对应的句子。",
+      "url": "https://geoxuexi.net/glossary/citation-verifiability/"
     },
     {
       "slug": "citation-list",
@@ -2941,7 +3152,7 @@
       "category": "SEO 基础",
       "level": "intro",
       "kind": "sourced",
-      "definition": "站长工具是搜索引擎提供给网站所有者的官方后台，用来查看自己的网站在这家搜索引擎里的抓取、收录和搜索表现，并提交网址和网站地图。常见的有 Google Search Console、必应站长工具和百度搜索资源平台。国内的 AI 产品目前没有对应的后台，必应和 Google 已经开始在站长工具里提供 AI 引用方面的数据。",
+      "definition": "站长工具是搜索引擎提供给网站所有者的官方后台，用来查看自己的网站在这家搜索引擎里的抓取、收录和搜索表现，并提交网址和网站地图。常见的有 Google Search Console、必应站长工具和百度搜索资源平台。必应和 Google 已经开始在站长工具里提供 AI 方面的数据，百度 2026 年 9 月也新增了“AI 流量分析”，分阶段开放；豆包、DeepSeek 等 AI 产品目前没有查到对应的后台。",
       "url": "https://geoxuexi.net/glossary/webmaster-tools/"
     },
     {
@@ -2961,6 +3172,24 @@
       "kind": "jargon",
       "definition": "长尾问题是单个来看问的人很少、内容却很具体的问题，比如“滨江晚上十点后还接诊的宠物医院”。这是从 SEO 的“长尾关键词”沿用来的行业俗称，没有权威定义。“长尾”一词出自克里斯·安德森 2004 年发表在《连线》杂志上的文章。",
       "url": "https://geoxuexi.net/glossary/long-tail-question/"
+    },
+    {
+      "slug": "knowledge-conflict",
+      "name": "知识冲突",
+      "en": "Knowledge Conflict",
+      "aliases": [
+        "参数化记忆",
+        "参数知识",
+        "记忆与检索冲突",
+        "Parametric Memory",
+        "上下文冲突"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "知识冲突是指大模型训练时记住的内容和回答时读到的外部资料互相矛盾。2023 年的一项研究发现，外部证据连贯、有说服力时，模型很愿意采信它；外部证据里既有支持又有反对时，模型明显偏向和自己记忆一致的那一部分。",
+      "url": "https://geoxuexi.net/glossary/knowledge-conflict/"
     },
     {
       "slug": "knowledge-base",
@@ -3020,6 +3249,24 @@
       "kind": "sourced",
       "definition": "智能体是让大模型自己决定步骤、反复调用工具，直到把一项任务做完的 AI 系统，英文叫 Agent。它和一问一答的区别在于中间有很多步是模型自己安排的。对 GEO 来说，用户交给 AI 的事从“回答我”变成“替我办”，中间搜什么、读哪些网页，都由模型自己决定。",
       "url": "https://geoxuexi.net/glossary/agent/"
+    },
+    {
+      "slug": "lost-in-the-middle",
+      "name": "中间遗失（Lost in the Middle）",
+      "en": "Lost in the Middle",
+      "aliases": [
+        "中间丢失",
+        "中段遗忘",
+        "位置偏差",
+        "长上下文",
+        "首尾效应"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "中间遗失是指大模型处理很长的输入时，对放在开头和结尾的信息利用得最好，对放在中间的信息利用得明显变差。这个现象的名字来自 2023 年的论文《Lost in the Middle》。",
+      "url": "https://geoxuexi.net/glossary/lost-in-the-middle/"
     },
     {
       "slug": "rerank",
@@ -3127,6 +3374,26 @@
       "kind": "sourced",
       "definition": "转化率是完成目标动作的次数除以访问或点击的次数，目标动作可以是下单、留电话、预约。什么算“转化”、分母用什么，要自己先定义。对 GEO 来说，转化率用来回答 AI 带来的访客值不值钱，它和提及率、引用率分属两段，不能互相替代。",
       "url": "https://geoxuexi.net/glossary/cvr/"
+    },
+    {
+      "slug": "follow-up-question",
+      "name": "追问",
+      "en": "Follow-up Question",
+      "aliases": [
+        "追问建议",
+        "推荐追问",
+        "你可能还想问",
+        "猜你想问",
+        "后续问题",
+        "多轮对话",
+        "相关问题"
+      ],
+      "domain": "geo",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "追问是 AI 在回答末尾给出的后续问题建议，或用户在同一个对话里接着问的下一个问题。这是行业俗称，没有权威定义。GEO学习网 2026 年 12 月手机实测 13 题：豆包一般给 2 条可点的追问，元宝多为 3 条，千问没有按钮。",
+      "url": "https://geoxuexi.net/glossary/follow-up-question/"
     },
     {
       "slug": "qualification-disclosure",
@@ -3352,6 +3619,43 @@
       "url": "https://geoxuexi.net/glossary/geo-checkup/"
     },
     {
+      "slug": "citation-board",
+      "name": "AI 引用榜",
+      "aliases": [
+        "引用榜",
+        "AI 引用排行",
+        "信源榜",
+        "AI 信源榜",
+        "引用排行榜"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "AI 引用榜是 GEO学习网每周公开的一份实测数据，用固定的 53 个问题各问两轮，统计豆包、DeepSeek、通义千问、腾讯混元引用最多的网页、网站和平台。行业里没有统一口径，这份榜单用的是开发者接口，不代表 App 内的结果。",
+      "url": "https://geoxuexi.net/glossary/citation-board/"
+    },
+    {
+      "slug": "aigc",
+      "name": "AIGC",
+      "en": "AI-Generated Content",
+      "aliases": [
+        "人工智能生成内容",
+        "AI 生成内容",
+        "生成式 AI 内容",
+        "人工智能生成合成内容",
+        "AI 写作",
+        "AI 生成文章",
+        "AIGC 内容"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "AIGC 是“人工智能生成内容”的英文缩写，指用 AI 生成的文字、图片、音频、视频等内容，也指这种生产内容的方式。中国信通院 2022 年 9 月发布过《人工智能生成内容（AIGC）白皮书》。法规里的正式说法是“人工智能生成合成内容”。",
+      "url": "https://geoxuexi.net/glossary/aigc/"
+    },
+    {
       "slug": "alt-text",
       "name": "alt 文本",
       "en": "Alt text",
@@ -3429,6 +3733,23 @@
       "kind": "sourced",
       "definition": "canonical 是网页头部的一个标记，用来告诉搜索引擎：内容相同或高度相似的几个网址里，哪一个是你希望被收录的正本。它在 2012 年写入 IETF 的 RFC 6596。搜索引擎把它当作提示，不保证照办。对 GEO 来说，它帮你把分散在几个网址上的信号集中到一个页面。",
       "url": "https://geoxuexi.net/glossary/canonical/"
+    },
+    {
+      "slug": "common-crawl",
+      "name": "Common Crawl",
+      "aliases": [
+        "CCBot",
+        "公共爬取",
+        "开放网页数据集",
+        "网页语料库",
+        "CC 数据集"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "Common Crawl 是一家美国非营利机构，用自己的爬虫 CCBot 抓取公开网页，并把抓到的数据免费提供给任何人使用。GPT-3 论文写明，它的训练数据里按权重有 60% 来自筛选后的 Common Crawl。网站可以在 robots.txt 里禁止 CCBot。",
+      "url": "https://geoxuexi.net/glossary/common-crawl/"
     },
     {
       "slug": "e-e-a-t",
@@ -3625,6 +3946,24 @@
       "url": "https://geoxuexi.net/glossary/geo-report/"
     },
     {
+      "slug": "geo-enforcement",
+      "name": "GEO 行政处罚",
+      "aliases": [
+        "GEO 处罚",
+        "GEO 罚款",
+        "GEO 被罚",
+        "GEO 监管",
+        "GEO 执法",
+        "GEO 违法案例"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "GEO 行政处罚是市场监管部门对 GEO 活动中的违法行为作出的罚款等处理。据媒体报道，2026 年公开的至少有 3 起，罚款 5 万到 12 万元，被罚的都是编造评分、案件数、市场占有率等数字的 GEO 服务商。",
+      "url": "https://geoxuexi.net/glossary/geo-enforcement/"
+    },
+    {
       "slug": "geo-optimizer",
       "name": "GEO 优化师",
       "en": "GEO Specialist",
@@ -3723,7 +4062,7 @@
       "category": "网站技术",
       "level": "intro",
       "kind": "sourced",
-      "definition": "llms.txt 是 2024 年 9 月由 Jeremy Howard 提出的提案：在网站根目录放一份给大模型看的 Markdown 导读。它主要被海外开发者文档网站采用；目前没有公开信息表明豆包、DeepSeek 会读取它。",
+      "definition": "llms.txt 是 2024 年 9 月由 Jeremy Howard 提出的提案：在网站根目录放一份给大模型看的 Markdown 导读。它主要被海外开发者文档网站采用；Google 说明它的搜索不使用这个文件，目前也没有公开信息表明豆包、DeepSeek 会读取它。",
       "url": "https://geoxuexi.net/glossary/llms-txt/"
     },
     {
@@ -3763,6 +4102,28 @@
       "kind": "sourced",
       "definition": "nofollow 是加在链接上的一个标记，告诉搜索引擎“不要把这条链接当作我对目标网页的认可”。它在 2005 年为对付垃圾评论而推出，2019 年又新增了 sponsored 和 ugc 两个标记。对做 GEO 的人来说，很多平台上的外链都带这类标记，传不了多少搜索权重，但文字里提到你的品牌，AI 照样读得到。",
       "url": "https://geoxuexi.net/glossary/nofollow/"
+    },
+    {
+      "slug": "noindex-nosnippet",
+      "name": "noindex 与 nosnippet",
+      "en": "noindex / nosnippet",
+      "aliases": [
+        "noindex",
+        "nosnippet",
+        "robots meta 标签",
+        "meta robots",
+        "X-Robots-Tag",
+        "max-snippet",
+        "data-nosnippet",
+        "禁止收录",
+        "禁止摘要"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "noindex 和 nosnippet 是写在网页里的两条机器指令。noindex 要求搜索引擎不要把这个页面放进搜索结果；nosnippet 要求不要显示这个页面的文字摘要。谷歌的文档写明，nosnippet 也会阻止内容被直接用于 AI 概览和 AI 模式。",
+      "url": "https://geoxuexi.net/glossary/noindex-nosnippet/"
     },
     {
       "slug": "pagerank",
@@ -3901,6 +4262,24 @@
       "kind": "sourced",
       "definition": "URL 规范是指网址的写法要符合统一的语法标准，并且简短、可读、稳定、一份内容只对应一个网址。语法由 2005 年的 RFC 3986 规定，写法上的要求见各搜索引擎的文档，例如 Google 建议用看得懂的词、用连字符分隔。对 GEO 来说，网址是 AI 引用你时给出的地址，也是你统计引用的单位。",
       "url": "https://geoxuexi.net/glossary/url-structure/"
+    },
+    {
+      "slug": "ymyl",
+      "name": "YMYL",
+      "en": "Your Money or Your Life",
+      "aliases": [
+        "YMYL 话题",
+        "YMYL 内容",
+        "要钱还是要命",
+        "高风险话题",
+        "敏感行业内容"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "YMYL 是 Your Money or Your Life 的缩写，是谷歌对一类话题的叫法：可能显著影响人的健康、财务稳定、人身安全或社会福祉的话题。谷歌的官方文档写明，在这类话题上，它的系统会更看重符合 E-E-A-T 的内容。",
+      "url": "https://geoxuexi.net/glossary/ymyl/"
     }
   ]
 }
