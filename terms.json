@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-25",
-  "count": 229,
+  "updated": "2026-12-26",
+  "count": 249,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -94,6 +94,23 @@
       "kind": "sourced",
       "definition": "《生成式人工智能服务管理暂行办法》是国家网信办等七部门发布的部门规章，2023 年 8 月 15 日起施行，管的是向境内公众提供生成文字、图片、音视频服务的 AI 提供者。它要求训练数据来源合法、提高生成内容的准确性、对生成内容做标识。做 GEO 的人读它，是为了理解 AI 平台为什么重视信息的真实和来源。",
       "url": "https://geoxuexi.net/glossary/genai-interim-measures/"
+    },
+    {
+      "slug": "algorithm-recommendation-rules",
+      "name": "《算法推荐管理规定》",
+      "aliases": [
+        "互联网信息服务算法推荐管理规定",
+        "算法推荐规定",
+        "算法推荐管理规定",
+        "算法规定",
+        "算法治理"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "《互联网信息服务算法推荐管理规定》是国家网信办等四部门发布、2022 年 3 月 1 日起施行的部门规章，管的是用算法向用户提供信息的平台。它把生成合成、检索过滤、排序精选等五类算法都纳入范围，禁止平台利用算法操纵榜单或者检索结果排序。会生成文字、会检索排序的 AI 搜索产品，对得上其中几类。",
+      "url": "https://geoxuexi.net/glossary/algorithm-recommendation-rules/"
     },
     {
       "slug": "redirect-301",
@@ -497,6 +514,24 @@
       "kind": "sourced",
       "definition": "倒排索引是搜索引擎用来按词查文档的数据结构：事先为每个词记下一张清单，写明它出现在哪些文档里。用户搜索时，系统直接查清单，用不着把所有网页重读一遍。它是关键词检索的基础，一个词如果没有以文字形式出现在你的网页里，按这个词就查不到你。",
       "url": "https://geoxuexi.net/glossary/inverted-index/"
+    },
+    {
+      "slug": "rrf",
+      "name": "倒数排名融合（RRF）",
+      "en": "Reciprocal Rank Fusion",
+      "aliases": [
+        "RRF",
+        "倒数排序融合",
+        "排名融合",
+        "结果融合",
+        "多路召回合并"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "倒数排名融合（RRF）是把多份排好序的搜索结果合并成一份的算法：每个文档在每份名单里按名次得到一个分数，名次越靠前分数越高，各份名单的分数相加后重新排序。它出自 2009 年 SIGIR 的一篇论文，现在常用于混合检索和多路查询的合并。在多份名单里都出现的网页，合并后更容易排到前面。",
+      "url": "https://geoxuexi.net/glossary/rrf/"
     },
     {
       "slug": "third-party-endorsement",
@@ -1204,6 +1239,28 @@
       "url": "https://geoxuexi.net/glossary/featured-snippet/"
     },
     {
+      "slug": "paid-search",
+      "name": "竞价排名（SEM）",
+      "en": "Paid Search",
+      "aliases": [
+        "竞价排名",
+        "SEM",
+        "搜索引擎营销",
+        "付费搜索",
+        "搜索广告",
+        "搜索推广",
+        "竞价推广",
+        "PPC",
+        "点击付费"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "竞价排名是搜索引擎的一种广告：商家为关键词出价，搜索结果里的付费位置按出价等因素排序，通常按点击收费。国内法规把它明确认定为广告，要求显著标明“广告”，并与自然搜索结果明显区分。GEO 争取的是 AI 自然回答里的位置，这个位置不靠出价获得。",
+      "url": "https://geoxuexi.net/glossary/paid-search/"
+    },
+    {
       "slug": "competitor-comparison",
       "name": "竞品对比",
       "en": "Competitor Comparison",
@@ -1367,6 +1424,23 @@
       "url": "https://geoxuexi.net/glossary/source-type/"
     },
     {
+      "slug": "source-bias",
+      "name": "来源偏见（Source Bias）",
+      "en": "Source Bias",
+      "aliases": [
+        "信源偏见",
+        "AI 生成内容偏好",
+        "检索模型偏见",
+        "LLM 生成内容偏见"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "来源偏见是指基于神经网络的检索模型在人写的文档和大模型生成的文档之间，倾向于把后者排得更靠前。这个说法出自 2023 年 10 月提交、发表于 KDD 2024 的一篇论文。它是实验室里的发现，不等于用 AI 批量写稿就能被 AI 搜索引用。",
+      "url": "https://geoxuexi.net/glossary/source-bias/"
+    },
+    {
       "slug": "source-overlap",
       "name": "来源重合度",
       "en": "Source Overlap",
@@ -1384,6 +1458,25 @@
       "kind": "house",
       "definition": "来源重合度是同一个问题问两轮，AI 两次引用的网页里相同的那部分所占的比例。行业里没有统一口径。GEO学习网的算法：两轮都引用的网页数除以两轮引用的网页总数（去重），逐题计算后取平均，按 AI 分开算。2026 年 12 月 9 日实测，豆包 14%，DeepSeek 17%，腾讯混元 22%，通义千问 41%。",
       "url": "https://geoxuexi.net/glossary/source-overlap/"
+    },
+    {
+      "slug": "expired-domain-abuse",
+      "name": "老域名与过期域名滥用",
+      "en": "Expired Domain Abuse",
+      "aliases": [
+        "老域名",
+        "过期域名",
+        "高权重老域名",
+        "老域名建站",
+        "域名抢注",
+        "过期域名滥用"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "过期域名滥用，是指买下一个已经过期的域名，改作他用，主要目的是借它原有的名声操纵搜索排名，而放上去的内容对用户价值很低。Google 的垃圾内容政策把它列为违规。有人向做 GEO 的商家推销“高权重老域名”，说 AI 更信任老站，这种做法正落在这条政策里。",
+      "url": "https://geoxuexi.net/glossary/expired-domain-abuse/"
     },
     {
       "slug": "search-trigger-rate",
@@ -2095,6 +2188,66 @@
       "url": "https://geoxuexi.net/glossary/search-intent/"
     },
     {
+      "slug": "snippet",
+      "name": "搜索摘要（Snippet）",
+      "en": "Snippet",
+      "aliases": [
+        "摘要",
+        "搜索结果摘要",
+        "网页摘要",
+        "描述片段",
+        "snippet",
+        "结果描述"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "搜索摘要是搜索结果里显示在标题下面的那一小段说明文字，由搜索引擎自动生成。Google 的文档说明，摘要主要取自网页正文，只有在 meta description 能更准确地概括页面时才用它，并且会随搜索词变化。AI 联网搜索时先拿到的也是标题和摘要，再决定打开哪几个网页。",
+      "url": "https://geoxuexi.net/glossary/snippet/"
+    },
+    {
+      "slug": "search-operators",
+      "name": "搜索指令（site:）",
+      "en": "site: search operator",
+      "aliases": [
+        "site 指令",
+        "site 命令",
+        "搜索指令",
+        "搜索运算符",
+        "高级搜索指令",
+        "site:",
+        "查收录"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "site: 是在搜索框里使用的一种搜索指令：在关键词前后加上“site:域名”，搜索结果就只来自这个网站。站长常用它粗略检查自己的页面有没有被搜索引擎收录。Google 的文档说明，它列出的结果不一定完整，不能用来精确统计收录数量。",
+      "url": "https://geoxuexi.net/glossary/search-operators/"
+    },
+    {
+      "slug": "quality-rater-guidelines",
+      "name": "搜索质量评估指南",
+      "en": "Search Quality Rater Guidelines",
+      "aliases": [
+        "评估员指南",
+        "质量评估指南",
+        "搜索质量评分指南",
+        "Search Quality Evaluator Guidelines",
+        "SQRG",
+        "QRG",
+        "页面质量评分",
+        "需求满足度"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "搜索质量评估指南是 Google 写给外部搜索质量评估员的一份评分手册，规定怎样判断一个网页的质量和一条搜索结果有没有满足用户的需要。E-E-A-T 和 YMYL 两个概念都出自这份指南。评估员的打分只用来检验算法的整体效果，不直接决定任何网页的排名。",
+      "url": "https://geoxuexi.net/glossary/quality-rater-guidelines/"
+    },
+    {
       "slug": "algorithm-update",
       "name": "算法更新",
       "en": "Algorithm Update",
@@ -2398,6 +2551,26 @@
       "url": "https://geoxuexi.net/glossary/fine-tuning/"
     },
     {
+      "slug": "cloaking",
+      "name": "伪装（Cloaking）",
+      "en": "Cloaking",
+      "aliases": [
+        "Cloaking",
+        "隐形页面",
+        "障眼法",
+        "页面伪装",
+        "UA 伪装",
+        "给爬虫单独一套内容",
+        "斗篷技术"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "伪装是指网站向搜索引擎的爬虫和向真实用户展示不同的内容，目的是操纵排名、误导用户。Google 的垃圾内容政策把它列为违规行为。有人把这一招搬到 GEO 上，专门给 AI 爬虫准备一套“加料”的页面，性质相同，风险也相同。",
+      "url": "https://geoxuexi.net/glossary/cloaking/"
+    },
+    {
       "slug": "citation-troubleshooting",
       "name": "未被引用的排查",
       "en": "Citation Troubleshooting",
@@ -2524,6 +2697,27 @@
       "kind": "sourced",
       "definition": "系统提示词是 AI 产品在每次对话开始前交给模型的一段说明，规定它的身份、能做什么、回答的规矩，用户通常看不到。它的优先级高于用户输入的内容。同一个模型配上不同的系统提示词，表现可以差很多，这是 App 和开发者接口测出的结果不一样的原因之一。",
       "url": "https://geoxuexi.net/glossary/system-prompt/"
+    },
+    {
+      "slug": "search-suggestions",
+      "name": "下拉词与相关搜索",
+      "en": "Autocomplete",
+      "aliases": [
+        "下拉词",
+        "联想词",
+        "搜索联想",
+        "自动补全",
+        "搜索建议",
+        "下拉框",
+        "相关搜索",
+        "搜索下拉"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "下拉词是用户在搜索框里打字时，搜索引擎自动在下方列出的联想词，也叫搜索联想或自动补全。Google 的官方说明是，这些预测反映的是人们在 Google 上真实做过的搜索，并会考虑语言、地点和话题的热度。对做 GEO 的人来说，它是了解用户怎么提问的一个免费来源，可用来补充问题清单。",
+      "url": "https://geoxuexi.net/glossary/search-suggestions/"
     },
     {
       "slug": "similarity",
@@ -2996,6 +3190,43 @@
       "url": "https://geoxuexi.net/glossary/hidden-text-prompt-injection/"
     },
     {
+      "slug": "sycophancy",
+      "name": "迎合（Sycophancy）",
+      "en": "Sycophancy",
+      "aliases": [
+        "谄媚",
+        "讨好",
+        "AI 迎合",
+        "顺着用户说",
+        "附和"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "迎合是指 AI 助手倾向于给出符合提问者已有看法的回答，哪怕那个看法不对。Anthropic 的研究者 2023 年 10 月发表的论文在五个主流 AI 助手上都观察到了这种表现。对做 GEO 的人来说，它意味着测试用的问题要写得中性，带着立场问出来的“推荐”不能当作效果。",
+      "url": "https://geoxuexi.net/glossary/sycophancy/"
+    },
+    {
+      "slug": "llm-as-a-judge",
+      "name": "用大模型当评委（LLM-as-a-Judge）",
+      "en": "LLM-as-a-Judge",
+      "aliases": [
+        "大模型评委",
+        "模型评审",
+        "AI 评分",
+        "自动评估",
+        "模型打分",
+        "LLM 裁判"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "用大模型当评委，是指让一个能力强的大模型代替人去评判另一段 AI 回答的好坏。2023 年 6 月的一篇论文发现，GPT-4 当评委时和人类判断的一致率超过 80%，同时存在位置、篇幅和偏袒自己等偏差。GEO 监测要从大量回答里判断“有没有推荐你、是褒是贬”，交给模型来判时用的就是这种办法。",
+      "url": "https://geoxuexi.net/glossary/llm-as-a-judge/"
+    },
+    {
       "slug": "ugc",
       "name": "用户生成内容（UGC）",
       "en": "User-Generated Content",
@@ -3174,6 +3405,43 @@
       "url": "https://geoxuexi.net/glossary/long-tail-question/"
     },
     {
+      "slug": "long-tail-knowledge",
+      "name": "长尾知识",
+      "en": "Long-Tail Knowledge",
+      "aliases": [
+        "长尾事实",
+        "冷门知识",
+        "低频知识",
+        "长尾实体"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "长尾知识是指在互联网上出现次数很少的事实，比如一家小公司的地址或一款小众产品的参数。2022 年的一项研究发现，大模型能不能答对一个事实性问题，和相关内容在训练数据里出现的多少密切相关；联网检索能明显减轻这种依赖。对中小商家来说，被 AI 说对主要靠检索时能搜到。",
+      "url": "https://geoxuexi.net/glossary/long-tail-knowledge/"
+    },
+    {
+      "slug": "content-extraction",
+      "name": "正文提取",
+      "en": "Main Content Extraction",
+      "aliases": [
+        "正文抽取",
+        "主体内容提取",
+        "网页正文提取",
+        "去噪",
+        "样板内容去除",
+        "Boilerplate Removal",
+        "网页转 Markdown"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "正文提取是程序读网页时的一步处理：从整页 HTML 里找出主要内容，去掉导航、页头、页脚、广告这些每页都重复的部分，得到一份干净的文字。开源工具 Trafilatura 的论文把它概括为保留想要的内容、丢弃其余部分。AI 读到的是提取之后的文字，没被算进正文的信息可能根本到不了模型面前。",
+      "url": "https://geoxuexi.net/glossary/content-extraction/"
+    },
+    {
       "slug": "knowledge-conflict",
       "name": "知识冲突",
       "en": "Knowledge Conflict",
@@ -3251,6 +3519,28 @@
       "url": "https://geoxuexi.net/glossary/agent/"
     },
     {
+      "slug": "agentic-commerce",
+      "name": "智能体购物",
+      "en": "Agentic Commerce",
+      "aliases": [
+        "智能体商务",
+        "代理式电商",
+        "AI 购物",
+        "即时结账",
+        "Instant Checkout",
+        "智能体商务协议",
+        "Agentic Commerce Protocol",
+        "ACP",
+        "对话式购物"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "智能体购物是指用户在和 AI 的对话里完成挑选、比较和下单，由 AI 代用户向商家发起交易。2025 年 9 月 29 日 OpenAI 在 ChatGPT 上线“即时结账”，并和 Stripe 一起公开了背后的智能体商务协议。对商家来说，被 AI 推荐之后的那一步从“点进网站”变成了“当场成交”，商品信息的准确和完整更要紧。",
+      "url": "https://geoxuexi.net/glossary/agentic-commerce/"
+    },
+    {
       "slug": "lost-in-the-middle",
       "name": "中间遗失（Lost in the Middle）",
       "en": "Lost in the Middle",
@@ -3267,6 +3557,24 @@
       "kind": "sourced",
       "definition": "中间遗失是指大模型处理很长的输入时，对放在开头和结尾的信息利用得最好，对放在中间的信息利用得明显变差。这个现象的名字来自 2023 年的论文《Lost in the Middle》。",
       "url": "https://geoxuexi.net/glossary/lost-in-the-middle/"
+    },
+    {
+      "slug": "faithfulness",
+      "name": "忠实度（Faithfulness）",
+      "en": "Faithfulness",
+      "aliases": [
+        "忠实性",
+        "事实一致性",
+        "答案忠实度",
+        "Ragas",
+        "RAG 评估"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "忠实度是衡量 AI 回答里的每一句说法能不能从它拿到的资料中推出来的指标。2023 年 9 月的 Ragas 论文给出了一种常用算法：把回答拆成若干条陈述，逐条核对有没有资料支持，得到支持的比例就是忠实度。对做 GEO 的人来说，它对应“AI 引用了我，但有没有把我的话说对”。",
+      "url": "https://geoxuexi.net/glossary/faithfulness/"
     },
     {
       "slug": "rerank",
@@ -3504,6 +3812,24 @@
       "url": "https://geoxuexi.net/glossary/ai-hallucination/"
     },
     {
+      "slug": "ai-answer-ads",
+      "name": "AI 回答里的广告",
+      "aliases": [
+        "AI 广告",
+        "AI 搜索广告",
+        "赞助回答",
+        "ChatGPT 广告",
+        "对话广告",
+        "付费推荐位"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "AI 回答里的广告，是 AI 产品在回答旁边或下方展示的、由广告主付费的推广内容，有明确的“广告”或“赞助”标识，和 AI 自己组织的回答分开。OpenAI 在 2026 年 1 月 16 日宣布将在 ChatGPT 测试广告，并承诺广告不影响回答内容。GEO 做的是自然回答那一部分，两者的规则和算法都不同。",
+      "url": "https://geoxuexi.net/glossary/ai-answer-ads/"
+    },
+    {
       "slug": "ai-browser",
       "name": "AI 浏览器",
       "en": "AI Browser",
@@ -3713,6 +4039,22 @@
       "kind": "house",
       "definition": "App 口径是在 AI 的手机或网页应用里像普通用户一样提问得到的结果，接口口径是通过开发者接口（API）用程序提问得到的结果。两种口径的回答和引用可能差别很大，行业里没有统一规定用哪一种。GEO学习网的做法：一份报告只用一种口径并写明，换口径就重做基线。",
       "url": "https://geoxuexi.net/glossary/app-vs-api/"
+    },
+    {
+      "slug": "bert",
+      "name": "BERT",
+      "aliases": [
+        "BERT 模型",
+        "双向编码器",
+        "Bidirectional Encoder Representations from Transformers",
+        "BERT 算法"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "BERT 是 Google 的研究者 2018 年发表的一种语言模型，它读一句话时会同时参考每个词左右两边的上下文。2019 年 10 月 Google 宣布把它用进搜索排序，用来理解口语化的长问题。对做 GEO 的人来说，它是“搜索引擎按意思理解问题”的起点，页面要把一句话说完整。",
+      "url": "https://geoxuexi.net/glossary/bert/"
     },
     {
       "slug": "canonical",
@@ -4037,6 +4379,27 @@
       "url": "https://geoxuexi.net/glossary/hreflang/"
     },
     {
+      "slug": "http-status-code",
+      "name": "HTTP 状态码",
+      "en": "HTTP Status Code",
+      "aliases": [
+        "状态码",
+        "HTTP 响应码",
+        "返回码",
+        "200",
+        "403",
+        "429",
+        "503",
+        "响应状态码"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "HTTP 状态码是服务器回应每一次访问时给出的三位数字，说明这次请求的结果：2 开头是成功，3 开头是转到别处，4 开头是请求方的问题，5 开头是服务器的问题。它由 IETF 的标准 RFC 9110 规定。AI 爬虫拿到 200 才读得到你的正文，拿到 403 或 429 就是被挡在了门外。",
+      "url": "https://geoxuexi.net/glossary/http-status-code/"
+    },
+    {
       "slug": "icp-filing",
       "name": "ICP 备案",
       "aliases": [
@@ -4083,6 +4446,22 @@
       "kind": "sourced",
       "definition": "MCP（模型上下文协议）是一套开源标准，规定 AI 应用怎样连接外部的数据源和工具。它由 Anthropic 在 2024 年 11 月发布，2025 年 12 月捐给 Linux 基金会旗下的基金会。有了它，一个数据源只要按标准接一次，支持 MCP 的各种 AI 应用都能用。对 GEO 来说，它是网页之外，信息进入 AI 回答的另一条路。",
       "url": "https://geoxuexi.net/glossary/mcp/"
+    },
+    {
+      "slug": "nlweb",
+      "name": "NLWeb",
+      "aliases": [
+        "Natural Language Web",
+        "自然语言网络",
+        "NLWeb 协议",
+        "智能体网络"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "NLWeb 是微软 2025 年 5 月 19 日发布的开放项目，目标是让任何网站都能方便地加上自然语言问答接口，人和 AI 智能体都可以直接向网站提问。它利用网站已有的 Schema.org 结构化数据和 RSS，每个 NLWeb 实例同时是一个 MCP 服务器。它说明结构化数据的用途正在从搜索结果扩展到 AI 智能体。",
+      "url": "https://geoxuexi.net/glossary/nlweb/"
     },
     {
       "slug": "nofollow",
