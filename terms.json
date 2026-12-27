@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-26",
-  "count": 249,
+  "updated": "2026-12-27",
+  "count": 269,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -186,6 +186,24 @@
       "url": "https://geoxuexi.net/glossary/white-black-hat/"
     },
     {
+      "slug": "whitepaper-report",
+      "name": "白皮书与行业报告",
+      "en": "White Paper and Industry Report",
+      "aliases": [
+        "白皮书",
+        "行业报告",
+        "研究报告",
+        "行业白皮书",
+        "调研报告"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "白皮书和行业报告，是企业、机构或媒体就一个行业或一个问题发布的成篇研究材料，通常带着调查数据和结论。在 GEO 圈这是行业俗称，没有权威定义，谁都可以把一份文档叫作白皮书。它的价值取决于样本和方法有没有公开；写明方法的报告是一手数据，不写方法的只是一份宣传材料。",
+      "url": "https://geoxuexi.net/glossary/whitepaper-report/"
+    },
+    {
       "slug": "ai-traffic-analytics",
       "name": "百度 AI 流量分析",
       "aliases": [
@@ -284,6 +302,24 @@
       "url": "https://geoxuexi.net/glossary/guaranteed-results/"
     },
     {
+      "slug": "north-star-metric",
+      "name": "北极星指标",
+      "en": "North Star Metric",
+      "aliases": [
+        "北极星",
+        "主指标",
+        "唯一主指标",
+        "核心指标",
+        "北极星目标"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "北极星指标是一个团队选出来、用来判断整件事做得好不好的唯一主指标，其他数字都为它服务。GEO 该选哪个数当北极星，行业里没有统一口径。GEO学习网选的是推荐率：100 个不带品牌名的问题，问 4 家国内 AI，每题 2 轮，看回答提到或引用本站的比例。",
+      "url": "https://geoxuexi.net/glossary/north-star-metric/"
+    },
+    {
       "slug": "local-seo",
       "name": "本地 SEO",
       "en": "Local SEO",
@@ -303,6 +339,24 @@
       "kind": "sourced",
       "definition": "本地 SEO 是让实体门店在“附近的××”“某地哪家好”这类带地点的搜索里被找到的一套做法，核心是把地图、点评等平台上的商家资料填完整、保持一致，并积累真实评价。AI 回答本地问题时用的正是这些公开资料。对本地商家来说，本地 SEO 做过的功课，大部分可以直接算作 GEO 的基础。",
       "url": "https://geoxuexi.net/glossary/local-seo/"
+    },
+    {
+      "slug": "cite-your-sources",
+      "name": "标注出处",
+      "en": "Cite Sources",
+      "aliases": [
+        "标明出处",
+        "注明来源",
+        "注明出处",
+        "引用来源",
+        "写明来源"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "标注出处是指在你自己的文章里，给数字、结论和引用的话写明它来自哪里：哪篇论文、哪份文件、哪一次测量。它是提出 GEO 一词的论文测试过的九种改写方法之一，英文叫 Cite Sources，实验里按位置加权的字数得分从 19.3 升到 24.6。出处要写原始来源，读者能照着找到。",
+      "url": "https://geoxuexi.net/glossary/cite-your-sources/"
     },
     {
       "slug": "parameters",
@@ -336,7 +390,8 @@
         "第三方测评",
         "横评",
         "实测文章",
-        "亲测"
+        "亲测",
+        "横测"
       ],
       "domain": "geo",
       "category": "内容与渠道",
@@ -403,6 +458,24 @@
       "url": "https://geoxuexi.net/glossary/programmatic-seo/"
     },
     {
+      "slug": "overseas-geo",
+      "name": "出海 GEO",
+      "en": "GEO for Overseas Markets",
+      "aliases": [
+        "GEO 出海",
+        "海外 GEO",
+        "跨境 GEO",
+        "海外 AI 搜索优化",
+        "品牌出海 GEO"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "出海 GEO 是指面向海外市场做的 GEO：让 ChatGPT、Gemini、Perplexity、Google 的 AI 概览这些海外用户常用的 AI，在回答里提到或引用你的品牌和内容。这是国内行业的俗称，没有权威定义。它和国内 GEO 的原理相同，测的 AI、用的语言、内容所在的平台都换了一套。",
+      "url": "https://geoxuexi.net/glossary/overseas-geo/"
+    },
+    {
       "slug": "vertical-search",
       "name": "垂直搜索",
       "en": "Vertical Search",
@@ -429,7 +502,8 @@
         "结论先行",
         "先给答案",
         "先说结论",
-        "开门见山"
+        "开门见山",
+        "BLUF"
       ],
       "domain": "geo",
       "category": "内容与渠道",
@@ -534,6 +608,25 @@
       "url": "https://geoxuexi.net/glossary/rrf/"
     },
     {
+      "slug": "map-listing",
+      "name": "地图标注与商户信息",
+      "en": "Map Listing",
+      "aliases": [
+        "地图标注",
+        "商户认领",
+        "门店认领",
+        "地图商户信息",
+        "地图门店",
+        "POI"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "地图标注是门店在高德、百度、腾讯等地图上的一条记录，商户信息是这条记录里的名称、地址、电话、营业时间、类别和照片。这是行业里的日常说法，没有权威定义。商家认领后可以自己维护。AI 回答本地问题时，会引用地图和地图榜单的页面，有的 AI 还直接用地图的门店数据出卡片。",
+      "url": "https://geoxuexi.net/glossary/map-listing/"
+    },
+    {
       "slug": "third-party-endorsement",
       "name": "第三方背书",
       "en": "Third-Party Endorsement",
@@ -586,6 +679,42 @@
       "kind": "jargon",
       "definition": "点评平台是让顾客给商家打分、写评价，并展示商家地址、营业时间、价格等资料的网站和 App，比如大众点评、美团。在 GEO 行业里它是一类信源的俗称，没有权威定义。AI 回答“附近哪家好”时常引用这类页面，上面的资料错了，AI 也会跟着说错。",
       "url": "https://geoxuexi.net/glossary/review-platform/"
+    },
+    {
+      "slug": "definition-sentence",
+      "name": "定义句",
+      "en": "Definition Sentence",
+      "aliases": [
+        "一句话定义",
+        "定义性开头",
+        "定义式开头",
+        "定义段"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "定义句是用一句完整的话说清“某个东西是什么”的句子，句式通常是“X 是……的……”，单独拿出来也读得懂。这是内容和 GEO 圈的行业俗称，没有权威定义，也有人叫一句话定义、定义性开头。AI 回答“是什么”类问题时，常常只需要这样一句。",
+      "url": "https://geoxuexi.net/glossary/definition-sentence/"
+    },
+    {
+      "slug": "short-video-subtitles",
+      "name": "短视频与字幕",
+      "en": "Short Video and Subtitles",
+      "aliases": [
+        "短视频",
+        "字幕",
+        "口播稿",
+        "视频文案",
+        "视频简介",
+        "视频 GEO"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "短视频与字幕在 GEO 里指的是一个问题：发在抖音、视频号、B 站上的视频，以及视频里的口播和字幕，AI 能不能读到、会不会引用。这是行业里的日常说法，没有权威定义。本站实测里被引用的是视频页面上的文字；没有查到哪家 AI 公开说明会读取视频的语音或字幕。",
+      "url": "https://geoxuexi.net/glossary/short-video-subtitles/"
     },
     {
       "slug": "passage-ranking",
@@ -683,6 +812,24 @@
       "kind": "sourced",
       "definition": "多模态搜索是用文字以外的输入（图片、语音、视频）来搜索，或者让搜索结果同时包含文字、图片和视频的搜索方式。它依靠能把图片和文字放进同一套向量里比较的模型，代表性的研究是 OpenAI 在 2021 年发表的 CLIP。对 GEO 来说，图片和视频里的信息要配上文字，AI 才读得到。",
       "url": "https://geoxuexi.net/glossary/multimodal-search/"
+    },
+    {
+      "slug": "cross-validation",
+      "name": "多源交叉印证",
+      "en": "Cross-source Corroboration",
+      "aliases": [
+        "交叉印证",
+        "交叉验证",
+        "多源印证",
+        "多方印证",
+        "相互印证"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "多源交叉印证是指关于你的同一个事实，在几个彼此独立的来源上都查得到，而且说法一致。这是行业俗称，没有权威定义，“要几个来源才够”也没有公开的实验依据。AI 回答时会把多个来源放在一起看，相互对得上的事实更容易被写进回答。",
+      "url": "https://geoxuexi.net/glossary/cross-validation/"
     },
     {
       "slug": "multi-agent",
@@ -815,7 +962,8 @@
         "负面处理",
         "舆情压制",
         "负面稀释",
-        "负面优化"
+        "负面优化",
+        "负向信息压制"
       ],
       "domain": "geo",
       "category": "行业与黑话",
@@ -934,6 +1082,24 @@
       "kind": "sourced",
       "definition": "工具调用是大模型在回答过程中请求使用外部功能的机制，比如联网搜索、查天气、查商品。模型只负责提出“我要调用哪个工具、参数是什么”，真正执行的是产品背后的程序。AI 的联网搜索就是一种工具调用，所以搜不搜、搜什么词，都由模型当场决定。",
       "url": "https://geoxuexi.net/glossary/tool-calling/"
+    },
+    {
+      "slug": "business-info-platform",
+      "name": "工商信息平台",
+      "en": "Business Registration Information Platform",
+      "aliases": [
+        "企业信息查询平台",
+        "企业信用信息公示系统",
+        "工商信息",
+        "企业查询平台",
+        "工商登记信息"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "工商信息平台是能查到企业登记和公示信息的网站，包括官方的国家企业信用信息公示系统，和在公开数据上做聚合的商业查询平台。这个叫法是行业里的日常说法。企业的全称、成立日期、经营范围、行政处罚等信息依法公示在这里，AI 回答“这家公司靠不靠谱”时，可能读到这些页面。",
+      "url": "https://geoxuexi.net/glossary/business-info-platform/"
     },
     {
       "slug": "wechat-official-account",
@@ -1550,6 +1716,24 @@
       "url": "https://geoxuexi.net/glossary/zero-click/"
     },
     {
+      "slug": "lead-handoff",
+      "name": "流量承接",
+      "en": "Lead Handoff",
+      "aliases": [
+        "承接",
+        "承接页",
+        "落地承接",
+        "私域承接",
+        "转化承接"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "流量承接是指用户从 AI 的回答里知道你之后，你用什么页面、什么渠道把他接住：他搜你的名字能不能找到你，找到以后能不能确认信息、联系上你。这是营销行业的俗称，没有权威定义。AI 回答大多不带来直接点击，承接要靠品牌名搜得到、各处信息对得上、联系方式找得着。",
+      "url": "https://geoxuexi.net/glossary/lead-handoff/"
+    },
+    {
       "slug": "anchor-text",
       "name": "锚文本",
       "en": "Anchor Text",
@@ -1622,6 +1806,24 @@
       "kind": "sourced",
       "definition": "内链是同一个网站内部，从一个页面指向另一个页面的链接。搜索引擎主要靠链接发现网页，Google 的文档要求每个你在意的页面，至少有一条来自站内其他页面的链接。对 GEO 来说，内链决定了你想被引用的那个页面能不能被爬虫找到，以及搜索系统怎样理解它。",
       "url": "https://geoxuexi.net/glossary/internal-link/"
+    },
+    {
+      "slug": "content-audit",
+      "name": "内容盘点",
+      "en": "Content Audit",
+      "aliases": [
+        "内容审计",
+        "内容清点",
+        "内容资产盘点",
+        "内容体检",
+        "存量内容盘点"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "内容盘点是把自己已经发布的全部内容列成一张清单，逐条标出它回答什么问题、写于何时、事实还对不对，再决定保留、更新、合并还是删除。英文叫 content audit，是内容和 SEO 行业的常用做法，在 GEO 里是行业俗称，没有权威定义和统一的检查项。它排在写新内容之前。",
+      "url": "https://geoxuexi.net/glossary/content-audit/"
     },
     {
       "slug": "content-decay",
@@ -1716,6 +1918,24 @@
       "url": "https://geoxuexi.net/glossary/query-types/"
     },
     {
+      "slug": "brand-co-occurrence",
+      "name": "品牌共现",
+      "en": "Brand Co-occurrence",
+      "aliases": [
+        "共现",
+        "共同提及",
+        "共提及",
+        "Co-occurrence",
+        "Co-mention"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "品牌共现是指你的品牌名和别的品牌、品类词、场景词出现在同一篇内容或同一个 AI 回答里。这是从英文 SEO 圈的 co-occurrence、co-mention 借来的行业俗称，没有权威定义。它能告诉你 AI 把你归在哪一类、和谁放在一起比。",
+      "url": "https://geoxuexi.net/glossary/brand-co-occurrence/"
+    },
+    {
       "slug": "brand-fact-sheet",
       "name": "品牌事实表",
       "aliases": [
@@ -1792,6 +2012,24 @@
       "kind": "sourced",
       "definition": "评测基准是一套固定的题目和评分办法，用来在同样的条件下比较不同的 AI 模型或方法，英文叫 benchmark。常见的有 2020 年发布、覆盖 57 个科目的 MMLU；GEO 的开山论文也自建了一套 GEO-bench 来检验优化方法。对 GEO 来说，榜单分数说明不了模型会不会推荐你，你自己的问题清单才是你的评测基准。",
       "url": "https://geoxuexi.net/glossary/benchmark/"
+    },
+    {
+      "slug": "comment-section",
+      "name": "评论区",
+      "en": "Comment Section",
+      "aliases": [
+        "评论",
+        "留言区",
+        "跟帖",
+        "评论区运营",
+        "评论区优化"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "评论区是文章、笔记、视频下面读者留言的地方。在 GEO 里它有两个用处：它是客户原话的来源，可以用来整理问题清单；在一些平台上，评论也是站内 AI 能读到、能被召唤的地方。这是日常说法，行业里没有“评论区优化”的权威定义，刷评论和在评论里夹带指令都是平台点名治理的做法。",
+      "url": "https://geoxuexi.net/glossary/comment-section/"
     },
     {
       "slug": "content-flooding",
@@ -2056,6 +2294,23 @@
       "url": "https://geoxuexi.net/glossary/entity-knowledge-graph/"
     },
     {
+      "slug": "fact-density",
+      "name": "事实密度与信息密度",
+      "en": "Fact Density",
+      "aliases": [
+        "事实密度",
+        "信息密度",
+        "内容密度",
+        "干货密度"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "事实密度是指一段内容里可以核对的具体事实（数字、名称、日期、条件）占多少；信息密度的说法更宽，指同样的篇幅里读者能得到多少新东西。两个都是行业俗称，没有权威定义，也没有公认的算法。AI 从网页里摘内容时，写着具体事实的句子才摘得出东西来。",
+      "url": "https://geoxuexi.net/glossary/fact-density/"
+    },
+    {
       "slug": "brand-correction",
       "name": "说法纠错",
       "aliases": [
@@ -2079,7 +2334,8 @@
       "aliases": [
         "事实准确率",
         "信息准确率",
-        "品牌事实准确率"
+        "品牌事实准确率",
+        "信息失真"
       ],
       "domain": "geo",
       "category": "指标与测量",
@@ -2296,7 +2552,10 @@
         "引用份额",
         "AI 声量份额",
         "SoV",
-        "声量占比"
+        "声量占比",
+        "应答占有率",
+        "Share of Model",
+        "SoM"
       ],
       "domain": "geo",
       "category": "指标与测量",
@@ -2403,7 +2662,8 @@
         "喂料",
         "喂语料",
         "投喂语料",
-        "喂 AI"
+        "喂 AI",
+        "知识库投喂"
       ],
       "domain": "geo",
       "category": "行业与黑话",
@@ -2411,6 +2671,25 @@
       "kind": "jargon",
       "definition": "投喂是行业里的口头说法，指专门针对 AI 发布内容，指望它回答时采用。这个词没有权威定义。发布真实、可核对的信息让 AI 读到，是正常的 GEO；批量投放虚假或雷同的内容，就是语料投毒，2026 年央视 3·15 晚会曝光的是这一类。",
       "url": "https://geoxuexi.net/glossary/feeding/"
+    },
+    {
+      "slug": "recommendation-reason",
+      "name": "推荐理由与差异化卖点",
+      "en": "Recommendation Reason",
+      "aliases": [
+        "推荐理由",
+        "推荐语",
+        "差异化卖点",
+        "卖点",
+        "独特卖点",
+        "USP"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "推荐理由是 AI 在回答里推荐一个品牌、一家店或一件商品时，紧跟在名字后面说明“为什么是它”的那一两句话。差异化卖点是营销里的老说法，指你和同行不一样、客户又在意的地方。两个都是行业俗称，没有权威定义。AI 说得出的理由，来自它读到的具体事实。",
+      "url": "https://geoxuexi.net/glossary/recommendation-reason/"
     },
     {
       "slug": "recommendation-rate",
@@ -2549,6 +2828,24 @@
       "kind": "sourced",
       "definition": "微调是在已经预训练好的模型上，用一批专门的资料继续训练，让它更适应某项任务或某种说话方式。微调改的是你自己那一份模型，改不了大家在豆包、DeepSeek 里用的那一份。做 GEO 的人要知道：公开的 AI 怎么说你，靠的是它读到的公开资料，微调帮不上忙。",
       "url": "https://geoxuexi.net/glossary/fine-tuning/"
+    },
+    {
+      "slug": "wechat-search",
+      "name": "微信搜一搜与视频号",
+      "en": "WeChat Search and Channels",
+      "aliases": [
+        "搜一搜",
+        "微信搜索",
+        "视频号",
+        "微信 AI 搜索",
+        "微信生态"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "微信搜一搜是微信 App 里的搜索功能，搜的主要是公众号文章、视频号、小程序等微信内的内容；视频号是微信里的短视频和直播平台。两者都是产品名，这里按行业习惯放在一起讲。它们决定了你在微信里的内容能被谁搜到：微信内的搜索和腾讯自家的 AI 读得到，别家 AI 多半读不到。",
+      "url": "https://geoxuexi.net/glossary/wechat-search/"
     },
     {
       "slug": "cloaking",
@@ -2857,6 +3154,22 @@
       "url": "https://geoxuexi.net/glossary/information-consistency/"
     },
     {
+      "slug": "information-gain",
+      "name": "信息增益",
+      "en": "Information Gain",
+      "aliases": [
+        "信息增量",
+        "增量信息",
+        "Information Gain Score"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "信息增益是指一个页面相对于同一话题下已有的内容，多提供了多少新信息。这个说法在 SEO 圈流行，常被联系到 Google 2018 年申请的一项专利，Google 没有确认把它用于排序。在 GEO 里它是行业俗称，没有权威定义，也没有公开的算法。",
+      "url": "https://geoxuexi.net/glossary/information-gain/"
+    },
+    {
       "slug": "source",
       "name": "信源",
       "en": "Source",
@@ -2872,6 +3185,25 @@
       "kind": "sourced",
       "definition": "信源是 AI 回答时用作依据的信息来源，通常是回答下方列出的网页和它们所在的平台。国内团体标准 T/CAPT 026—2026 把信源的可信度分成 A、B、C、D 四级。做 GEO 的核心，是成为或进入 AI 常用的信源。",
       "url": "https://geoxuexi.net/glossary/source/"
+    },
+    {
+      "slug": "vertical-media",
+      "name": "行业媒体与垂直媒体",
+      "en": "Trade and Vertical Media",
+      "aliases": [
+        "行业媒体",
+        "垂直媒体",
+        "垂类媒体",
+        "专业媒体",
+        "行业门户",
+        "行业垂直站点"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "行业媒体和垂直媒体，是只报道某一个行业或某一类人群的媒体和网站，比如只写宠物行业、只写企业软件、只写教育培训的。两个叫法意思相近，是行业俗称，没有权威定义，也没有官方名单。它们的读者少而对口，文章常常正好回答某个行业里的具体问题，是 AI 回答专业问题时会读的一类来源。",
+      "url": "https://geoxuexi.net/glossary/vertical-media/"
     },
     {
       "slug": "fake-reviews",
@@ -3282,7 +3614,10 @@
       "name": "语料投毒",
       "en": "data poisoning",
       "aliases": [
-        "数据投毒"
+        "数据投毒",
+        "数据污染",
+        "AI 投毒",
+        "语义污染"
       ],
       "domain": "geo",
       "category": "合规",
@@ -3356,7 +3691,8 @@
         "抢位",
         "关键词占位",
         "语义占位",
-        "问题占位"
+        "问题占位",
+        "场景占位"
       ],
       "domain": "geo",
       "category": "行业与黑话",
@@ -3364,6 +3700,24 @@
       "kind": "jargon",
       "definition": "占位是 GEO 和 SEO 圈的口头说法，指某个问题下还没有像样的内容时，先把自己的内容放上去，等 AI 或搜索引擎来取。这个词没有权威定义。占到的是“有内容可以被引用”的机会，AI 的回答里没有可以买断的固定位置。",
       "url": "https://geoxuexi.net/glossary/position-holding/"
+    },
+    {
+      "slug": "in-app-ai-assistant",
+      "name": "站内 AI 助手",
+      "en": "In-app AI Assistant",
+      "aliases": [
+        "站内 AI",
+        "平台内 AI",
+        "站内 AI 搜索",
+        "站内 AI 搜索助手",
+        "点点"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "站内 AI 助手是内容、社交、电商平台放在自己 App 里的 AI 问答或 AI 搜索功能，回答时主要读本平台的内容，比如小红书的点点、微信搜一搜里的 AI 搜索。这是行业里的叫法，没有权威定义。它读的材料、遵守的规则都由平台决定，针对它做内容，受平台社区规范的直接约束。",
+      "url": "https://geoxuexi.net/glossary/in-app-ai-assistant/"
     },
     {
       "slug": "webmaster-tools",
@@ -3767,7 +4121,10 @@
       "aliases": [
         "答案引擎优化",
         "LLMO",
-        "AI SEO"
+        "AI SEO",
+        "AIO",
+        "GSO",
+        "AI 搜索优化"
       ],
       "domain": "geo",
       "category": "基础概念",
@@ -4417,6 +4774,28 @@
       "kind": "sourced",
       "definition": "ICP 备案是非经营性网站依照《互联网信息服务管理办法》向电信主管部门办理的备案手续，网站首页底部的“某 ICP 备某号”就是备案编号。该办法规定经营性互联网信息服务实行许可制度，非经营性的实行备案制度，未履行手续不得从事互联网信息服务。",
       "url": "https://geoxuexi.net/glossary/icp-filing/"
+    },
+    {
+      "slug": "kol-koc-content",
+      "name": "KOL、KOC 与素人内容",
+      "en": "KOL / KOC",
+      "aliases": [
+        "KOL",
+        "KOC",
+        "素人",
+        "达人",
+        "博主",
+        "素人笔记",
+        "达人种草",
+        "关键意见领袖",
+        "关键意见消费者"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "KOL、KOC 和素人内容，是营销行业按发布者的影响力给种草内容分的三类：KOL 是粉丝多、有专业形象的达人，KOC 是粉丝不多但常分享消费体验的用户，素人是普通用户。这是行业俗称，没有权威定义，粉丝数的分界线各家说法不一。这些内容发在 AI 会读的平台上，也受广告和平台规则约束。",
+      "url": "https://geoxuexi.net/glossary/kol-koc-content/"
     },
     {
       "slug": "llms-txt",
