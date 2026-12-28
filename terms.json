@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-27",
-  "count": 269,
+  "updated": "2026-12-28",
+  "count": 289,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -320,6 +320,24 @@
       "url": "https://geoxuexi.net/glossary/north-star-metric/"
     },
     {
+      "slug": "cited-pages",
+      "name": "被引用页面与域名数",
+      "aliases": [
+        "被引用页面数",
+        "被引用域名数",
+        "被引用网页数",
+        "引用页面数",
+        "引用域名数",
+        "被引 URL 数"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "house",
+      "definition": "被引用页面数是一批回答的引用里出现过的、写你或属于你的不同网页的数量，被引用域名数是这些网页所在的不同网站的数量。行业里没有统一口径。GEO学习网的算法：按 AI 分开数，网址去掉参数后去重，自有网站和第三方平台分两栏记，并记下每个网页出现在几个问题里。",
+      "url": "https://geoxuexi.net/glossary/cited-pages/"
+    },
+    {
       "slug": "local-seo",
       "name": "本地 SEO",
       "en": "Local SEO",
@@ -357,6 +375,24 @@
       "kind": "sourced",
       "definition": "标注出处是指在你自己的文章里，给数字、结论和引用的话写明它来自哪里：哪篇论文、哪份文件、哪一次测量。它是提出 GEO 一词的论文测试过的九种改写方法之一，英文叫 Cite Sources，实验里按位置加权的字数得分从 19.3 升到 24.6。出处要写原始来源，读者能照着找到。",
       "url": "https://geoxuexi.net/glossary/cite-your-sources/"
+    },
+    {
+      "slug": "adoption-weight",
+      "name": "采纳权重与引用吸收度",
+      "aliases": [
+        "采纳权重",
+        "引用吸收度",
+        "引用吸收",
+        "Citation Absorption",
+        "内容采纳度",
+        "语义贡献占比"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "adv",
+      "kind": "jargon",
+      "definition": "采纳权重和引用吸收度都是行业里的说法，指 AI 的回答里有多少内容实际出自你的网页，没有权威定义。2026 年 4 月的一篇预印本论文把“被选中引用”和“被吸收进答案”分成两个阶段，并发现引用来源多的 AI，单个来源被用到的程度反而低。目前没有公认的算法可以精确算出这个数。",
+      "url": "https://geoxuexi.net/glossary/adoption-weight/"
     },
     {
       "slug": "parameters",
@@ -1275,6 +1311,24 @@
       "url": "https://geoxuexi.net/glossary/synthetic-data/"
     },
     {
+      "slug": "customer-acquisition-cost",
+      "name": "获客成本",
+      "en": "Customer Acquisition Cost",
+      "aliases": [
+        "CAC",
+        "客户获取成本",
+        "获客单价",
+        "拉新成本",
+        "单客成本"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "获客成本是得到一个新客户平均要花的钱，算法是一段时间里的营销和销售花费除以同期新增的客户数，英文缩写 CAC。它是经营上的通用说法，哪些费用算进去没有统一规定。算 GEO 的获客成本，难在分母：AI 平台不向商家提供数据，哪些客户是 AI 带来的只能估。",
+      "url": "https://geoxuexi.net/glossary/customer-acquisition-cost/"
+    },
+    {
       "slug": "baseline",
       "name": "基线",
       "en": "Baseline",
@@ -1770,6 +1824,24 @@
       "url": "https://geoxuexi.net/glossary/breadcrumb/"
     },
     {
+      "slug": "model-update-drift",
+      "name": "模型更新波动",
+      "aliases": [
+        "模型更新",
+        "模型迭代波动",
+        "引用流失",
+        "Citation Churn",
+        "引用规则调整",
+        "模型漂移"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "模型更新波动是行业里的说法，指 AI 产品更换模型或调整联网、引用的规则之后，同一批问题的回答和引用整体发生变化，品牌的指标随之起落，而品牌自己什么都没有改。这个词没有权威定义，英文圈有人把其中引用被成批换掉的现象叫 citation churn。AI 产品做这类调整通常不发公告。",
+      "url": "https://geoxuexi.net/glossary/model-update-drift/"
+    },
+    {
       "slug": "target-question",
       "name": "目标问题",
       "aliases": [
@@ -1806,6 +1878,24 @@
       "kind": "sourced",
       "definition": "内链是同一个网站内部，从一个页面指向另一个页面的链接。搜索引擎主要靠链接发现网页，Google 的文档要求每个你在意的页面，至少有一条来自站内其他页面的链接。对 GEO 来说，内链决定了你想被引用的那个页面能不能被爬虫找到，以及搜索系统怎样理解它。",
       "url": "https://geoxuexi.net/glossary/internal-link/"
+    },
+    {
+      "slug": "content-farm",
+      "name": "内容农场",
+      "en": "Content Farm",
+      "aliases": [
+        "内容工厂",
+        "垃圾站",
+        "采集站",
+        "注水文",
+        "内容工场"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "内容农场是对一类网站的俗称：为了从搜索引擎获取流量，大批量生产内容浅薄、彼此雷同的文章。这个词没有权威定义。2011 年 Google 调整算法，降低低质量网站的排名，媒体当时就把矛头所指称作内容农场。用 AI 批量生成文章去换取 AI 的引用，是同一种做法的新版本。",
+      "url": "https://geoxuexi.net/glossary/content-farm/"
     },
     {
       "slug": "content-audit",
@@ -1918,6 +2008,23 @@
       "url": "https://geoxuexi.net/glossary/query-types/"
     },
     {
+      "slug": "brand-search-volume",
+      "name": "品牌词搜索量",
+      "aliases": [
+        "品牌搜索量",
+        "品牌词搜索",
+        "品牌查询",
+        "品牌词流量",
+        "Branded Search"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "品牌词搜索量是一段时间里人们在搜索引擎中搜索你的品牌名及其变体的次数。行业里没有统一口径，哪些词算品牌词由各家自己划定。AI 的回答很少带来直接点击，用户看完后常常自己去搜品牌名，所以它是观察 GEO 效果的一条间接线索，不能单独用来证明效果。",
+      "url": "https://geoxuexi.net/glossary/brand-search-volume/"
+    },
+    {
       "slug": "brand-co-occurrence",
       "name": "品牌共现",
       "en": "Brand Co-occurrence",
@@ -1990,6 +2097,40 @@
       "kind": "house",
       "definition": "平均排名是 AI 在推荐名单里把你排在第几位的平均值，Top 3 率是把你排进前三位的回答所占的比例。行业里没有统一算法。GEO学习网的算法：只在推荐类问题上算，平均排名只统计推荐了你的回答，Top 3 率的分母是全部有效回答。",
       "url": "https://geoxuexi.net/glossary/average-rank/"
+    },
+    {
+      "slug": "platform-coverage",
+      "name": "平台覆盖率",
+      "aliases": [
+        "AI 覆盖率",
+        "引擎覆盖率",
+        "多平台覆盖",
+        "模型覆盖率",
+        "AI 平台覆盖"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "平台覆盖率是在你测试的几个 AI 产品里，回答中至少出现过你一次的产品所占的比例。行业里没有统一口径。GEO学习网的算法：先固定测哪几个 AI，用同一份不带品牌名的问题清单、同样的轮数去问，再数有几个 AI 的有效回答里提到或引用过你。",
+      "url": "https://geoxuexi.net/glossary/platform-coverage/"
+    },
+    {
+      "slug": "platform-governance",
+      "name": "平台治理公告",
+      "aliases": [
+        "平台公告",
+        "治理公告",
+        "平台规则公告",
+        "社区治理公告",
+        "平台处置公告"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "平台治理公告是内容平台通过官方账号发布的通告，说明哪些行为违反平台规则、会怎样处置。2026 年 12 月 2 日，小红书发布公告打击利用站内 AI 助手“点点”做 GEO 违规营销，点名五类行为，参与的品牌可能被限制在点点的回答和榜单里展示。它是平台规则，和行政处罚是两回事。",
+      "url": "https://geoxuexi.net/glossary/platform-governance/"
     },
     {
       "slug": "benchmark",
@@ -2272,6 +2413,22 @@
       "kind": "sourced",
       "definition": "时效性是搜索引擎对一个查询需不需要新内容的判断：新闻、价格、赛事这类问题优先展示新近的网页，定义、原理这类问题则不必。Google 把这类系统叫“查询值得新鲜度”（query deserves freshness）。AI 联网回答先靠搜索取回网页，所以同样受它影响。",
       "url": "https://geoxuexi.net/glossary/query-freshness/"
+    },
+    {
+      "slug": "entity-hijacking",
+      "name": "实体劫持",
+      "aliases": [
+        "品牌词劫持",
+        "蹭品牌词",
+        "冒用品牌名",
+        "实体混淆攻击"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "实体劫持是 GEO 行业里的说法，指借用知名品牌或机构的名字来写内容，让 AI 在回答关于那个名字的问题时带出自己。这个词没有权威定义。做法造成混淆的，可能触犯 2025 年修订的《反不正当竞争法》第七条。对品牌方来说，它也是要定期排查的一种风险。",
+      "url": "https://geoxuexi.net/glossary/entity-hijacking/"
     },
     {
       "slug": "entity-knowledge-graph",
@@ -2617,6 +2774,24 @@
       "url": "https://geoxuexi.net/glossary/brand-disambiguation/"
     },
     {
+      "slug": "paid-traffic",
+      "name": "投流",
+      "aliases": [
+        "投放",
+        "买量",
+        "付费流量",
+        "信息流投放",
+        "付费推广",
+        "投广告"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "投流是营销行业的口头说法，指在抖音、小红书、微信、搜索引擎等平台付费，让内容或商品展示给更多人。这个词没有权威定义。投流买的是广告位，钱停了展示就停；GEO 争取的是 AI 自然回答里的位置，这个位置不靠出价获得。两者常常出自同一笔营销预算。",
+      "url": "https://geoxuexi.net/glossary/paid-traffic/"
+    },
+    {
       "slug": "geo-roi",
       "name": "投入产出",
       "aliases": [
@@ -2943,6 +3118,23 @@
       "url": "https://geoxuexi.net/glossary/question-variants/"
     },
     {
+      "slug": "question-coverage",
+      "name": "问题覆盖率",
+      "aliases": [
+        "问题覆盖度",
+        "问题覆盖",
+        "题目覆盖率",
+        "覆盖问题数",
+        "Prompt 覆盖率"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "house",
+      "definition": "问题覆盖率是问题清单里至少有一次回答提到或引用了你的问题，占清单全部问题的比例。行业里没有统一口径，也有报告用它指“已监测的问题占目标问题库的比例”。GEO学习网的算法：只用不带品牌名的问题，按 AI 分开算，一个问题的几轮回答里出现过你一次就算覆盖。",
+      "url": "https://geoxuexi.net/glossary/question-coverage/"
+    },
+    {
       "slug": "question-list",
       "name": "问题清单",
       "en": "Prompt Set",
@@ -3015,6 +3207,24 @@
       "kind": "sourced",
       "definition": "下拉词是用户在搜索框里打字时，搜索引擎自动在下方列出的联想词，也叫搜索联想或自动补全。Google 的官方说明是，这些预测反映的是人们在 Google 上真实做过的搜索，并会考虑语言、地点和话题的热度。对做 GEO 的人来说，它是了解用户怎么提问的一个免费来源，可用来补充问题清单。",
       "url": "https://geoxuexi.net/glossary/search-suggestions/"
+    },
+    {
+      "slug": "first-mover-advantage",
+      "name": "先发优势",
+      "en": "First-Mover Advantage",
+      "aliases": [
+        "先行者优势",
+        "先发红利",
+        "早做早占位",
+        "GEO 红利期",
+        "窗口期"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "先发优势是管理学里的概念，指先进入市场的一方因为进得早而得到的好处，常被引用的出处是 1988 年发表在《战略管理学报》上的一篇论文。GEO 圈借它来说“早做早占位”，这个用法是行业俗称，没有研究证实 AI 的回答里存在能够锁定的先发位置。早做能带来的是更长的积累和更早的数据。",
+      "url": "https://geoxuexi.net/glossary/first-mover-advantage/"
     },
     {
       "slug": "similarity",
@@ -3237,6 +3447,23 @@
       "kind": "sourced",
       "definition": "虚假宣传是对商品或服务作虚假或者引人误解的宣传，欺骗、误导消费者。《广告法》第四条、第二十八条和《反不正当竞争法》第九条都禁止这种行为。为推销而发布的 GEO 内容同样适用，帮别人做虚假宣传也在禁止之列。本文不构成法律意见。",
       "url": "https://geoxuexi.net/glossary/false-advertising/"
+    },
+    {
+      "slug": "fake-citation",
+      "name": "虚假引用",
+      "aliases": [
+        "伪造引用",
+        "编造出处",
+        "假出处",
+        "伪造信源",
+        "虚构出处"
+      ],
+      "domain": "geo",
+      "category": "合规",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "虚假引用是行业里的说法，指内容里标注的出处并不存在，或者出处并不支持它所标注的那句话。这个词没有权威定义。它有两种情形：写稿的人或写稿的 AI 编造了报告、专家和数据；AI 的回答里列出的来源和回答内容对不上。前一种在 2026 年已有行政处罚案例。",
+      "url": "https://geoxuexi.net/glossary/fake-citation/"
     },
     {
       "slug": "buying-guide",
@@ -4302,6 +4529,24 @@
       "url": "https://geoxuexi.net/glossary/geo-checkup/"
     },
     {
+      "slug": "ai-mindshare",
+      "name": "AI 心智与心智占位",
+      "aliases": [
+        "AI 心智",
+        "心智占位",
+        "AI 认知",
+        "品牌 AI 心智",
+        "抢占 AI 心智",
+        "模型心智"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "AI 心智是行业里借用营销词汇的说法，指 AI 对一个品牌相对固定的印象：说到某个品类时会不会想到你、用什么词形容你。心智占位是让这种印象站稳的努力。这两个词没有权威定义。AI 的印象来自模型训练时记住的内容和联网搜到的内容，可以拆成提及率、推荐理由和说法准确率来测。",
+      "url": "https://geoxuexi.net/glossary/ai-mindshare/"
+    },
+    {
       "slug": "citation-board",
       "name": "AI 引用榜",
       "aliases": [
@@ -4317,6 +4562,40 @@
       "kind": "house",
       "definition": "AI 引用榜是 GEO学习网每周公开的一份实测数据，用固定的 53 个问题各问两轮，统计豆包、DeepSeek、通义千问、腾讯混元引用最多的网页、网站和平台。行业里没有统一口径，这份榜单用的是开发者接口，不代表 App 内的结果。",
       "url": "https://geoxuexi.net/glossary/citation-board/"
+    },
+    {
+      "slug": "semantic-sovereignty",
+      "name": "AI 语义主权",
+      "aliases": [
+        "语义主权",
+        "品牌语义主权",
+        "AI 话语权",
+        "品牌定义权",
+        "答案话语权"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "AI 语义主权是 GEO 行业里的一个说法，指品牌在 AI 的回答里对“自己是谁、该怎么被描述”有多大的影响力。这个词没有权威定义，多见于服务商的方案和宣传文章。品牌对 AI 说什么没有决定权，能做的是把自己的事实写清楚、各处保持一致，并在 AI 说错时纠正。",
+      "url": "https://geoxuexi.net/glossary/semantic-sovereignty/"
+    },
+    {
+      "slug": "ai-seeding",
+      "name": "AI 种草",
+      "aliases": [
+        "AI 种草",
+        "种草",
+        "大模型种草",
+        "AI 推荐种草",
+        "给 AI 种草"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "AI 种草是行业里的口头说法，有两层意思：一是 AI 在回答里向用户推荐商品，起到“种草”的作用；二是品牌为了被 AI 推荐而去发布内容。这个词没有权威定义。把给人看的种草笔记原样大量铺开，不等于 AI 就会采用，虚构的测评和评价还会触犯平台规则和法规。",
+      "url": "https://geoxuexi.net/glossary/ai-seeding/"
     },
     {
       "slug": "aigc",
@@ -4486,6 +4765,24 @@
       "url": "https://geoxuexi.net/glossary/faq-page/"
     },
     {
+      "slug": "geo-pricing",
+      "name": "GEO 报价与收费模式",
+      "aliases": [
+        "GEO 多少钱",
+        "GEO 收费",
+        "GEO 价格",
+        "GEO 服务费",
+        "GEO 报价",
+        "GEO 收费标准"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "GEO 报价与收费模式，指服务商卖 GEO 服务时的计价办法和价格水平。这是行业里的口头说法，没有统一的价目，也没有可靠的市场统计。公开报道里能看到按词收费、软件年费、月度服务费、年度打包几种算法，价格从一年几千元到上百万元都有，差别主要来自买的东西不同。",
+      "url": "https://geoxuexi.net/glossary/geo-pricing/"
+    },
+    {
       "slug": "standards",
       "name": "GEO 标准导读",
       "aliases": [
@@ -4573,6 +4870,24 @@
       "url": "https://geoxuexi.net/glossary/geo-paper-methods/"
     },
     {
+      "slug": "geo-ranking-factors",
+      "name": "GEO 排名因素",
+      "aliases": [
+        "GEO 排序因素",
+        "AI 引用因素",
+        "AI 排名因素",
+        "GEO 权重因素",
+        "GEO Ranking Factors",
+        "AI 推荐因素"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "GEO 排名因素是行业里套用 SEO 的说法，指被认为能让内容更容易被 AI 引用或推荐的各种因素。这个词没有权威定义，没有哪家 AI 公司公布过这样的清单。现有的依据是几项研究里的实验结果和相关性，它们各自有适用范围，不同 AI 之间差别很大，只能当作待验证的假设来用。",
+      "url": "https://geoxuexi.net/glossary/geo-ranking-factors/"
+    },
+    {
       "slug": "geo-training-certificate",
       "name": "GEO 培训与证书",
       "en": "GEO Training and Certificates",
@@ -4611,6 +4926,24 @@
       "url": "https://geoxuexi.net/glossary/geo-scam/"
     },
     {
+      "slug": "geo-score",
+      "name": "GEO 评分",
+      "aliases": [
+        "GEO 得分",
+        "GEO 分数",
+        "GEO Score",
+        "AI 可见度评分",
+        "AI 友好度评分",
+        "GEO 健康分"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "GEO 评分是工具或服务商给一个网页、一个网站或一个品牌打的综合分数，常见的是 0 到 100 分。这是行业俗称，没有权威定义，打分项和权重由各家自己定。有的评分检查的是页面本身，有的是把 AI 回答的测量结果合成一个数，两种分不能互相比较。",
+      "url": "https://geoxuexi.net/glossary/geo-score/"
+    },
+    {
       "slug": "geo",
       "name": "GEO 缩写",
       "en": "Generative Engine Optimization",
@@ -4624,6 +4957,25 @@
       "kind": "sourced",
       "definition": "在营销和 AI 搜索领域，GEO 是 Generative Engine Optimization（生成式引擎优化）的缩写。但 GEO 在地理、生物信息等领域另有含义，连 AI 都会搞混。本文说明来源、全称和区分方法。",
       "url": "https://geoxuexi.net/glossary/geo/"
+    },
+    {
+      "slug": "geo-franchise",
+      "name": "GEO 系统贴牌与代理加盟",
+      "aliases": [
+        "GEO 贴牌",
+        "GEO OEM",
+        "GEO 代理",
+        "GEO 加盟",
+        "GEO 源码部署",
+        "GEO 系统代理",
+        "GEO 招商"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "GEO 系统贴牌与代理加盟，是一些公司把自己的 GEO 软件交给别的公司换个品牌名去卖，或者招代理商、加盟商分销的做法。这是行业俗称，没有权威定义。对买服务的企业，它意味着和你签合同的公司可能并不掌握系统；对想入行的人，它意味着交了钱拿到的主要是一个软件账号。",
+      "url": "https://geoxuexi.net/glossary/geo-franchise/"
     },
     {
       "slug": "geo-report",
