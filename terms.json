@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-28",
-  "count": 289,
+  "updated": "2026-12-29",
+  "count": 304,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -77,6 +77,23 @@
       "kind": "jargon",
       "definition": "“AI 收录”是行业里的口头说法，指一个网页已经进入某个 AI 联网搜索时能搜到的范围。这个词没有权威定义，豆包、DeepSeek 等也没有公开的收录查询入口。被搜到只是第一步，搜到之后还要被选中、被引用。",
       "url": "https://geoxuexi.net/glossary/ai-indexing/"
+    },
+    {
+      "slug": "deep-synthesis-provisions",
+      "name": "《深度合成管理规定》",
+      "aliases": [
+        "互联网信息服务深度合成管理规定",
+        "深度合成规定",
+        "深度合成",
+        "深度伪造",
+        "Deepfake"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "《互联网信息服务深度合成管理规定》是国家网信办、工业和信息化部、公安部联合发布的部门规章，2023 年 1 月 10 日起施行，共 5 章 25 条。它管的是用生成合成类算法制作文本、图像、音频、视频等网络信息的服务，规定了不得制作传播虚假新闻信息、生成内容要加标识、不得删除标识等要求。",
+      "url": "https://geoxuexi.net/glossary/deep-synthesis-provisions/"
     },
     {
       "slug": "genai-interim-measures",
@@ -547,6 +564,23 @@
       "kind": "jargon",
       "definition": "答案前置是一种写法：文章和每个小节的开头，先用一两句话直接回答问题，再展开理由和细节。它是 GEO 圈的行业俗称，没有权威定义。这样写是因为 AI 按段落取用内容，答案埋得越深，越难被选中。",
       "url": "https://geoxuexi.net/glossary/answer-first/"
+    },
+    {
+      "slug": "answer-asset",
+      "name": "答案资产",
+      "aliases": [
+        "答案资产",
+        "品牌答案资产",
+        "AI 答案资产",
+        "答案库",
+        "内容资产"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "答案资产是 GEO 行业里的说法，指品牌手里那些能被 AI 直接拿去回答客户问题的内容，包括官网的服务页、案例页、常见问题页和第三方平台上的资料，并把它们当作一项需要盘点和维护的资产。这个词是行业俗称，没有权威定义。",
+      "url": "https://geoxuexi.net/glossary/answer-asset/"
     },
     {
       "slug": "llm",
@@ -1499,6 +1533,24 @@
       "url": "https://geoxuexi.net/glossary/competitor-comparison/"
     },
     {
+      "slug": "competitive-gap",
+      "name": "竞争缺口",
+      "en": "Competitive Gap",
+      "aliases": [
+        "竞争缺口",
+        "竞品缺口",
+        "缺口分析",
+        "竞品差距",
+        "Competitive Gap Analysis"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "竞争缺口是 GEO 行业里的说法，指同行出现在 AI 的回答或引用里、而你没有出现的那些问题和来源。这个词是行业俗称，没有权威定义，也没有统一算法。GEO学习网建议把它拆成问题上的缺口和来源上的缺口两张清单，每题至少问两轮再下结论。",
+      "url": "https://geoxuexi.net/glossary/competitive-gap/"
+    },
+    {
       "slug": "account-matrix",
       "name": "矩阵号与站群",
       "aliases": [
@@ -1842,6 +1894,24 @@
       "url": "https://geoxuexi.net/glossary/model-update-drift/"
     },
     {
+      "slug": "model-preference",
+      "name": "模型偏好与信源偏好",
+      "aliases": [
+        "模型偏好",
+        "信源偏好",
+        "平台偏好",
+        "AI 偏好",
+        "抓取偏好",
+        "大模型偏好"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "模型偏好是 GEO 行业里的口头说法，指不同的 AI 在回答时习惯引用不同的网站和平台，也叫信源偏好、平台偏好。这个词是行业俗称，没有权威定义，GEO学习网也没有查到哪家 AI 公司公布过这样一份偏好名单。它描述的是某个时间、某批问题上测出来的统计结果，会随话题、测试口径和时间变化。",
+      "url": "https://geoxuexi.net/glossary/model-preference/"
+    },
+    {
       "slug": "target-question",
       "name": "目标问题",
       "aliases": [
@@ -1970,6 +2040,26 @@
       "url": "https://geoxuexi.net/glossary/content-freshness/"
     },
     {
+      "slug": "crawler-verification",
+      "name": "爬虫身份验证",
+      "en": "Crawler Verification",
+      "aliases": [
+        "爬虫验证",
+        "爬虫身份验证",
+        "反向 DNS",
+        "反向 DNS 验证",
+        "爬虫 IP 段",
+        "假爬虫",
+        "冒充爬虫"
+      ],
+      "domain": "search",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "爬虫身份验证是核实一个自称某家公司爬虫的访问，是不是真的由那家公司发出。常用的办法有两种：用反向 DNS 查访问 IP 对应的域名并正向查回来核对，或者对照这家公司公布的 IP 地址段。Google 和 OpenAI 都在官方文档里公布了核对用的域名或 IP 文件。",
+      "url": "https://geoxuexi.net/glossary/crawler-verification/"
+    },
+    {
       "slug": "ranking-algorithm",
       "name": "排序算法",
       "en": "Ranking Algorithm",
@@ -1988,6 +2078,24 @@
       "kind": "sourced",
       "definition": "排序算法是搜索引擎从海量网页里挑出与一次查询相关的结果、并决定先后顺序的一整套规则。它由很多个系统组合而成，没有单一的公式。Google 公开讲过它看五类因素：查询的含义、内容的相关性、质量、易用性和用户的情境。联网的 AI 先搜索再回答，搜索这一步怎么排，决定了哪些网页有机会被 AI 读到。",
       "url": "https://geoxuexi.net/glossary/ranking-algorithm/"
+    },
+    {
+      "slug": "learning-to-rank",
+      "name": "排序学习（Learning to Rank）",
+      "en": "Learning to Rank",
+      "aliases": [
+        "排序学习",
+        "学习排序",
+        "LTR",
+        "Learning to Rank",
+        "机器学习排序"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "排序学习是用机器学习的方法，从标注好的数据里自动训练出一个排序模型，由模型来决定搜索结果谁先谁后。微软亚洲研究院的刘铁岩在 2009 年的综述里把它的方法归为单文档、文档对、文档列表三类。它解释了为什么没有人能给出一张准确的“排名因素权重表”。",
+      "url": "https://geoxuexi.net/glossary/learning-to-rank/"
     },
     {
       "slug": "query-types",
@@ -2187,6 +2295,26 @@
       "kind": "jargon",
       "definition": "铺量是行业里对“把同一类内容大量发布到很多平台”的叫法，霸屏是指望 AI 的回答和引用里到处都是自己。两个词都是行业俗称，没有权威定义。批量发布雷同或虚假的内容，是平台治理和监管整治的对象。",
       "url": "https://geoxuexi.net/glossary/content-flooding/"
+    },
+    {
+      "slug": "doorway-pages",
+      "name": "桥页（Doorway Pages）",
+      "en": "Doorway Pages",
+      "aliases": [
+        "桥页",
+        "门页",
+        "门户页",
+        "跳板页",
+        "Doorway",
+        "Doorway Abuse",
+        "城市分站页"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "桥页是为了在一批相近的搜索词上都排到前面而制作的页面或网站，内容大同小异，访客点进去以后被引向同一个目的地。Google 的垃圾内容政策把这种做法叫作 doorway abuse，属于可能导致排名降低或不再显示的行为。按“城市加服务”批量生成、只换地名的页面是最常见的一种。",
+      "url": "https://geoxuexi.net/glossary/doorway-pages/"
     },
     {
       "slug": "sentiment",
@@ -2466,6 +2594,25 @@
       "kind": "jargon",
       "definition": "事实密度是指一段内容里可以核对的具体事实（数字、名称、日期、条件）占多少；信息密度的说法更宽，指同样的篇幅里读者能得到多少新东西。两个都是行业俗称，没有权威定义，也没有公认的算法。AI 从网页里摘内容时，写着具体事实的句子才摘得出东西来。",
       "url": "https://geoxuexi.net/glossary/fact-density/"
+    },
+    {
+      "slug": "digital-pr",
+      "name": "数字公关（Digital PR）",
+      "en": "Digital PR",
+      "aliases": [
+        "数字公关",
+        "Digital PR",
+        "线上公关",
+        "媒体公关",
+        "赢得媒体",
+        "Earned Media"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "数字公关是指拿出有报道价值的材料，比如一份数据、一项调查或一个专业观点，让媒体、行业网站和博主主动报道或提到你。这个说法主要出现在英文的 SEO 资料里，原本用来获取外链，现在也被当作提高 AI 可见度的做法。它是行业用语，没有权威定义。",
+      "url": "https://geoxuexi.net/glossary/digital-pr/"
     },
     {
       "slug": "brand-correction",
@@ -3070,6 +3217,8 @@
         "采样温度",
         "温度参数",
         "top_p",
+        "Top-p",
+        "核采样",
         "随机性"
       ],
       "domain": "ai",
@@ -3656,6 +3805,23 @@
       "kind": "sourced",
       "definition": "以人为本的内容是谷歌对一类内容的叫法：主要为人而写，目的不是操纵搜索排名。谷歌的官方文档用“谁写的、怎么写的、为什么写”三个问题帮创作者自查，并把为了排名批量生产、只转述别人不加价值的内容列为警示信号。",
       "url": "https://geoxuexi.net/glossary/people-first-content/"
+    },
+    {
+      "slug": "intent-mining",
+      "name": "意图洞察",
+      "aliases": [
+        "意图洞察",
+        "意图挖掘",
+        "意图采集",
+        "用户意图分析",
+        "意图地图"
+      ],
+      "domain": "geo",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "意图洞察是 GEO 行业里的说法，指在写内容之前先调查清楚：客户带着什么需求、用什么样的话去问 AI，并整理成一份按决策阶段分类的问题清单。这个词是行业俗称，没有权威定义，也有人叫意图采集。它对应 SEO 里的关键词研究，区别在于调查的对象从搜索词换成了完整的问句。",
+      "url": "https://geoxuexi.net/glossary/intent-mining/"
     },
     {
       "slug": "referral-traffic",
@@ -4322,6 +4488,25 @@
       "url": "https://geoxuexi.net/glossary/self-media-account/"
     },
     {
+      "slug": "mmr",
+      "name": "最大边际相关（MMR）",
+      "en": "Maximal Marginal Relevance",
+      "aliases": [
+        "MMR",
+        "最大边际相关",
+        "最大边际相关性",
+        "多样性重排",
+        "结果多样性",
+        "Maximal Marginal Relevance"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "MMR 是一条挑选结果的规则：每挑下一条时，既看它和问题有多相关，也看它和已经选中的结果有多相似，越相似扣分越多。它由卡内基梅隆大学的 Jaime Carbonell 和 Jade Goldstein 在 1998 年的 SIGIR 论文里提出，全称 Maximal Marginal Relevance。它解释了内容相同的稿件为什么很难同时占住多个位置。",
+      "url": "https://geoxuexi.net/glossary/mmr/"
+    },
+    {
       "slug": "author-byline",
       "name": "作者署名",
       "en": "Byline",
@@ -4412,6 +4597,23 @@
       "kind": "sourced",
       "definition": "AI 回答里的广告，是 AI 产品在回答旁边或下方展示的、由广告主付费的推广内容，有明确的“广告”或“赞助”标识，和 AI 自己组织的回答分开。OpenAI 在 2026 年 1 月 16 日宣布将在 ChatGPT 测试广告，并承诺广告不影响回答内容。GEO 做的是自然回答那一部分，两者的规则和算法都不同。",
       "url": "https://geoxuexi.net/glossary/ai-answer-ads/"
+    },
+    {
+      "slug": "ai-lead-generation",
+      "name": "AI 获客",
+      "aliases": [
+        "AI 获客",
+        "AI获客",
+        "AI 搜索获客",
+        "AI 引流",
+        "GEO 获客"
+      ],
+      "domain": "geo",
+      "category": "行业与黑话",
+      "level": "intro",
+      "kind": "jargon",
+      "definition": "AI 获客是行业里的口头说法，在 GEO 语境下指潜在客户先问了 AI、从回答里知道了你，然后找上门来。这个词是行业俗称，没有权威定义，也常被用来指另一件事：用 AI 工具去做写文案、外呼这些获客的活。听到这个词，先问清对方说的是哪一种。",
+      "url": "https://geoxuexi.net/glossary/ai-lead-generation/"
     },
     {
       "slug": "ai-browser",
@@ -5033,6 +5235,42 @@
       "url": "https://geoxuexi.net/glossary/geo-optimizer/"
     },
     {
+      "slug": "search-essentials",
+      "name": "Google 搜索要素",
+      "en": "Google Search Essentials",
+      "aliases": [
+        "Google 搜索要素",
+        "搜索要素",
+        "Search Essentials",
+        "谷歌搜索要素",
+        "网站站长指南",
+        "Webmaster Guidelines"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "Google 搜索要素是 Google 写给网站所有者的一份基本要求，说明网页要出现在 Google 搜索结果里需要做到什么，分为技术要求、垃圾内容政策、主要最佳实践三部分。满足这些要求并不保证被抓取、收录或展示。Google 的文档说明，出现在 AI 概览等生成式 AI 功能里，不需要另外制作专门给 AI 看的文件或标记。",
+      "url": "https://geoxuexi.net/glossary/search-essentials/"
+    },
+    {
+      "slug": "graphrag",
+      "name": "GraphRAG",
+      "aliases": [
+        "GraphRAG",
+        "Graph RAG",
+        "图 RAG",
+        "图检索增强生成",
+        "知识图谱增强检索"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "GraphRAG 是检索增强生成的一种做法：先让大模型把整批资料里的实体和关系抽出来连成一张图，并给关系紧密的每组实体预先写好摘要，回答问题时用这些摘要来汇总作答。它由微软的研究者在 2024 年 4 月的论文里提出，用来回答需要通读全部资料才能回答的问题。",
+      "url": "https://geoxuexi.net/glossary/graphrag/"
+    },
+    {
       "slug": "grounding",
       "name": "Grounding",
       "aliases": [
@@ -5107,6 +5345,24 @@
       "kind": "sourced",
       "definition": "HTTP 状态码是服务器回应每一次访问时给出的三位数字，说明这次请求的结果：2 开头是成功，3 开头是转到别处，4 开头是请求方的问题，5 开头是服务器的问题。它由 IETF 的标准 RFC 9110 规定。AI 爬虫拿到 200 才读得到你的正文，拿到 403 或 429 就是被挡在了门外。",
       "url": "https://geoxuexi.net/glossary/http-status-code/"
+    },
+    {
+      "slug": "hyde",
+      "name": "HyDE（假设文档嵌入）",
+      "en": "Hypothetical Document Embeddings",
+      "aliases": [
+        "HyDE",
+        "假设文档嵌入",
+        "假设性文档嵌入",
+        "假想文档检索",
+        "Hypothetical Document Embeddings"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "HyDE 是一种检索技巧：收到问题后，先让大模型写一段看起来像答案的文字，再把这段文字转成向量，去找和它相近的真实文档。它由 Luyu Gao 等四位研究者在 2022 年 12 月的论文里提出，全称 Hypothetical Document Embeddings。对做 GEO 的人，它说明了直接写出答案的页面为什么更容易被检索到。",
+      "url": "https://geoxuexi.net/glossary/hyde/"
     },
     {
       "slug": "icp-filing",
@@ -5280,6 +5536,23 @@
       "kind": "sourced",
       "definition": "robots.txt 是放在网站根目录的一个文本文件，按爬虫的名字写明哪些网址可以抓、哪些不可以。它在 2022 年成为 IETF 的正式标准 RFC 9309。它是一份请求，不能真正阻止访问。",
       "url": "https://geoxuexi.net/glossary/robots-txt/"
+    },
+    {
+      "slug": "self-rag",
+      "name": "Self-RAG（自适应检索）",
+      "aliases": [
+        "Self-RAG",
+        "自适应检索",
+        "按需检索",
+        "自反思 RAG",
+        "Adaptive Retrieval"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "Self-RAG 是一种检索增强生成的方法：由模型自己判断一个问题要不要去检索、检索回来的段落有没有用、写出的内容有没有依据。它由 Akari Asai 等人在 2023 年 10 月的论文里提出，针对的是不分情况固定检索若干段落的做法。它有助于理解 AI 为什么有时联网、有时不联网。",
+      "url": "https://geoxuexi.net/glossary/self-rag/"
     },
     {
       "slug": "sitemap",
