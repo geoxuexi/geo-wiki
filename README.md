@@ -4,8 +4,8 @@
 
 **GEO（生成式引擎优化）中文术语词典：每个词一句话讲清楚，并标明出处**
 
-[![词条](https://img.shields.io/badge/词条-304-2563eb)](https://geoxuexi.net/glossary/)
-[![更新](https://img.shields.io/badge/更新-2026--12--29-16a34a)](https://geoxuexi.net/glossary/)
+[![词条](https://img.shields.io/badge/词条-323-2563eb)](https://geoxuexi.net/glossary/)
+[![更新](https://img.shields.io/badge/更新-2026--12--30-16a34a)](https://geoxuexi.net/glossary/)
 [![目标](https://img.shields.io/badge/目标-300_个-f59e0b)](#这是什么)
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-64748b)](LICENSE)
 [![网站](https://img.shields.io/badge/网站-geoxuexi.net-0ea5e9)](https://geoxuexi.net/)
@@ -16,7 +16,7 @@
 
 ## 这是什么
 
-GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 304 个词条，目标 300 个，每天更新。
+GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 323 个词条，目标 300 个，每天更新。
 
 本仓库只放**词条名、一句话定义和链接**。完整的解释（例子、和 GEO 有什么关系、容易混淆的地方、参考来源）在 [GEO学习网](https://geoxuexi.net/glossary/) 的词条页，点词条名就能打开。
 
@@ -31,17 +31,17 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 ## 目录
 
 - [基础概念](#基础概念)（8）
-- [AI 怎么回答](#ai-怎么回答)（26）
+- [AI 怎么回答](#ai-怎么回答)（33）
 - [网站技术](#网站技术)（17）
-- [内容与渠道](#内容与渠道)（58）
+- [内容与渠道](#内容与渠道)（62）
 - [指标与测量](#指标与测量)（52）
 - [行业与黑话](#行业与黑话)（31）
 - [合规](#合规)（22）
-- [SEO 基础](#seo-基础)（36）
-- [搜索引擎原理](#搜索引擎原理)（21）
-- [AI 模型与应用](#ai-模型与应用)（33）
+- [SEO 基础](#seo-基础)（38）
+- [搜索引擎原理](#搜索引擎原理)（23）
+- [AI 模型与应用](#ai-模型与应用)（37）
 
-按领域：GEO 156 · SEO 54 · 搜索引擎 37 · AI 技术 57
+按领域：GEO 160 · SEO 56 · 搜索引擎 39 · AI 技术 68
 
 ## 基础概念
 
@@ -60,18 +60,25 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 
 | 词条 | 英文 / 别名 | 一句话定义 | 级别 | 出处 |
 |---|---|---|---|---|
+| [**表格理解**](https://geoxuexi.net/glossary/table-understanding/) | Table Understanding、表格理解、表格问答 | 表格理解是大模型读取表格并正确回答其中内容的能力。 | 中级 | 有出处 |
 | [**查询扇出**](https://geoxuexi.net/glossary/query-fan-out/) | query fan-out、查询扩展、多路搜索 | 查询扇出（query fan-out）指 AI 把一个问题拆成多个相关子问题，分别搜索后再汇总回答。 | 入门 | 有出处 |
+| [**抽取式摘要与生成式摘要**](https://geoxuexi.net/glossary/summarization/) | Extractive and Abstractive Summarization、抽取式摘要、生成式摘要 | 抽取式摘要是从原文里挑出几句原话拼成摘要，生成式摘要是读懂原文后用新的句子重写。 | 中级 | 有出处 |
 | [**多模态搜索**](https://geoxuexi.net/glossary/multimodal-search/) | Multimodal Search、多模态检索、以图搜图 | 多模态搜索是用文字以外的输入（图片、语音、视频）来搜索，或者让搜索结果同时包含文字、图片和视频的搜索方式。 | 中级 | 有出处 |
+| [**多跳问题**](https://geoxuexi.net/glossary/multi-hop-question/) | Multi-hop Question、多跳问题、多跳问答 | 多跳问题是需要把两份以上资料里的信息连起来才能回答的问题，每连接一次叫一跳。 | 高级 | 有出处 |
+| [**拒答**](https://geoxuexi.net/glossary/abstention/) | Abstention、拒答、拒绝回答 | 拒答是大模型拒绝回答，或者只给出有保留的回答的行为。 | 中级 | 有出处 |
+| [**开放域问答**](https://geoxuexi.net/glossary/open-domain-qa/) | Open-Domain Question Answering、开放域问答、开放领域问答 | 开放域问答是不限定话题、也不事先给定资料，由系统自己从一个大型文本库里找出相关内容再给出答案的任务。 | 中级 | 有出处 |
 | [**来源偏见（Source Bias）**](https://geoxuexi.net/glossary/source-bias/) | Source Bias、信源偏见、AI 生成内容偏好 | 来源偏见是指基于神经网络的检索模型在人写的文档和大模型生成的文档之间，倾向于把后者排得更靠前。 | 高级 | 有出处 |
 | [**联网搜索**](https://geoxuexi.net/glossary/web-search/) | 联网模式、联网功能 | 联网搜索是 AI 在回答之前先上网查资料的功能。 | 入门 | 有出处 |
 | [**深度思考与深度研究**](https://geoxuexi.net/glossary/deep-thinking-deep-research/) | Thinking Mode / Deep Research、深度思考、深度研究 | 深度思考是模型在给出回答之前先写出一段推理过程的模式；深度研究是 AI 自己分多步上网查资料、读几十上百个网页、最后写成带引用的报告的功能。 | 入门 | 有出处 |
 | [**实体与知识图谱**](https://geoxuexi.net/glossary/entity-knowledge-graph/) | Entity & Knowledge Graph、实体、知识图谱 | 实体是现实中一个可以单独指认的对象，比如一家公司、一个人、一个地点；知识图谱是把大量实体和它们之间的关系存成一张网的数据库。 | 中级 | 有出处 |
 | [**搜索层与回答层**](https://geoxuexi.net/glossary/search-vs-answer-layer/) | Search Layer vs. Answer Layer、搜索层、回答层 | 搜索层是 AI 联网时去搜索、拿回一批候选网页的那一步，回答层是模型读完这些网页、写出回答并标出引用的那一步。 | 中级 | 无统一口径 |
 | [**同名混淆**](https://geoxuexi.net/glossary/brand-disambiguation/) | 张冠李戴、同名品牌 | 同名混淆是 AI 把名字相同或相近的两个品牌、两家店当成同一个，把别家的地址、评价或负面信息安到你头上。 | 入门 | 无统一口径 |
+| [**文档扩展（doc2query）**](https://geoxuexi.net/glossary/doc2query/) | Document Expansion、文档扩展、doc2query | 文档扩展是在建立索引之前，往文档里补充一些它原本没有的词，让它更容易被搜到。 | 高级 | 有出处 |
 | [**训练数据与知识截止**](https://geoxuexi.net/glossary/training-data-cutoff/) | Training Data & Knowledge Cutoff、训练数据、训练语料 | 训练数据是大模型在训练阶段读过的全部资料；知识截止是这些资料收集到的最后日期，模型不联网时，对这之后发生的事并不知情。 | 入门 | 有出处 |
 | [**引用可验证性**](https://geoxuexi.net/glossary/citation-verifiability/) | Verifiability、可验证性、引用准确性 | 引用可验证性是衡量 AI 回答里的每句话有没有引用支撑、每条引用是否真的支持它所标注的那句话。 | 中级 | 有出处 |
 | [**引用列表**](https://geoxuexi.net/glossary/citation-list/) | 参考资料、来源列表 | 引用列表是 AI 回答旁边或下方列出的那组参考网页链接，各家产品叫“参考资料”“来源”“搜索结果”等。 | 入门 | 行业俗称 |
 | [**迎合（Sycophancy）**](https://geoxuexi.net/glossary/sycophancy/) | Sycophancy、谄媚、讨好 | 迎合是指 AI 助手倾向于给出符合提问者已有看法的回答，哪怕那个看法不对。 | 中级 | 有出处 |
+| [**原子事实与 FActScore**](https://geoxuexi.net/glossary/atomic-facts/) | Atomic Facts、原子事实、FActScore | 原子事实是只包含一条信息、可以单独判断对错的最小陈述。 | 高级 | 有出处 |
 | [**长尾知识**](https://geoxuexi.net/glossary/long-tail-knowledge/) | Long-Tail Knowledge、长尾事实、冷门知识 | 长尾知识是指在互联网上出现次数很少的事实，比如一家小公司的地址或一款小众产品的参数。 | 中级 | 有出处 |
 | [**知识冲突**](https://geoxuexi.net/glossary/knowledge-conflict/) | Knowledge Conflict、参数化记忆、参数知识 | 知识冲突是指大模型训练时记住的内容和回答时读到的外部资料互相矛盾。 | 高级 | 有出处 |
 | [**中间遗失（Lost in the Middle）**](https://geoxuexi.net/glossary/lost-in-the-middle/) | Lost in the Middle、中间丢失、中段遗忘 | 中间遗失是指大模型处理很长的输入时，对放在开头和结尾的信息利用得最好，对放在中间的信息利用得明显变差。 | 中级 | 有出处 |
@@ -140,13 +147,16 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**可引用性**](https://geoxuexi.net/glossary/citability/) | Citability、可摘录性、可引用 | 可引用性指一段内容有多容易被 AI 原样摘出来、放进回答并标注出处。 | 入门 | 行业俗称 |
 | [**客户案例**](https://geoxuexi.net/glossary/case-study/) | Case Study、案例页、成功案例 | 客户案例是一个页面或一篇文章，写清一位真实客户是谁、遇到什么问题、你怎么做、结果是多少。 | 入门 | 行业俗称 |
 | [**流量承接**](https://geoxuexi.net/glossary/lead-handoff/) | Lead Handoff、承接、承接页 | 流量承接是指用户从 AI 的回答里知道你之后，你用什么页面、什么渠道把他接住：他搜你的名字能不能找到你，找到以后能不能确认信息、联系上你。 | 入门 | 行业俗称 |
+| [**落地页**](https://geoxuexi.net/glossary/landing-page/) | Landing Page、落地页、着陆页 | 落地页是用户点击一条广告、一个搜索结果或 AI 回答里的一条引用之后，到达的第一个网页。 | 入门 | 有出处 |
 | [**内容盘点**](https://geoxuexi.net/glossary/content-audit/) | Content Audit、内容审计、内容清点 | 内容盘点是把自己已经发布的全部内容列成一张清单，逐条标出它回答什么问题、写于何时、事实还对不对，再决定保留、更新、合并还是删除。 | 中级 | 行业俗称 |
 | [**内容新鲜度**](https://geoxuexi.net/glossary/content-freshness/) | Content Freshness、新鲜度、内容时效 | 内容新鲜度指一篇内容离现在有多近、里面的信息是否还成立。 | 入门 | 行业俗称 |
 | [**品牌共现**](https://geoxuexi.net/glossary/brand-co-occurrence/) | Brand Co-occurrence、共现、共同提及 | 品牌共现是指你的品牌名和别的品牌、品类词、场景词出现在同一篇内容或同一个 AI 回答里。 | 中级 | 行业俗称 |
 | [**品牌事实表**](https://geoxuexi.net/glossary/brand-fact-sheet/) | 事实表、产品事实表 | 品牌事实表是一页公开的网页，用文字写明关于品牌或产品的基本事实：标准名称和别名、一句话定义、适合谁、版本和价格、地址电话等，并标明更新日期。 | 中级 | 无统一口径 |
 | [**评论区**](https://geoxuexi.net/glossary/comment-section/) | Comment Section、评论、留言区 | 评论区是文章、笔记、视频下面读者留言的地方。 | 入门 | 行业俗称 |
 | [**软文与发稿**](https://geoxuexi.net/glossary/paid-placement/) | 软文、发稿 | 软文是写得像普通文章的推广稿，发稿是付费把稿件发布到媒体网站和内容平台上。 | 入门 | 行业俗称 |
+| [**商品详情页**](https://geoxuexi.net/glossary/product-detail-page/) | Product Detail Page、商品详情页、商品页 | 商品详情页是电商平台或品牌官网上介绍单个商品的页面，包含标题、主图、价格、属性参数、图文详情和评价。 | 中级 | 有出处 |
 | [**事实密度与信息密度**](https://geoxuexi.net/glossary/fact-density/) | Fact Density、事实密度、信息密度 | 事实密度是指一段内容里可以核对的具体事实（数字、名称、日期、条件）占多少；信息密度的说法更宽，指同样的篇幅里读者能得到多少新东西。 | 中级 | 行业俗称 |
+| [**术语表页**](https://geoxuexi.net/glossary/glossary-page/) | Glossary Page、术语表、术语表页 | 术语表页是网站上集中解释专业名词的页面，通常一个词一页，再配一个总目录。 | 中级 | 有出处 |
 | [**数字公关（Digital PR）**](https://geoxuexi.net/glossary/digital-pr/) | Digital PR、数字公关、Digital PR | 数字公关是指拿出有报道价值的材料，比如一份数据、一项调查或一个专业观点，让媒体、行业网站和博主主动报道或提到你。 | 中级 | 行业俗称 |
 | [**说法纠错**](https://geoxuexi.net/glossary/brand-correction/) | 纠错、品牌说法纠错 | 说法纠错是发现 AI 把品牌的事实说错之后，顺着回答的引用找到出错的网页并改正，让 AI 以后读到正确信息的工作。 | 入门 | 无统一口径 |
 | [**投诉平台**](https://geoxuexi.net/glossary/complaint-platform/) | Consumer Complaint Platform、消费投诉平台、第三方投诉平台 | 投诉平台是让消费者公开提交对商家的投诉、并展示商家回复和处理结果的网站，比如政府办的全国 12315 平台和企业办的黑猫投诉。 | 中级 | 行业俗称 |
@@ -155,6 +165,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**网站权重**](https://geoxuexi.net/glossary/site-authority/) | Site Authority、权重、百度权重 | 网站权重是行业里对一个网站在搜索引擎眼中综合分量的俗称，没有权威定义。 | 入门 | 行业俗称 |
 | [**微信搜一搜与视频号**](https://geoxuexi.net/glossary/wechat-search/) | WeChat Search and Channels、搜一搜、微信搜索 | 微信搜一搜是微信 App 里的搜索功能，搜的主要是公众号文章、视频号、小程序等微信内的内容；视频号是微信里的短视频和直播平台。 | 中级 | 行业俗称 |
 | [**问答平台**](https://geoxuexi.net/glossary/qa-platform/) | 问答社区、问答网站 | 问答平台是用户提问、其他用户回答的网站，比如知乎、百度知道。 | 入门 | 行业俗称 |
+| [**问大家（买家问答）**](https://geoxuexi.net/glossary/buyer-qa/) | 问大家、买家问答 | “问大家”是淘宝商品页上的买家问答区：想买的人提问，平台把问题推给一部分买过的人来回答。 | 中级 | 行业俗称 |
 | [**小红书笔记**](https://geoxuexi.net/glossary/xiaohongshu-note/) | 小红书、种草笔记 | 小红书笔记是用户和商家在小红书发布的图文或视频内容，以真实体验和种草为主。 | 入门 | 有出处 |
 | [**新闻源**](https://geoxuexi.net/glossary/news-source/) | News Source、百度新闻源、新闻源收录 | 新闻源原指被百度新闻收入独立数据库的媒体网站，上面的文章会进入百度新闻搜索。 | 入门 | 行业俗称 |
 | [**信息一致性**](https://geoxuexi.net/glossary/information-consistency/) | Information Consistency、信息一致、全网信息一致 | 信息一致性是指品牌的名称、地址、电话、营业时间、价格等基本事实，在官网、地图、点评平台、百科和各个账号上写得一样。 | 入门 | 行业俗称 |
@@ -317,6 +328,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**搜索结果页（SERP）**](https://geoxuexi.net/glossary/serp/) | Search Engine Results Page、搜索结果页、SERP | 搜索结果页是用户搜索之后看到的那个页面，英文缩写 SERP。 | 入门 | 有出处 |
 | [**搜索量**](https://geoxuexi.net/glossary/search-volume/) | Search Volume、月搜索量、平均每月搜索量 | 搜索量是一个关键词在一段时间内被搜索的次数，通常按月平均来报。 | 入门 | 有出处 |
 | [**算法更新**](https://geoxuexi.net/glossary/algorithm-update/) | Algorithm Update、核心更新、核心算法更新 | 算法更新是搜索引擎对自己的排序系统做的调整，调整之后同一个查询下各网页的先后会变。 | 中级 | 有出处 |
+| [**跳出率**](https://geoxuexi.net/glossary/bounce-rate/) | Bounce Rate、跳出率、互动率 | 跳出率是来到网站后没有进一步互动就离开的访问所占的比例。 | 入门 | 有出处 |
 | [**网站声誉滥用（寄生 SEO）**](https://geoxuexi.net/glossary/site-reputation-abuse/) | Site Reputation Abuse、寄生 SEO、Parasite SEO | 网站声誉滥用是谷歌垃圾内容政策里的一项：第三方内容发布在一个网站上，主要是为了借用这个网站已有的排名信号，让内容排得比它靠自己能排到的更好。 | 中级 | 有出处 |
 | [**伪装（Cloaking）**](https://geoxuexi.net/glossary/cloaking/) | Cloaking、Cloaking、隐形页面 | 伪装是指网站向搜索引擎的爬虫和向真实用户展示不同的内容，目的是操纵排名、误导用户。 | 中级 | 有出处 |
 | [**下拉词与相关搜索**](https://geoxuexi.net/glossary/search-suggestions/) | Autocomplete、下拉词、联想词 | 下拉词是用户在搜索框里打字时，搜索引擎自动在下方列出的联想词，也叫搜索联想或自动补全。 | 入门 | 有出处 |
@@ -324,6 +336,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**移动适配**](https://geoxuexi.net/glossary/mobile-friendly/) | Mobile-friendly / mobile-first indexing、移动端适配、手机适配 | 移动适配是让网页在手机上也能正常阅读和操作的做法，常见方式是同一个网址按屏幕大小自动调整版面。 | 入门 | 有出处 |
 | [**以人为本的内容**](https://geoxuexi.net/glossary/people-first-content/) | People-first Content、有用内容、实用内容 | 以人为本的内容是谷歌对一类内容的叫法：主要为人而写，目的不是操纵搜索排名。 | 入门 | 有出处 |
 | [**站长工具**](https://geoxuexi.net/glossary/webmaster-tools/) | Webmaster Tools、站长平台、站长后台 | 站长工具是搜索引擎提供给网站所有者的官方后台，用来查看自己的网站在这家搜索引擎里的抓取、收录和搜索表现，并提交网址和网站地图。 | 入门 | 有出处 |
+| [**自然流量**](https://geoxuexi.net/glossary/organic-traffic/) | Organic Traffic、自然流量、自然搜索流量 | 自然流量是用户通过搜索结果里的非广告链接来到网站的访问，和付费买来的流量相对。 | 入门 | 有出处 |
 | [**alt 文本**](https://geoxuexi.net/glossary/alt-text/) | Alt text、替代文本、替代文字 | alt 文本是写在图片代码里的一段文字说明，图片加载不出来或读者看不见图片时，由它代替图片传达内容。 | 入门 | 有出处 |
 | [**Google 搜索要素**](https://geoxuexi.net/glossary/search-essentials/) | Google Search Essentials、Google 搜索要素、搜索要素 | Google 搜索要素是 Google 写给网站所有者的一份基本要求，说明网页要出现在 Google 搜索结果里需要做到什么，分为技术要求、垃圾内容政策、主要最佳实践三部分。 | 入门 | 有出处 |
 | [**H 标签**](https://geoxuexi.net/glossary/heading-tags/) | Heading Tags (H1–H6)、H1、H2 | H 标签是 HTML 里 h1 到 h6 六个标题元素的统称，用来标出网页每一节的标题，数字越小层级越高。 | 入门 | 有出处 |
@@ -357,7 +370,9 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**语义检索与关键词检索**](https://geoxuexi.net/glossary/semantic-vs-keyword-search/) | Semantic vs. Keyword Search、语义检索、语义搜索 | 关键词检索按字面找：查询里的词在哪些文档里出现、出现得多不多。 | 中级 | 有出处 |
 | [**抓取配额**](https://geoxuexi.net/glossary/crawl-budget/) | Crawl Budget、抓取预算、爬取预算 | 抓取配额是搜索引擎的爬虫在一段时间内能够并且愿意在一个网站上抓取的网址范围。 | 中级 | 有出处 |
 | [**最大边际相关（MMR）**](https://geoxuexi.net/glossary/mmr/) | Maximal Marginal Relevance、MMR、最大边际相关 | MMR 是一条挑选结果的规则：每挑下一条时，既看它和问题有多相关，也看它和已经选中的结果有多相似，越相似扣分越多。 | 高级 | 有出处 |
+| [**nDCG（归一化折损累计增益）**](https://geoxuexi.net/glossary/ndcg/) | Normalized Discounted Cumulative Gain、nDCG、NDCG | nDCG 是衡量搜索结果排序质量的指标：相关的结果排得越靠前，得分越高，满分是 1。 | 高级 | 有出处 |
 | [**PageRank**](https://geoxuexi.net/glossary/pagerank/) | PR 值、网页排名 | PageRank 是 Google 创始人在 1998 年提出的算法，按“有多少网页链接到你、这些网页自身分量多重”给每个网页算一个分数。 | 中级 | 有出处 |
+| [**TF-IDF**](https://geoxuexi.net/glossary/tf-idf/) | TF-IDF、tf-idf | TF-IDF 是衡量一个词对一篇文档有多重要的经典算法：词在这篇文档里出现得越多、在其他文档里出现得越少，权重越高。 | 中级 | 有出处 |
 
 ## AI 模型与应用
 
@@ -369,9 +384,11 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**分块**](https://geoxuexi.net/glossary/chunking/) | Chunking、切块、切片 | 分块是把长文档切成一段段较短的文字、再分别存起来供检索的做法。 | 中级 | 有出处 |
 | [**工具调用**](https://geoxuexi.net/glossary/tool-calling/) | Tool Calling、函数调用、Function Calling | 工具调用是大模型在回答过程中请求使用外部功能的机制，比如联网搜索、查天气、查商品。 | 中级 | 有出处 |
 | [**合成数据**](https://geoxuexi.net/glossary/synthetic-data/) | Synthetic Data、生成数据、人工合成数据 | 合成数据是由模型或程序生成、而非从真实世界采集的数据，可以用来补充训练材料。 | 高级 | 有出处 |
+| [**机器遗忘**](https://geoxuexi.net/glossary/machine-unlearning/) | Machine Unlearning、机器遗忘、模型遗忘 | 机器遗忘是让一个已经训练好的模型去掉某些训练数据的影响，效果如同这些数据从未用于训练。 | 高级 | 有出处 |
 | [**开源与闭源模型**](https://geoxuexi.net/glossary/open-vs-closed-model/) | Open-source vs. closed-source models、开源模型、闭源模型 | 开源模型是把训练好的模型文件公开、允许别人下载和自行部署的大模型，闭源模型只能通过厂商的 App 或接口使用。 | 中级 | 有出处 |
 | [**评测基准**](https://geoxuexi.net/glossary/benchmark/) | Benchmark、基准测试、模型评测 | 评测基准是一套固定的题目和评分办法，用来在同样的条件下比较不同的 AI 模型或方法，英文叫 benchmark。 | 高级 | 有出处 |
 | [**上下文窗口**](https://geoxuexi.net/glossary/context-window/) | Context Window、上下文长度、上下文 | 上下文窗口是大模型生成回答时一次能参考的全部文字，包括问题、对话历史、搜到的资料和它正在写的回答，按 Token 计量，有上限。 | 中级 | 有出处 |
+| [**上下文工程**](https://geoxuexi.net/glossary/context-engineering/) | Context Engineering、上下文工程、Context Engineering | 上下文工程是挑选和维护大模型在推理时看到的全部信息的一套做法，包括系统指令、工具、外部资料和对话历史。 | 中级 | 有出处 |
 | [**上下文学习**](https://geoxuexi.net/glossary/in-context-learning/) | In-context Learning、ICL、情境学习 | 上下文学习是指大模型不改动自身参数，只凭输入里给的说明、例子或资料，就能当场完成新任务。 | 中级 | 有出处 |
 | [**提示词**](https://geoxuexi.net/glossary/prompt/) | Prompt、Prompt、提示语 | 提示词是用户或开发者交给大模型的输入文字，包括问题、要求、背景材料和示例，模型根据它生成回答。 | 入门 | 有出处 |
 | [**推理**](https://geoxuexi.net/glossary/inference/) | Inference、模型推理、AI 推理 | 推理是训练好的模型拿到新的输入、运行并生成结果的过程，英文是 inference。 | 中级 | 有出处 |
@@ -386,6 +403,8 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**知识库**](https://geoxuexi.net/glossary/knowledge-base/) | Knowledge Base、企业知识库、AI 知识库 | 知识库是整理好、建了索引、供 AI 在回答前检索的一批资料，通常是企业自己的文档。 | 入门 | 有出处 |
 | [**智能体**](https://geoxuexi.net/glossary/agent/) | AI Agent、Agent、AI Agent | 智能体是让大模型自己决定步骤、反复调用工具，直到把一项任务做完的 AI 系统，英文叫 Agent。 | 入门 | 有出处 |
 | [**智能体购物**](https://geoxuexi.net/glossary/agentic-commerce/) | Agentic Commerce、智能体商务、代理式电商 | 智能体购物是指用户在和 AI 的对话里完成挑选、比较和下单，由 AI 代用户向商家发起交易。 | 中级 | 有出处 |
+| [**A2A（智能体间协议）**](https://geoxuexi.net/glossary/a2a/) | Agent2Agent Protocol、A2A、A2A 协议 | A2A 是 Agent2Agent 的缩写，是一套让不同 AI 智能体互相通信和协作的开放标准，由 Google 提出。 | 高级 | 有出处 |
+| [**AI 记忆**](https://geoxuexi.net/glossary/ai-memory/) | AI Memory、AI 记忆、记忆功能 | AI 记忆是 AI 助手跨对话保存用户信息、并在之后的回答里使用这些信息的产品功能。 | 入门 | 有出处 |
 | [**AI 浏览器**](https://geoxuexi.net/glossary/ai-browser/) | AI Browser、智能体浏览器、Agentic Browser | AI 浏览器是内置了 AI 助手的网页浏览器，助手能读懂当前打开的网页，并替用户执行点击、填表、比较、下单等操作。 | 中级 | 有出处 |
 | [**AI 生成内容检测**](https://geoxuexi.net/glossary/ai-content-detection/) | AI-Generated Content Detection、AI 检测、AIGC 检测 | AI 生成内容检测是用程序判断一段文字、一张图片是否由 AI 生成的技术，给出的是一个概率，会把人写的判成 AI 写的，也会漏掉 AI 写的。 | 中级 | 有出处 |
 | [**AIGC**](https://geoxuexi.net/glossary/aigc/) | AI-Generated Content、人工智能生成内容、AI 生成内容 | AIGC 是“人工智能生成内容”的英文缩写，指用 AI 生成的文字、图片、音频、视频等内容，也指这种生产内容的方式。 | 入门 | 有出处 |

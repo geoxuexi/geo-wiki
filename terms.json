@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.net/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-29",
-  "count": 304,
+  "updated": "2026-12-30",
+  "count": 323,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -394,6 +394,24 @@
       "url": "https://geoxuexi.net/glossary/cite-your-sources/"
     },
     {
+      "slug": "table-understanding",
+      "name": "表格理解",
+      "en": "Table Understanding",
+      "aliases": [
+        "表格理解",
+        "表格问答",
+        "表格数据理解",
+        "Table Understanding",
+        "Table QA"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "表格理解是大模型读取表格并正确回答其中内容的能力。表格在交给模型之前要先转成一行行文字，2023 年 5 月的一项研究用七类任务测试了 GPT-3.5 和 GPT-4，发现表格用什么格式转写、内容怎么排列，都会影响模型答对的比例。对做 GEO 的人，它提示表格里的关键数字最好在正文里再写一遍。",
+      "url": "https://geoxuexi.net/glossary/table-understanding/"
+    },
+    {
       "slug": "adoption-weight",
       "name": "采纳权重与引用吸收度",
       "aliases": [
@@ -509,6 +527,25 @@
       "kind": "jargon",
       "definition": "程序化 SEO 是用一套页面模板加一份结构化数据，自动生成大量针对不同搜索词的网页的做法，英文是 Programmatic SEO。这是行业俗称，没有权威定义。每个页面都有真实、独有的数据时它是正当的；只换几个词的空壳页面属于 Google 垃圾内容政策里的规模化内容滥用。AI 引用看的是单个页面有没有别处没有的信息。",
       "url": "https://geoxuexi.net/glossary/programmatic-seo/"
+    },
+    {
+      "slug": "summarization",
+      "name": "抽取式摘要与生成式摘要",
+      "en": "Extractive and Abstractive Summarization",
+      "aliases": [
+        "抽取式摘要",
+        "生成式摘要",
+        "文本摘要",
+        "自动摘要",
+        "Extractive Summarization",
+        "Abstractive Summarization"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "抽取式摘要是从原文里挑出几句原话拼成摘要，生成式摘要是读懂原文后用新的句子重写。2017 年 4 月的一篇论文指出，生成式摘要容易把事实细节写错，并提出让模型在生成时可以直接照抄原文里的词。对做 GEO 的人，这对概念解释了 AI 转述你的内容时为什么会走样，以及怎样写能减少走样。",
+      "url": "https://geoxuexi.net/glossary/summarization/"
     },
     {
       "slug": "overseas-geo",
@@ -882,6 +919,24 @@
       "kind": "sourced",
       "definition": "多模态搜索是用文字以外的输入（图片、语音、视频）来搜索，或者让搜索结果同时包含文字、图片和视频的搜索方式。它依靠能把图片和文字放进同一套向量里比较的模型，代表性的研究是 OpenAI 在 2021 年发表的 CLIP。对 GEO 来说，图片和视频里的信息要配上文字，AI 才读得到。",
       "url": "https://geoxuexi.net/glossary/multimodal-search/"
+    },
+    {
+      "slug": "multi-hop-question",
+      "name": "多跳问题",
+      "en": "Multi-hop Question",
+      "aliases": [
+        "多跳问题",
+        "多跳问答",
+        "多跳推理",
+        "Multi-hop QA",
+        "Multi-hop Question Answering"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "多跳问题是需要把两份以上资料里的信息连起来才能回答的问题，每连接一次叫一跳。这个说法在问答研究里通用，代表性的数据集是 2018 年 9 月发布的 HotpotQA，含约 11.3 万组基于维基百科的问答。对做 GEO 的人，它解释了对比类、条件类问题为什么常常引用好几个来源，以及一个页面怎样成为其中一环。",
+      "url": "https://geoxuexi.net/glossary/multi-hop-question/"
     },
     {
       "slug": "cross-validation",
@@ -1363,6 +1418,24 @@
       "url": "https://geoxuexi.net/glossary/customer-acquisition-cost/"
     },
     {
+      "slug": "machine-unlearning",
+      "name": "机器遗忘",
+      "en": "Machine Unlearning",
+      "aliases": [
+        "机器遗忘",
+        "模型遗忘",
+        "遗忘学习",
+        "反学习",
+        "Machine Unlearning"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "机器遗忘是让一个已经训练好的模型去掉某些训练数据的影响，效果如同这些数据从未用于训练。2019 年 12 月的一篇论文以此为题，提出了一种让“遗忘”比从头重新训练更快的训练方式。对做 GEO 的人，它说明了一个现实：让大模型精确忘掉某条关于你的旧信息，目前没有现成的办法，纠错要靠更新外部资料。",
+      "url": "https://geoxuexi.net/glossary/machine-unlearning/"
+    },
+    {
       "slug": "baseline",
       "name": "基线",
       "en": "Baseline",
@@ -1568,6 +1641,25 @@
       "url": "https://geoxuexi.net/glossary/account-matrix/"
     },
     {
+      "slug": "abstention",
+      "name": "拒答",
+      "en": "Abstention",
+      "aliases": [
+        "拒答",
+        "拒绝回答",
+        "回避回答",
+        "弃答",
+        "Abstention",
+        "Refusal"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "拒答是大模型拒绝回答，或者只给出有保留的回答的行为。2024 年 7 月的一篇综述把它看作减少幻觉、提高安全性的一种手段，并从问题、模型、人类价值三个角度来分析模型该不该答。对做 GEO 的人，它解释了医疗、金融、法律这些行业的推荐类问题为什么常常得不到具体名单。",
+      "url": "https://geoxuexi.net/glossary/abstention/"
+    },
+    {
       "slug": "developer-community",
       "name": "开发者社区",
       "aliases": [
@@ -1582,6 +1674,24 @@
       "kind": "jargon",
       "definition": "开发者社区是面向程序员的技术内容平台，注册用户可以自己发文章，如阿里云开发者社区、腾讯云开发者社区、CSDN。GEO 圈用这个词特指其中常被 AI 引用的几家，没有固定名单。GEO学习网实测，DeepSeek 约三分之一的引用来自阿里云和腾讯云两家社区。",
       "url": "https://geoxuexi.net/glossary/developer-community/"
+    },
+    {
+      "slug": "open-domain-qa",
+      "name": "开放域问答",
+      "en": "Open-Domain Question Answering",
+      "aliases": [
+        "开放域问答",
+        "开放领域问答",
+        "Open-Domain QA",
+        "ODQA",
+        "检索式问答"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "开放域问答是不限定话题、也不事先给定资料，由系统自己从一个大型文本库里找出相关内容再给出答案的任务。2017 年 3 月的一篇论文用整个维基百科作为唯一的知识来源，把系统分成“找文档”和“读文档”两部分。对做 GEO 的人，它是今天 AI 搜索的前身，“先被找到、再被读懂”这两关从那时起就定下来了。",
+      "url": "https://geoxuexi.net/glossary/open-domain-qa/"
     },
     {
       "slug": "open-vs-closed-model",
@@ -1838,6 +1948,23 @@
       "kind": "jargon",
       "definition": "流量承接是指用户从 AI 的回答里知道你之后，你用什么页面、什么渠道把他接住：他搜你的名字能不能找到你，找到以后能不能确认信息、联系上你。这是营销行业的俗称，没有权威定义。AI 回答大多不带来直接点击，承接要靠品牌名搜得到、各处信息对得上、联系方式找得着。",
       "url": "https://geoxuexi.net/glossary/lead-handoff/"
+    },
+    {
+      "slug": "landing-page",
+      "name": "落地页",
+      "en": "Landing Page",
+      "aliases": [
+        "落地页",
+        "着陆页",
+        "Landing Page",
+        "LP"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "落地页是用户点击一条广告、一个搜索结果或 AI 回答里的一条引用之后，到达的第一个网页。Google Ads 的帮助文档把它定义为用户点击广告后到达的网页。对做 GEO 的人，落地页有两重身份：它可能是被 AI 读取和引用的那一页，也是用户点过来之后决定留不留下的那一页。",
+      "url": "https://geoxuexi.net/glossary/landing-page/"
     },
     {
       "slug": "anchor-text",
@@ -2429,6 +2556,25 @@
       "url": "https://geoxuexi.net/glossary/product-card/"
     },
     {
+      "slug": "product-detail-page",
+      "name": "商品详情页",
+      "en": "Product Detail Page",
+      "aliases": [
+        "商品详情页",
+        "商品页",
+        "宝贝详情",
+        "产品详情页",
+        "PDP",
+        "Product Detail Page"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "商品详情页是电商平台或品牌官网上介绍单个商品的页面，包含标题、主图、价格、属性参数、图文详情和评价。Google 的商家信息结构化数据文档要求这类页面至少标出商品名称、图片和报价。对做 GEO 的人，它是 AI 导购了解一件商品的主要材料，属性填得含糊，商品就容易被漏掉或配错。",
+      "url": "https://geoxuexi.net/glossary/product-detail-page/"
+    },
+    {
       "slug": "commercial-defamation",
       "name": "商业诋毁",
       "aliases": [
@@ -2466,6 +2612,22 @@
       "kind": "sourced",
       "definition": "上下文窗口是大模型生成回答时一次能参考的全部文字，包括问题、对话历史、搜到的资料和它正在写的回答，按 Token 计量，有上限。Anthropic 的文档把它比作模型的工作记忆。对 GEO 来说，它意味着搜到的网页只有一小部分能被读到，而且塞得越多读得越不准。",
       "url": "https://geoxuexi.net/glossary/context-window/"
+    },
+    {
+      "slug": "context-engineering",
+      "name": "上下文工程",
+      "en": "Context Engineering",
+      "aliases": [
+        "上下文工程",
+        "Context Engineering",
+        "上下文管理"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "上下文工程是挑选和维护大模型在推理时看到的全部信息的一套做法，包括系统指令、工具、外部资料和对话历史。Anthropic 在 2025 年 9 月 29 日的工程文章里给出了这个定义，并把它称为提示词工程的自然延伸。对做 GEO 的人，它说明 AI 产品在严格控制放进模型的内容，你的网页是在争一个有限的位置。",
+      "url": "https://geoxuexi.net/glossary/context-engineering/"
     },
     {
       "slug": "in-context-learning",
@@ -2594,6 +2756,25 @@
       "kind": "jargon",
       "definition": "事实密度是指一段内容里可以核对的具体事实（数字、名称、日期、条件）占多少；信息密度的说法更宽，指同样的篇幅里读者能得到多少新东西。两个都是行业俗称，没有权威定义，也没有公认的算法。AI 从网页里摘内容时，写着具体事实的句子才摘得出东西来。",
       "url": "https://geoxuexi.net/glossary/fact-density/"
+    },
+    {
+      "slug": "glossary-page",
+      "name": "术语表页",
+      "en": "Glossary Page",
+      "aliases": [
+        "术语表",
+        "术语表页",
+        "词汇表",
+        "名词解释页",
+        "行业词典",
+        "Glossary"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "术语表页是网站上集中解释专业名词的页面，通常一个词一页，再配一个总目录。schema.org 为它准备了两个类型：DefinedTerm 表示一个有正式定义的词，DefinedTermSet 表示一组这样的词。对做 GEO 的人，它是回答“某某是什么”这类问题的现成材料，写得准确就容易被 AI 当作定义的出处。",
+      "url": "https://geoxuexi.net/glossary/glossary-page/"
     },
     {
       "slug": "digital-pr",
@@ -2900,6 +3081,24 @@
       "kind": "sourced",
       "definition": "提示词是用户或开发者交给大模型的输入文字，包括问题、要求、背景材料和示例，模型根据它生成回答。把指令写得让模型稳定地产出合格结果，叫提示词工程。对做 GEO 的人来说，客户向 AI 提的每一个问题都是一条提示词，测量和写内容都从它出发。",
       "url": "https://geoxuexi.net/glossary/prompt/"
+    },
+    {
+      "slug": "bounce-rate",
+      "name": "跳出率",
+      "en": "Bounce Rate",
+      "aliases": [
+        "跳出率",
+        "互动率",
+        "参与度",
+        "Bounce Rate",
+        "Engagement Rate"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "跳出率是来到网站后没有进一步互动就离开的访问所占的比例。不同统计工具的算法不同：Google Analytics 4 把它定义为“非互动会话”的占比，而互动会话指停留超过 10 秒、发生了关键事件、或浏览了 2 个以上页面的会话。对做 GEO 的人，它是判断 AI 带来的访问质量的一个参考，解读时要结合页面类型。",
+      "url": "https://geoxuexi.net/glossary/bounce-rate/"
     },
     {
       "slug": "brand-disambiguation",
@@ -3229,6 +3428,23 @@
       "url": "https://geoxuexi.net/glossary/temperature/"
     },
     {
+      "slug": "doc2query",
+      "name": "文档扩展（doc2query）",
+      "en": "Document Expansion",
+      "aliases": [
+        "文档扩展",
+        "doc2query",
+        "Document Expansion",
+        "查询预测"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "文档扩展是在建立索引之前，往文档里补充一些它原本没有的词，让它更容易被搜到。doc2query 是 2019 年 4 月提出的一种做法：训练一个模型，预测一篇文档可能回答哪些问题，再把这些问题附在文档后面。对做 GEO 的人，它说明了页面上出现用户的真实问法为什么有助于被检索到。",
+      "url": "https://geoxuexi.net/glossary/doc2query/"
+    },
+    {
       "slug": "qa-platform",
       "name": "问答平台",
       "aliases": [
@@ -3246,6 +3462,22 @@
       "kind": "jargon",
       "definition": "问答平台是用户提问、其他用户回答的网站，比如知乎、百度知道。在 GEO 行业里它是一类信源的俗称，没有权威定义。它有多大用取决于你在意哪个 AI：GEO学习网 2026 年 12 月实测，知乎占千问引用的约 15%，在豆包和 DeepSeek 里只占 2% 以下。",
       "url": "https://geoxuexi.net/glossary/qa-platform/"
+    },
+    {
+      "slug": "buyer-qa",
+      "name": "问大家（买家问答）",
+      "aliases": [
+        "问大家",
+        "买家问答",
+        "商品问答",
+        "电商问答"
+      ],
+      "domain": "geo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "“问大家”是淘宝商品页上的买家问答区：想买的人提问，平台把问题推给一部分买过的人来回答。它是平台的功能名，行业里也用它泛指电商商品页上的买家问答，没有权威定义。对做 GEO 的人，它记录了真实用户在下单前最关心的问题，是整理问题清单的现成素材。",
+      "url": "https://geoxuexi.net/glossary/buyer-qa/"
     },
     {
       "slug": "question-variants",
@@ -4077,6 +4309,25 @@
       "url": "https://geoxuexi.net/glossary/raw-answer/"
     },
     {
+      "slug": "atomic-facts",
+      "name": "原子事实与 FActScore",
+      "en": "Atomic Facts",
+      "aliases": [
+        "原子事实",
+        "FActScore",
+        "FActScore 事实分",
+        "原子陈述",
+        "Atomic Facts",
+        "事实精度"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "原子事实是只包含一条信息、可以单独判断对错的最小陈述。FActScore 是 2023 年 5 月提出的一种评估方法：把 AI 生成的长文拆成原子事实，再计算其中有多少条能被可靠的资料支持。对做 GEO 的人，它提供了一种检查 AI 说法准不准的思路：逐条核对，不整段打分。",
+      "url": "https://geoxuexi.net/glossary/atomic-facts/"
+    },
+    {
       "slug": "position-holding",
       "name": "占位",
       "aliases": [
@@ -4488,6 +4739,25 @@
       "url": "https://geoxuexi.net/glossary/self-media-account/"
     },
     {
+      "slug": "organic-traffic",
+      "name": "自然流量",
+      "en": "Organic Traffic",
+      "aliases": [
+        "自然流量",
+        "自然搜索流量",
+        "免费流量",
+        "有机流量",
+        "Organic Traffic",
+        "Organic Search"
+      ],
+      "domain": "seo",
+      "category": "SEO 基础",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "自然流量是用户通过搜索结果里的非广告链接来到网站的访问，和付费买来的流量相对。Google Analytics 把它归在“自然搜索”渠道，并说明这个渠道包含 Google 的 AI 概览和 AI 模式；从 ChatGPT、Gemini、DeepSeek 等来的访问，另外归入“AI 助手”渠道。对做 GEO 的人，它是衡量 AI 带来多少访问时必须先分清的一个口径。",
+      "url": "https://geoxuexi.net/glossary/organic-traffic/"
+    },
+    {
       "slug": "mmr",
       "name": "最大边际相关（MMR）",
       "en": "Maximal Marginal Relevance",
@@ -4525,6 +4795,24 @@
       "kind": "sourced",
       "definition": "作者署名是在文章显眼的位置写明作者是谁，并说明其身份和专业背景。Google 的官方文档强烈建议添加准确的作者信息，并提醒不要使用欺骗性的作者信息。对 GEO 来说，署名帮助读者和 AI 判断内容是谁说的、凭什么可信。",
       "url": "https://geoxuexi.net/glossary/author-byline/"
+    },
+    {
+      "slug": "a2a",
+      "name": "A2A（智能体间协议）",
+      "en": "Agent2Agent Protocol",
+      "aliases": [
+        "A2A",
+        "A2A 协议",
+        "Agent2Agent",
+        "智能体间协议",
+        "智能体互操作协议"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "A2A 是 Agent2Agent 的缩写，是一套让不同 AI 智能体互相通信和协作的开放标准，由 Google 提出。2025 年 6 月 23 日，Linux 基金会宣布成立 Agent2Agent 项目，Google 把协议规范、开发工具包和工具捐给了这个项目。对做 GEO 的人，它预示着一种新的被找到的方式：企业的智能体直接回答别人的智能体。",
+      "url": "https://geoxuexi.net/glossary/a2a/"
     },
     {
       "slug": "aeo",
@@ -4614,6 +4902,25 @@
       "kind": "jargon",
       "definition": "AI 获客是行业里的口头说法，在 GEO 语境下指潜在客户先问了 AI、从回答里知道了你，然后找上门来。这个词是行业俗称，没有权威定义，也常被用来指另一件事：用 AI 工具去做写文案、外呼这些获客的活。听到这个词，先问清对方说的是哪一种。",
       "url": "https://geoxuexi.net/glossary/ai-lead-generation/"
+    },
+    {
+      "slug": "ai-memory",
+      "name": "AI 记忆",
+      "en": "AI Memory",
+      "aliases": [
+        "AI 记忆",
+        "记忆功能",
+        "跨对话记忆",
+        "长期记忆",
+        "ChatGPT 记忆",
+        "Memory"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "AI 记忆是 AI 助手跨对话保存用户信息、并在之后的回答里使用这些信息的产品功能。以 ChatGPT 为例，OpenAI 在 2024 年 2 月 13 日公布了这项功能，2025 年 4 月 10 日起它还会参考用户过去的全部对话。对做 GEO 的人，它意味着同一个问题不同用户得到的回答可能不同，测量时要用不带记忆的环境。",
+      "url": "https://geoxuexi.net/glossary/ai-memory/"
     },
     {
       "slug": "ai-browser",
@@ -5435,6 +5742,25 @@
       "url": "https://geoxuexi.net/glossary/mcp/"
     },
     {
+      "slug": "ndcg",
+      "name": "nDCG（归一化折损累计增益）",
+      "en": "Normalized Discounted Cumulative Gain",
+      "aliases": [
+        "nDCG",
+        "NDCG",
+        "DCG",
+        "归一化折损累计增益",
+        "折损累计增益",
+        "Normalized Discounted Cumulative Gain"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "nDCG 是衡量搜索结果排序质量的指标：相关的结果排得越靠前，得分越高，满分是 1。它的基础 DCG 由 Kalervo Järvelin 和 Jaana Kekäläinen 在 2000 年的 SIGIR 论文里提出，归一化的版本见于两人 2002 年的期刊论文。对做 GEO 的人，它说明了“排在第几位”在搜索系统里是怎样被折算成价值的。",
+      "url": "https://geoxuexi.net/glossary/ndcg/"
+    },
+    {
       "slug": "nlweb",
       "name": "NLWeb",
       "aliases": [
@@ -5590,6 +5916,23 @@
       "kind": "jargon",
       "definition": "TDK 是国内 SEO 圈对网页三个标签的合称：T 是标题（title），D 是描述（description），K 是关键词（keywords）。这是行业俗称，没有权威定义。三者今天的分量差别很大：标题和描述仍然要紧，关键词标签 Google 早在 2009 年就说过不用于排名。对 GEO 来说，标题和描述决定页面能不能被 AI 的搜索找到。",
       "url": "https://geoxuexi.net/glossary/tdk/"
+    },
+    {
+      "slug": "tf-idf",
+      "name": "TF-IDF",
+      "aliases": [
+        "TF-IDF",
+        "tf-idf",
+        "词频-逆文档频率",
+        "词频逆文档频率",
+        "逆文档频率"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "TF-IDF 是衡量一个词对一篇文档有多重要的经典算法：词在这篇文档里出现得越多、在其他文档里出现得越少，权重越高。它由词频（TF）和逆文档频率（IDF）两部分相乘得到，是关键词检索的基础。对做 GEO 的人，它解释了为什么具体、少见的词比“专业”“优质”这类通用词更能让页面被搜到。",
+      "url": "https://geoxuexi.net/glossary/tf-idf/"
     },
     {
       "slug": "token",
