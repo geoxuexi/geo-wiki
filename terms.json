@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.cn/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-30",
-  "count": 323,
+  "updated": "2026-12-31",
+  "count": 343,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -392,6 +392,27 @@
       "kind": "sourced",
       "definition": "标注出处是指在你自己的文章里，给数字、结论和引用的话写明它来自哪里：哪篇论文、哪份文件、哪一次测量。它是提出 GEO 一词的论文测试过的九种改写方法之一，英文叫 Cite Sources，实验里按位置加权的字数得分从 19.3 升到 24.6。出处要写原始来源，读者能照着找到。",
       "url": "https://geoxuexi.cn/glossary/cite-your-sources/"
+    },
+    {
+      "slug": "inter-annotator-agreement",
+      "name": "标注一致性（Kappa）",
+      "en": "Inter-Annotator Agreement",
+      "aliases": [
+        "标注者一致性",
+        "评分者一致性",
+        "Kappa",
+        "Cohen's Kappa",
+        "κ 系数",
+        "一致性系数",
+        "Inter-Coder Agreement",
+        "判定一致性"
+      ],
+      "domain": "ai",
+      "category": "指标与测量",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "标注一致性衡量几个人按同一套规则给同一批材料做判断时，结论相同的程度。只看“判得相同的比例”会高估一致性，因为随便猜也能碰对一部分，所以常用 Cohen's Kappa 这类扣除了偶然一致的系数。对做 GEO 的人，“AI 有没有推荐我”“说法是正面还是负面”要靠人来判，统计之前先要确认不同的人能判出同样的结果。",
+      "url": "https://geoxuexi.cn/glossary/inter-annotator-agreement/"
     },
     {
       "slug": "table-understanding",
@@ -864,6 +885,24 @@
       "url": "https://geoxuexi.cn/glossary/comparison-page/"
     },
     {
+      "slug": "conversational-recommendation",
+      "name": "对话式推荐",
+      "en": "Conversational Recommendation",
+      "aliases": [
+        "对话式推荐系统",
+        "对话推荐",
+        "CRS",
+        "Conversational Recommender System",
+        "会话式推荐"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "对话式推荐指系统通过多轮对话了解用户的需求再给出推荐，用户可以追问、提意见、改条件。它区别于传统推荐系统根据历史行为一次给出一个排序列表的做法。豆包、千问回答“哪家好”“买哪个”这类问题时，做的就是对话式推荐。",
+      "url": "https://geoxuexi.cn/glossary/conversational-recommendation/"
+    },
+    {
       "slug": "control-group",
       "name": "对照组",
       "en": "Control Group",
@@ -1078,6 +1117,27 @@
       "kind": "sourced",
       "definition": "服务器日志是网站服务器自动记下的访问记录，每一次请求一行，写着时间、来访的 IP、访问的网址、返回的状态码和来访者自报的身份（UA）。它是判断 AI 爬虫有没有来过、抓了哪些页面、有没有被拦的最直接的证据。",
       "url": "https://geoxuexi.cn/glossary/server-log/"
+    },
+    {
+      "slug": "paywall",
+      "name": "付费墙与登录墙",
+      "en": "Paywall",
+      "aliases": [
+        "付费墙",
+        "登录墙",
+        "注册墙",
+        "Paywall",
+        "Login Wall",
+        "登录后查看",
+        "留资后下载",
+        "isAccessibleForFree"
+      ],
+      "domain": "seo",
+      "category": "网站技术",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "付费墙是付费后才能看全文的限制，登录墙是注册登录后才能看的限制。爬虫不付费也不登录，墙后面的内容搜索引擎和 AI 通常读不到。Google 提供了一种结构化数据写法，让网站在向爬虫开放全文的同时声明这是付费内容，以区别于伪装。",
+      "url": "https://geoxuexi.cn/glossary/paywall/"
     },
     {
       "slug": "negative-suppression",
@@ -1416,6 +1476,25 @@
       "kind": "jargon",
       "definition": "获客成本是得到一个新客户平均要花的钱，算法是一段时间里的营销和销售花费除以同期新增的客户数，英文缩写 CAC。它是经营上的通用说法，哪些费用算进去没有统一规定。算 GEO 的获客成本，难在分母：AI 平台不向商家提供数据，哪些客户是 AI 带来的只能估。",
       "url": "https://geoxuexi.cn/glossary/customer-acquisition-cost/"
+    },
+    {
+      "slug": "machine-learning",
+      "name": "机器学习与深度学习",
+      "en": "Machine Learning",
+      "aliases": [
+        "机器学习",
+        "深度学习",
+        "神经网络",
+        "ML",
+        "Deep Learning",
+        "深度神经网络"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "机器学习是让计算机从数据里自己总结规律、不靠人逐条写规则的一类方法。深度学习是其中使用多层神经网络的一支，今天的大模型都属于深度学习。对做 GEO 的人，它说明 AI 的回答和搜索排序是从数据里学出来的，没有一张可以照着填的规则表。",
+      "url": "https://geoxuexi.cn/glossary/machine-learning/"
     },
     {
       "slug": "machine-unlearning",
@@ -1767,6 +1846,26 @@
       "url": "https://geoxuexi.cn/glossary/case-study/"
     },
     {
+      "slug": "cross-lingual-retrieval",
+      "name": "跨语言检索与语言偏好",
+      "en": "Cross-lingual Retrieval",
+      "aliases": [
+        "跨语言检索",
+        "跨语种检索",
+        "多语言检索",
+        "语言偏好",
+        "多语言 RAG",
+        "Language Preference",
+        "CLIR"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "跨语言检索指用一种语言提问、检索出另一种语言的资料。2025 年的一项研究发现，多语言 RAG 系统里的检索器偏向资源丰富的语言和与提问相同的语言。对做出海 GEO 的人，它意味着只有中文内容的品牌，在外语提问里很难被检索到。",
+      "url": "https://geoxuexi.cn/glossary/cross-lingual-retrieval/"
+    },
+    {
       "slug": "dark-traffic-utm",
       "name": "来源不明流量与 UTM",
       "en": "Dark Traffic & UTM",
@@ -2113,6 +2212,26 @@
       "url": "https://geoxuexi.cn/glossary/content-audit/"
     },
     {
+      "slug": "ai-content-licensing",
+      "name": "内容授权与按抓取付费",
+      "en": "Content Licensing & Pay per Crawl",
+      "aliases": [
+        "内容授权",
+        "内容授权合作",
+        "按抓取付费",
+        "Pay per crawl",
+        "Pay-per-crawl",
+        "HTTP 402",
+        "AI 内容许可"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "内容授权指 AI 公司和内容方签约取得使用内容的许可，比如 OpenAI 在 2024 年 5 月与新闻集团达成的多年合作。按抓取付费是 Cloudflare 在 2025 年 7 月推出的机制，网站可以对 AI 爬虫的每次抓取标价，用 HTTP 402 状态码回应没有付费的请求。两者都在改变“网页默认免费给 AI 抓”的局面。",
+      "url": "https://geoxuexi.cn/glossary/ai-content-licensing/"
+    },
+    {
       "slug": "content-decay",
       "name": "内容衰减",
       "en": "Content Decay",
@@ -2225,6 +2344,25 @@
       "url": "https://geoxuexi.cn/glossary/learning-to-rank/"
     },
     {
+      "slug": "preference-manipulation",
+      "name": "偏好操纵攻击",
+      "en": "Preference Manipulation Attack",
+      "aliases": [
+        "偏好操纵",
+        "Preference Manipulation",
+        "对抗性 SEO",
+        "Adversarial SEO",
+        "策略性文本序列",
+        "推荐操纵"
+      ],
+      "domain": "ai",
+      "category": "合规",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "偏好操纵攻击是一类针对 AI 搜索和 AI 助手的攻击：在网页或插件说明里写入专门设计的内容，诱导大模型在多个候选里偏向攻击者，推荐他的产品、贬低对手。这个名称出自 2024 年的论文《Adversarial Search Engine Optimization for Large Language Models》，作者在必应和 Perplexity 上做了演示。",
+      "url": "https://geoxuexi.cn/glossary/preference-manipulation/"
+    },
+    {
       "slug": "query-types",
       "name": "品牌词、品类词、需求词",
       "aliases": [
@@ -2276,6 +2414,24 @@
       "kind": "jargon",
       "definition": "品牌共现是指你的品牌名和别的品牌、品类词、场景词出现在同一篇内容或同一个 AI 回答里。这是从英文 SEO 圈的 co-occurrence、co-mention 借来的行业俗称，没有权威定义。它能告诉你 AI 把你归在哪一类、和谁放在一起比。",
       "url": "https://geoxuexi.cn/glossary/brand-co-occurrence/"
+    },
+    {
+      "slug": "brand-bias",
+      "name": "品牌偏见",
+      "en": "Brand Bias",
+      "aliases": [
+        "品牌偏好",
+        "大牌偏好",
+        "品牌偏向",
+        "原产国效应",
+        "Country-of-Origin Effect"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "品牌偏见指大模型在评价和推荐品牌时表现出的系统性倾向。2024 年发表在 EMNLP 的一项研究测了 4 个模型，发现它们更多把正面属性和全球品牌联系在一起、把负面属性和本地品牌联系在一起；当提问里写明用户所在国家时，4 个模型里有 3 个转而更多推荐当地品牌。",
+      "url": "https://geoxuexi.cn/glossary/brand-bias/"
     },
     {
       "slug": "brand-fact-sheet",
@@ -2721,6 +2877,26 @@
       "url": "https://geoxuexi.cn/glossary/entity-hijacking/"
     },
     {
+      "slug": "entity-linking",
+      "name": "实体识别与实体链接",
+      "en": "Entity Linking",
+      "aliases": [
+        "实体链接",
+        "命名实体识别",
+        "NER",
+        "实体识别",
+        "Entity Linking",
+        "实体链指",
+        "Named Entity Recognition"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "实体链接是把文本里提到的名字对应到知识库里某一个确定对象的技术，比如判断一句话里的“苹果”指的是苹果公司。它通常先为名字找出候选对象，再结合上下文选出最合适的一个。对做 GEO 的人，AI 能不能把网上各处提到你的内容算到同一个品牌头上，取决于这一步。",
+      "url": "https://geoxuexi.cn/glossary/entity-linking/"
+    },
+    {
       "slug": "entity-knowledge-graph",
       "name": "实体与知识图谱",
       "en": "Entity & Knowledge Graph",
@@ -2775,6 +2951,25 @@
       "kind": "sourced",
       "definition": "术语表页是网站上集中解释专业名词的页面，通常一个词一页，再配一个总目录。schema.org 为它准备了两个类型：DefinedTerm 表示一个有正式定义的词，DefinedTermSet 表示一组这样的词。对做 GEO 的人，它是回答“某某是什么”这类问题的现成材料，写得准确就容易被 AI 当作定义的出处。",
       "url": "https://geoxuexi.cn/glossary/glossary-page/"
+    },
+    {
+      "slug": "data-voids",
+      "name": "数据空白",
+      "en": "Data Voids",
+      "aliases": [
+        "数据真空",
+        "信息空白",
+        "内容空白",
+        "Data Void",
+        "搜索空白",
+        "数据空洞"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "数据空白指搜索引擎上结果很少或几乎没有结果的查询。这个词由 Michael Golebiewski 在 2018 年提出，他和 danah boyd 在 Data & Society 的报告里分析了这类空白怎样被人利用。对做 GEO 的人，它解释了冷门问题上少量内容就能左右 AI 回答的原因，也提醒品牌自己的空白可能被别人填上。",
+      "url": "https://geoxuexi.cn/glossary/data-voids/"
     },
     {
       "slug": "digital-pr",
@@ -3081,6 +3276,24 @@
       "kind": "sourced",
       "definition": "提示词是用户或开发者交给大模型的输入文字，包括问题、要求、背景材料和示例，模型根据它生成回答。把指令写得让模型稳定地产出合格结果，叫提示词工程。对做 GEO 的人来说，客户向 AI 提的每一个问题都是一条提示词，测量和写内容都从它出发。",
       "url": "https://geoxuexi.cn/glossary/prompt/"
+    },
+    {
+      "slug": "prompt-sensitivity",
+      "name": "提示词敏感性",
+      "en": "Prompt Sensitivity",
+      "aliases": [
+        "提示敏感性",
+        "Prompt 敏感性",
+        "措辞敏感性",
+        "格式敏感性",
+        "Prompt Brittleness"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "提示词敏感性指大模型的输出会随提示词的细小变化而明显改变，包括措辞、格式这些不影响意思的改动。2023 年的一项研究发现，只改提示词的排版格式，同一个模型在同一任务上的准确率最多相差 76 个百分点。对做 GEO 的人，它是“同一个需求要测多种问法”的研究依据。",
+      "url": "https://geoxuexi.cn/glossary/prompt-sensitivity/"
     },
     {
       "slug": "bounce-rate",
@@ -4252,6 +4465,26 @@
       "url": "https://geoxuexi.cn/glossary/data-poisoning/"
     },
     {
+      "slug": "semantic-html",
+      "name": "语义化 HTML",
+      "en": "Semantic HTML",
+      "aliases": [
+        "语义化标签",
+        "HTML 语义化",
+        "语义标签",
+        "Semantic HTML",
+        "HTML5 语义元素",
+        "main 标签",
+        "article 标签"
+      ],
+      "domain": "seo",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "语义化 HTML 指用含义明确的标签来组织网页：用 main 标出页面的主要内容，用 article 标出一篇独立的文章，用 nav 标出导航，少用没有含义的 div。HTML 标准对这些元素各有定义。对做 GEO 的人，它让读网页的程序更容易把正文和导航、页脚分开。",
+      "url": "https://geoxuexi.cn/glossary/semantic-html/"
+    },
+    {
       "slug": "semantic-vs-keyword-search",
       "name": "语义检索与关键词检索",
       "en": "Semantic vs. Keyword Search",
@@ -4326,6 +4559,25 @@
       "kind": "sourced",
       "definition": "原子事实是只包含一条信息、可以单独判断对错的最小陈述。FActScore 是 2023 年 5 月提出的一种评估方法：把 AI 生成的长文拆成原子事实，再计算其中有多少条能被可靠的资料支持。对做 GEO 的人，它提供了一种检查 AI 说法准不准的思路：逐条核对，不整段打分。",
       "url": "https://geoxuexi.cn/glossary/atomic-facts/"
+    },
+    {
+      "slug": "impressions",
+      "name": "展现量",
+      "en": "Impressions",
+      "aliases": [
+        "展现",
+        "展示次数",
+        "展现次数",
+        "曝光量",
+        "Impressions",
+        "搜索展现量"
+      ],
+      "domain": "seo",
+      "category": "指标与测量",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "展现量是你的链接在搜索结果里出现、被用户看到或可能看到的次数。在 Google Search Console 里，链接出现在当前结果页上一般就计一次展现，不要求用户滚动到它。AI 概览和 AI 模式里出现的链接也按同样的规则计入。点击量除以展现量就是点击率。",
+      "url": "https://geoxuexi.cn/glossary/impressions/"
     },
     {
       "slug": "position-holding",
@@ -4420,6 +4672,28 @@
       "url": "https://geoxuexi.cn/glossary/long-tail-knowledge/"
     },
     {
+      "slug": "precision-recall",
+      "name": "召回率与精确率",
+      "en": "Precision and Recall",
+      "aliases": [
+        "召回率",
+        "精确率",
+        "查全率",
+        "查准率",
+        "召回",
+        "Recall",
+        "Precision",
+        "F1",
+        "F 值"
+      ],
+      "domain": "search",
+      "category": "搜索引擎原理",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "召回率是所有相关内容里被找出来的比例，精确率是找出来的内容里确实相关的比例。两者此消彼长：多找一些，召回率上升，精确率通常下降。它们是评价检索系统最基础的两个指标。对做 GEO 的人，AI 检索资料时先求全、再求准，你的内容要依次过这两关。",
+      "url": "https://geoxuexi.cn/glossary/precision-recall/"
+    },
+    {
       "slug": "content-extraction",
       "name": "正文提取",
       "en": "Main Content Extraction",
@@ -4438,6 +4712,28 @@
       "kind": "sourced",
       "definition": "正文提取是程序读网页时的一步处理：从整页 HTML 里找出主要内容，去掉导航、页头、页脚、广告这些每页都重复的部分，得到一份干净的文字。开源工具 Trafilatura 的论文把它概括为保留想要的内容、丢弃其余部分。AI 读到的是提取之后的文字，没被算进正文的信息可能根本到不了模型面前。",
       "url": "https://geoxuexi.cn/glossary/content-extraction/"
+    },
+    {
+      "slug": "topic-cluster",
+      "name": "支柱页与主题集群",
+      "en": "Topic Cluster",
+      "aliases": [
+        "主题集群",
+        "支柱页",
+        "支柱页面",
+        "Pillar Page",
+        "Topic Cluster",
+        "内容集群",
+        "中心辐射模型",
+        "Hub and Spoke",
+        "内容中心"
+      ],
+      "domain": "seo",
+      "category": "内容与渠道",
+      "level": "mid",
+      "kind": "jargon",
+      "definition": "主题集群是一种组织内容的方式：围绕一个主题写一个总览性的支柱页，再写多篇各讲一个细分问题的集群页，页面之间用内链互相连接。这是行业俗称，没有权威定义，说法出自 HubSpot 的内容团队。对做 GEO 的人，它是把一份问题清单变成网站结构的常用办法。",
+      "url": "https://geoxuexi.cn/glossary/topic-cluster/"
     },
     {
       "slug": "knowledge-conflict",
@@ -4758,6 +5054,24 @@
       "url": "https://geoxuexi.cn/glossary/organic-traffic/"
     },
     {
+      "slug": "nlp",
+      "name": "自然语言处理（NLP）",
+      "en": "Natural Language Processing",
+      "aliases": [
+        "NLP",
+        "自然语言处理",
+        "自然语言理解",
+        "NLU",
+        "计算语言学"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "intro",
+      "kind": "sourced",
+      "definition": "自然语言处理（NLP）是研究怎样让计算机处理人类语言的技术领域，包括切分词语、识别实体、判断情感、翻译、检索和生成文本等任务。大模型是它目前最主要的成果。对做 GEO 的人，AI 读你的网页、理解用户的问题、写出回答，每一步都是一项 NLP 任务。",
+      "url": "https://geoxuexi.cn/glossary/nlp/"
+    },
+    {
       "slug": "mmr",
       "name": "最大边际相关（MMR）",
       "en": "Maximal Marginal Relevance",
@@ -4999,6 +5313,27 @@
       "kind": "sourced",
       "definition": "AI 生成内容检测是用程序判断一段文字、一张图片是否由 AI 生成的技术，给出的是一个概率，会把人写的判成 AI 写的，也会漏掉 AI 写的。OpenAI 自己的文本检测器因准确率低，在 2023 年 7 月停用。做 GEO 的人不必围着“AI 率”改稿，把力气放在核对事实上。",
       "url": "https://geoxuexi.cn/glossary/ai-content-detection/"
+    },
+    {
+      "slug": "content-signals",
+      "name": "AI 使用偏好信号（Content Signals）",
+      "en": "Content Signals",
+      "aliases": [
+        "Content Signals",
+        "Content-Signal",
+        "内容信号",
+        "AI 偏好信号",
+        "AIPREF",
+        "AI Preferences",
+        "ai-input",
+        "ai-train"
+      ],
+      "domain": "ai",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "AI 使用偏好信号是网站写给爬虫的声明，说明内容被抓取之后可以用于哪些用途，通常分三类：建搜索索引、作为 AI 回答的输入、训练模型。Cloudflare 在 2025 年 9 月推出了写在 robots.txt 里的 Content Signals，IETF 的 AIPREF 工作组正在起草对应的标准词汇。这类信号是意愿声明，没有技术强制力。",
+      "url": "https://geoxuexi.cn/glossary/content-signals/"
     },
     {
       "slug": "ai-search",
@@ -5723,6 +6058,23 @@
       "url": "https://geoxuexi.cn/glossary/llms-txt/"
     },
     {
+      "slug": "markdown-for-agents",
+      "name": "Markdown for Agents",
+      "aliases": [
+        "给智能体的 Markdown",
+        "Markdown 内容协商",
+        "Accept: text/markdown",
+        "text/markdown",
+        "Markdown 版网页"
+      ],
+      "domain": "ai",
+      "category": "网站技术",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "Markdown for Agents 是 Cloudflare 在 2026 年 2 月推出的功能：AI 智能体请求网页时在请求头里声明想要 Markdown，服务器就把 HTML 实时转成 Markdown 返回，去掉导航、脚本和样式。Cloudflare 以自己的一篇博客为例，HTML 版约 16,180 个 Token，转成 Markdown 后约 3,150 个，少了约 80%。",
+      "url": "https://geoxuexi.cn/glossary/markdown-for-agents/"
+    },
+    {
       "slug": "mcp",
       "name": "MCP",
       "en": "Model Context Protocol",
@@ -5953,6 +6305,25 @@
       "url": "https://geoxuexi.cn/glossary/token/"
     },
     {
+      "slug": "top-k",
+      "name": "Top-K（取前 K 条）",
+      "en": "Top-K",
+      "aliases": [
+        "Top-K",
+        "top-k",
+        "TopK",
+        "前 K 条",
+        "取前 K 个",
+        "Top-K 检索"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "Top-K 指检索系统按相关度排序后，只取排在最前面的 K 条结果交给下一步，其余的丢掉。RAG 的原始论文里，模型训练时每次只取前 5 或 10 个文档片段。对做 GEO 的人，它意味着被收录还不够，内容要排进前 K 条才有机会被 AI 读到。",
+      "url": "https://geoxuexi.cn/glossary/top-k/"
+    },
+    {
       "slug": "transformer",
       "name": "Transformer",
       "aliases": [
@@ -5988,6 +6359,22 @@
       "kind": "sourced",
       "definition": "URL 规范是指网址的写法要符合统一的语法标准，并且简短、可读、稳定、一份内容只对应一个网址。语法由 2005 年的 RFC 3986 规定，写法上的要求见各搜索引擎的文档，例如 Google 建议用看得懂的词、用连字符分隔。对 GEO 来说，网址是 AI 引用你时给出的地址，也是你统计引用的单位。",
       "url": "https://geoxuexi.cn/glossary/url-structure/"
+    },
+    {
+      "slug": "webmcp",
+      "name": "WebMCP",
+      "aliases": [
+        "Web MCP",
+        "Web Model Context Protocol",
+        "网页模型上下文协议",
+        "网页工具接口"
+      ],
+      "domain": "ai",
+      "category": "网站技术",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "WebMCP 是一项还在草案阶段的浏览器接口提案，让网页用 JavaScript 把自己的功能登记成“工具”，供 AI 智能体直接调用，不用再模拟人去点按钮、填表单。草案由 W3C 的 Web 机器学习社区组维护，编辑来自微软和谷歌，目前不是 W3C 标准。Chrome 从 149 版起做来源试用。",
+      "url": "https://geoxuexi.cn/glossary/webmcp/"
     },
     {
       "slug": "ymyl",
