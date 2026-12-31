@@ -8,7 +8,7 @@ import { join } from 'node:path';
 const dir = process.argv[2];
 if (!dir) { console.error('用法：node scripts/build.mjs <glossary 目录>'); process.exit(1); }
 const ROOT = new URL('..', import.meta.url).pathname;
-const SITE = 'https://geoxuexi.net';
+const SITE = 'https://geoxuexi.cn';
 const DOMAINS = { geo: 'GEO', seo: 'SEO', search: '搜索引擎', ai: 'AI 技术' };
 const LEVELS = { intro: '入门', mid: '中级', adv: '高级' };
 const KINDS = { sourced: '有出处', house: '无统一口径', jargon: '行业俗称' };
@@ -56,7 +56,7 @@ const md = `<div align="center">
 [![更新](https://img.shields.io/badge/更新-${latest.replace(/-/g, '--')}-16a34a)](${SITE}/glossary/)
 [![目标](https://img.shields.io/badge/目标-300_个-f59e0b)](#这是什么)
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-64748b)](LICENSE)
-[![网站](https://img.shields.io/badge/网站-geoxuexi.net-0ea5e9)](${SITE}/)
+[![网站](https://img.shields.io/badge/网站-geoxuexi.cn-0ea5e9)](${SITE}/)
 
 [全部词条](${SITE}/glossary/) · [7 天免费课](${SITE}/start/) · [AI 引用榜](${SITE}/data/) · [提词条建议](../../issues/new/choose)
 
@@ -99,7 +99,7 @@ ${terms.filter((t) => t.category === c).map((t) => `| [**${t.name.replace(/\|/g,
 
 ## 引用与许可
 
-内容采用 [CC BY-NC 4.0](LICENSE)：可以转载和改编，需注明“来源：GEO学习网（geoxuexi.net）”并附词条链接，不得用于商业用途。
+内容采用 [CC BY-NC 4.0](LICENSE)：可以转载和改编，需注明“来源：GEO学习网（geoxuexi.cn）”并附词条链接，不得用于商业用途。
 
 ---
 
