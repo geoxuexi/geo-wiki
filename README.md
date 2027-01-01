@@ -4,8 +4,8 @@
 
 **GEO（生成式引擎优化）中文术语词典：每个词一句话讲清楚，并标明出处**
 
-[![词条](https://img.shields.io/badge/词条-343-2563eb)](https://geoxuexi.cn/glossary/)
-[![更新](https://img.shields.io/badge/更新-2026--12--31-16a34a)](https://geoxuexi.cn/glossary/)
+[![词条](https://img.shields.io/badge/词条-350-2563eb)](https://geoxuexi.cn/glossary/)
+[![更新](https://img.shields.io/badge/更新-2027--01--01-16a34a)](https://geoxuexi.cn/glossary/)
 [![目标](https://img.shields.io/badge/目标-300_个-f59e0b)](#这是什么)
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-64748b)](LICENSE)
 [![网站](https://img.shields.io/badge/网站-geoxuexi.cn-0ea5e9)](https://geoxuexi.cn/)
@@ -16,7 +16,7 @@
 
 ## 这是什么
 
-GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 343 个词条，目标 300 个，每天更新。
+GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐个解释清楚：GEO、SEO、搜索引擎、AI 技术四个领域，目前 350 个词条，目标 300 个，每天更新。
 
 本仓库只放**词条名、一句话定义和链接**。完整的解释（例子、和 GEO 有什么关系、容易混淆的地方、参考来源）在 [GEO学习网](https://geoxuexi.cn/glossary/) 的词条页，点词条名就能打开。
 
@@ -31,7 +31,7 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 ## 目录
 
 - [基础概念](#基础概念)（8）
-- [AI 怎么回答](#ai-怎么回答)（38）
+- [AI 怎么回答](#ai-怎么回答)（42）
 - [网站技术](#网站技术)（22）
 - [内容与渠道](#内容与渠道)（63）
 - [指标与测量](#指标与测量)（54）
@@ -39,9 +39,9 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 - [合规](#合规)（24）
 - [SEO 基础](#seo-基础)（38）
 - [搜索引擎原理](#搜索引擎原理)（25）
-- [AI 模型与应用](#ai-模型与应用)（40）
+- [AI 模型与应用](#ai-模型与应用)（43）
 
-按领域：GEO 160 · SEO 60 · 搜索引擎 41 · AI 技术 82
+按领域：GEO 160 · SEO 60 · 搜索引擎 41 · AI 技术 89
 
 ## 基础概念
 
@@ -65,12 +65,14 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**抽取式摘要与生成式摘要**](https://geoxuexi.cn/glossary/summarization/) | Extractive and Abstractive Summarization、抽取式摘要、生成式摘要 | 抽取式摘要是从原文里挑出几句原话拼成摘要，生成式摘要是读懂原文后用新的句子重写。 | 中级 | 有出处 |
 | [**多模态搜索**](https://geoxuexi.cn/glossary/multimodal-search/) | Multimodal Search、多模态检索、以图搜图 | 多模态搜索是用文字以外的输入（图片、语音、视频）来搜索，或者让搜索结果同时包含文字、图片和视频的搜索方式。 | 中级 | 有出处 |
 | [**多跳问题**](https://geoxuexi.cn/glossary/multi-hop-question/) | Multi-hop Question、多跳问题、多跳问答 | 多跳问题是需要把两份以上资料里的信息连起来才能回答的问题，每连接一次叫一跳。 | 高级 | 有出处 |
+| [**观点摘要（评价摘要）**](https://geoxuexi.cn/glossary/opinion-summarization/) | Opinion Summarization、评价摘要、评论摘要 | 观点摘要是把大量用户评价自动归纳成一小段总结的技术，通常按产品的各个方面整理出多数人的看法。 | 中级 | 有出处 |
 | [**拒答**](https://geoxuexi.cn/glossary/abstention/) | Abstention、拒答、拒绝回答 | 拒答是大模型拒绝回答，或者只给出有保留的回答的行为。 | 中级 | 有出处 |
 | [**开放域问答**](https://geoxuexi.cn/glossary/open-domain-qa/) | Open-Domain Question Answering、开放域问答、开放领域问答 | 开放域问答是不限定话题、也不事先给定资料，由系统自己从一个大型文本库里找出相关内容再给出答案的任务。 | 中级 | 有出处 |
 | [**跨语言检索与语言偏好**](https://geoxuexi.cn/glossary/cross-lingual-retrieval/) | Cross-lingual Retrieval、跨语言检索、跨语种检索 | 跨语言检索指用一种语言提问、检索出另一种语言的资料。 | 高级 | 有出处 |
 | [**来源偏见（Source Bias）**](https://geoxuexi.cn/glossary/source-bias/) | Source Bias、信源偏见、AI 生成内容偏好 | 来源偏见是指基于神经网络的检索模型在人写的文档和大模型生成的文档之间，倾向于把后者排得更靠前。 | 高级 | 有出处 |
 | [**联网搜索**](https://geoxuexi.cn/glossary/web-search/) | 联网模式、联网功能 | 联网搜索是 AI 在回答之前先上网查资料的功能。 | 入门 | 有出处 |
 | [**品牌偏见**](https://geoxuexi.cn/glossary/brand-bias/) | Brand Bias、品牌偏好、大牌偏好 | 品牌偏见指大模型在评价和推荐品牌时表现出的系统性倾向。 | 中级 | 有出处 |
+| [**去语境化**](https://geoxuexi.cn/glossary/decontextualization/) | Decontextualization、去上下文化、句子独立化 | 去语境化是把一句话连同它的上下文一起拿来改写，让这句话单独拿出来也能读懂，同时意思不变。 | 中级 | 有出处 |
 | [**深度思考与深度研究**](https://geoxuexi.cn/glossary/deep-thinking-deep-research/) | Thinking Mode / Deep Research、深度思考、深度研究 | 深度思考是模型在给出回答之前先写出一段推理过程的模式；深度研究是 AI 自己分多步上网查资料、读几十上百个网页、最后写成带引用的报告的功能。 | 入门 | 有出处 |
 | [**实体识别与实体链接**](https://geoxuexi.cn/glossary/entity-linking/) | Entity Linking、实体链接、命名实体识别 | 实体链接是把文本里提到的名字对应到知识库里某一个确定对象的技术，比如判断一句话里的“苹果”指的是苹果公司。 | 中级 | 有出处 |
 | [**实体与知识图谱**](https://geoxuexi.cn/glossary/entity-knowledge-graph/) | Entity & Knowledge Graph、实体、知识图谱 | 实体是现实中一个可以单独指认的对象，比如一家公司、一个人、一个地点；知识图谱是把大量实体和它们之间的关系存成一张网的数据库。 | 中级 | 有出处 |
@@ -89,6 +91,8 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**忠实度（Faithfulness）**](https://geoxuexi.cn/glossary/faithfulness/) | Faithfulness、忠实性、事实一致性 | 忠实度是衡量 AI 回答里的每一句说法能不能从它拿到的资料中推出来的指标。 | 高级 | 有出处 |
 | [**重排**](https://geoxuexi.cn/glossary/rerank/) | Rerank、重排序、二次排序 | 重排是 AI 搜到一批网页后，按与问题的相关程度重新排序、只留下前几名的步骤。 | 中级 | 有出处 |
 | [**追问**](https://geoxuexi.cn/glossary/follow-up-question/) | Follow-up Question、追问建议、推荐追问 | 追问是 AI 在回答末尾给出的后续问题建议，或用户在同一个对话里接着问的下一个问题。 | 入门 | 行业俗称 |
+| [**自洽性**](https://geoxuexi.cn/glossary/self-consistency/) | Self-Consistency、自一致性、自我一致性 | 自洽性是让模型对同一个问题独立回答多次，再看这些回答是否一致的方法。 | 高级 | 有出处 |
+| [**自然语言推理（文本蕴含）**](https://geoxuexi.cn/glossary/natural-language-inference/) | Natural Language Inference、NLI、文本蕴含 | 自然语言推理是给模型两句话，让它判断前一句能否推出后一句，结果分为蕴含、矛盾、中立三类，也叫文本蕴含识别。 | 高级 | 有出处 |
 | [**AI 概览与 AI 模式**](https://geoxuexi.cn/glossary/ai-overviews/) | AI Overviews & AI Mode、AI Overviews、AI Mode | AI 概览（AI Overviews）是 Google 在搜索结果页顶部给出的一段 AI 生成的回答，附带来源链接；AI 模式（AI Mode）是 Google 搜索里一个单独的对话式入口。 | 入门 | 有出处 |
 | [**AI 幻觉**](https://geoxuexi.cn/glossary/ai-hallucination/) | Hallucination、大模型幻觉、AI 编造 | AI 幻觉指大模型生成了看似合理、实际没有依据或与事实不符的内容。 | 入门 | 有出处 |
 | [**AI 回答里的广告**](https://geoxuexi.cn/glossary/ai-answer-ads/) | AI 广告、AI 搜索广告 | AI 回答里的广告，是 AI 产品在回答旁边或下方展示的、由广告主付费的推广内容，有明确的“广告”或“赞助”标识，和 AI 自己组织的回答分开。 | 入门 | 有出处 |
@@ -417,9 +421,12 @@ GEO 行业的术语和黑话很多，说法又互相打架。这里把它们逐�
 | [**相似度**](https://geoxuexi.cn/glossary/similarity/) | Similarity、余弦相似度、语义相似度 | 相似度是衡量两个向量有多接近的一个分数，最常用的是余弦相似度：看两个向量的方向差多少，方向一致得 1，毫不相干接近 0。 | 高级 | 有出处 |
 | [**向量数据库**](https://geoxuexi.cn/glossary/vector-database/) | Vector Database、向量库、向量存储 | 向量数据库是专门存储向量、并能快速找出与某个向量最接近的若干条记录的数据库。 | 高级 | 有出处 |
 | [**向量与嵌入**](https://geoxuexi.cn/glossary/embedding/) | Embedding、嵌入、向量 | 嵌入是把一个词、一段话转换成一串数字（向量）的做法，意思相近的文字，转换出来的向量距离也近。 | 中级 | 有出处 |
+| [**训练数据记忆**](https://geoxuexi.cn/glossary/memorization/) | Memorization、模型记忆、记忆化 | 训练数据记忆是指大模型把训练时读过的某段文字原样记在参数里，并能在生成时逐字写出来。 | 高级 | 有出处 |
 | [**用大模型当评委（LLM-as-a-Judge）**](https://geoxuexi.cn/glossary/llm-as-a-judge/) | LLM-as-a-Judge、大模型评委、模型评审 | 用大模型当评委，是指让一个能力强的大模型代替人去评判另一段 AI 回答的好坏。 | 高级 | 有出处 |
 | [**预训练**](https://geoxuexi.cn/glossary/pretraining/) | Pre-training、预训练模型、预训练语料 | 预训练是大模型在投入使用前，用海量没有人工标注的文字先训练一遍的阶段，模型的语言能力和常识都在这一步形成。 | 中级 | 有出处 |
+| [**知识编辑（模型编辑）**](https://geoxuexi.cn/glossary/knowledge-editing/) | Knowledge Editing、模型编辑、知识编辑 | 知识编辑是不重新训练整个模型、只改动一小部分参数，让模型对某一条事实给出新答案的技术。 | 高级 | 有出处 |
 | [**知识库**](https://geoxuexi.cn/glossary/knowledge-base/) | Knowledge Base、企业知识库、AI 知识库 | 知识库是整理好、建了索引、供 AI 在回答前检索的一批资料，通常是企业自己的文档。 | 入门 | 有出处 |
+| [**知识探测**](https://geoxuexi.cn/glossary/knowledge-probing/) | Knowledge Probing、知识探针、探测 | 知识探测是不给模型任何参考资料，用填空或提问的方式，检查它的参数里存了哪些事实。 | 高级 | 有出处 |
 | [**智能体**](https://geoxuexi.cn/glossary/agent/) | AI Agent、Agent、AI Agent | 智能体是让大模型自己决定步骤、反复调用工具，直到把一项任务做完的 AI 系统，英文叫 Agent。 | 入门 | 有出处 |
 | [**智能体购物**](https://geoxuexi.cn/glossary/agentic-commerce/) | Agentic Commerce、智能体商务、代理式电商 | 智能体购物是指用户在和 AI 的对话里完成挑选、比较和下单，由 AI 代用户向商家发起交易。 | 中级 | 有出处 |
 | [**自然语言处理（NLP）**](https://geoxuexi.cn/glossary/nlp/) | Natural Language Processing、NLP、自然语言处理 | 自然语言处理（NLP）是研究怎样让计算机处理人类语言的技术领域，包括切分词语、识别实体、判断情感、翻译、检索和生成文本等任务。 | 入门 | 有出处 |

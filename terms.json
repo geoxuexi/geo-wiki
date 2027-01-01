@@ -2,8 +2,8 @@
   "name": "GEO 百科",
   "source": "https://geoxuexi.cn/glossary/",
   "license": "CC BY-NC 4.0",
-  "updated": "2026-12-31",
-  "count": 343,
+  "updated": "2027-01-01",
+  "count": 350,
   "domains": {
     "geo": "GEO",
     "seo": "SEO",
@@ -1383,6 +1383,27 @@
       "url": "https://geoxuexi.cn/glossary/keyword-research/"
     },
     {
+      "slug": "opinion-summarization",
+      "name": "观点摘要（评价摘要）",
+      "en": "Opinion Summarization",
+      "aliases": [
+        "评价摘要",
+        "评论摘要",
+        "口碑摘要",
+        "AI 评价总结",
+        "观点挖掘",
+        "Opinion Summarization",
+        "Review Summarization",
+        "方面级情感分析"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "观点摘要是把大量用户评价自动归纳成一小段总结的技术，通常按产品的各个方面整理出多数人的看法。2004 年的一篇论文提出了按产品特征汇总好评差评的做法。2023 年 8 月，亚马逊开始在商品页展示由生成式 AI 写的评价要点。AI 回答“这家怎么样”时做的也是这件事。",
+      "url": "https://geoxuexi.cn/glossary/opinion-summarization/"
+    },
+    {
       "slug": "official-site",
       "name": "官网",
       "en": "Official Website",
@@ -2616,6 +2637,26 @@
       "kind": "house",
       "definition": "情感倾向是 AI 提到你的回答里，对你的态度是正面、中性还是负面。行业里没有统一算法，多数工具用模型自动打分。GEO学习网的算法：人工把每个提到你的回答归入正面、中性、负面三类，按 AI 分开算各占多少，负面回答逐条记下原话和来源。",
       "url": "https://geoxuexi.cn/glossary/sentiment/"
+    },
+    {
+      "slug": "decontextualization",
+      "name": "去语境化",
+      "en": "Decontextualization",
+      "aliases": [
+        "去上下文化",
+        "句子独立化",
+        "脱离上下文",
+        "Decontextualization",
+        "命题",
+        "Proposition",
+        "自包含句子"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "mid",
+      "kind": "sourced",
+      "definition": "去语境化是把一句话连同它的上下文一起拿来改写，让这句话单独拿出来也能读懂，同时意思不变。2021 年 2 月的一篇论文定义了这项任务。AI 从网页里取走的常常只是一句或一段，句子自己带不带主语和限定条件，决定了它被取走后还剩多少意思。",
+      "url": "https://geoxuexi.cn/glossary/decontextualization/"
     },
     {
       "slug": "deduplication",
@@ -4079,6 +4120,26 @@
       "url": "https://geoxuexi.cn/glossary/buying-guide/"
     },
     {
+      "slug": "memorization",
+      "name": "训练数据记忆",
+      "en": "Memorization",
+      "aliases": [
+        "模型记忆",
+        "记忆化",
+        "逐字记忆",
+        "训练数据提取",
+        "Memorization",
+        "Training Data Extraction",
+        "背诵"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "训练数据记忆是指大模型把训练时读过的某段文字原样记在参数里，并能在生成时逐字写出来。2020 年 12 月的一项研究从 GPT-2 里提取出数百段训练数据原文。2022 年的研究发现，一段文字在训练数据里重复得越多，被模型原样写出的概率上升得越快。",
+      "url": "https://geoxuexi.cn/glossary/memorization/"
+    },
+    {
       "slug": "training-data-cutoff",
       "name": "训练数据与知识截止",
       "en": "Training Data & Knowledge Cutoff",
@@ -4736,6 +4797,26 @@
       "url": "https://geoxuexi.cn/glossary/topic-cluster/"
     },
     {
+      "slug": "knowledge-editing",
+      "name": "知识编辑（模型编辑）",
+      "en": "Knowledge Editing",
+      "aliases": [
+        "模型编辑",
+        "知识编辑",
+        "Model Editing",
+        "Knowledge Editing",
+        "ROME",
+        "事实编辑",
+        "改模型"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "知识编辑是不重新训练整个模型、只改动一小部分参数，让模型对某一条事实给出新答案的技术。2022 年 2 月的 ROME 论文在模型中间层找到了存放事实关联的位置，并演示了逐条改写。它需要直接修改模型参数，只有持有模型的一方做得到。",
+      "url": "https://geoxuexi.cn/glossary/knowledge-editing/"
+    },
+    {
       "slug": "knowledge-conflict",
       "name": "知识冲突",
       "en": "Knowledge Conflict",
@@ -4772,6 +4853,26 @@
       "kind": "sourced",
       "definition": "知识库是整理好、建了索引、供 AI 在回答前检索的一批资料，通常是企业自己的文档。它是 RAG 的资料那一端：2020 年提出 RAG 的论文把这部分叫作模型参数之外的记忆。企业自建的知识库只服务自己的应用，公开的 AI 助手联网时查的是整个互联网，没有可以替它上传资料的公共知识库。",
       "url": "https://geoxuexi.cn/glossary/knowledge-base/"
+    },
+    {
+      "slug": "knowledge-probing",
+      "name": "知识探测",
+      "en": "Knowledge Probing",
+      "aliases": [
+        "知识探针",
+        "探测",
+        "模型知识探测",
+        "Knowledge Probing",
+        "LAMA",
+        "完形填空探测",
+        "闭卷测试"
+      ],
+      "domain": "ai",
+      "category": "AI 模型与应用",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "知识探测是不给模型任何参考资料，用填空或提问的方式，检查它的参数里存了哪些事实。2019 年 9 月的 LAMA 研究用“但丁出生在＿＿”这样的填空题测试了 BERT 等模型。做 GEO 时关掉联网问 AI 认不认识你的品牌，做的就是一次知识探测。",
+      "url": "https://geoxuexi.cn/glossary/knowledge-probing/"
     },
     {
       "slug": "question-kinds",
@@ -5035,6 +5136,25 @@
       "url": "https://geoxuexi.cn/glossary/self-media-account/"
     },
     {
+      "slug": "self-consistency",
+      "name": "自洽性",
+      "en": "Self-Consistency",
+      "aliases": [
+        "自一致性",
+        "自我一致性",
+        "多次采样一致性",
+        "Self-Consistency",
+        "SelfCheckGPT",
+        "多数投票"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "自洽性是让模型对同一个问题独立回答多次，再看这些回答是否一致的方法。2022 年 3 月的一篇论文用它提高推理题的正确率：多次作答后取出现最多的答案。2023 年的 SelfCheckGPT 用同样的思路检测幻觉：模型真正知道的事实，多次回答里会反复出现。",
+      "url": "https://geoxuexi.cn/glossary/self-consistency/"
+    },
+    {
       "slug": "organic-traffic",
       "name": "自然流量",
       "en": "Organic Traffic",
@@ -5070,6 +5190,26 @@
       "kind": "sourced",
       "definition": "自然语言处理（NLP）是研究怎样让计算机处理人类语言的技术领域，包括切分词语、识别实体、判断情感、翻译、检索和生成文本等任务。大模型是它目前最主要的成果。对做 GEO 的人，AI 读你的网页、理解用户的问题、写出回答，每一步都是一项 NLP 任务。",
       "url": "https://geoxuexi.cn/glossary/nlp/"
+    },
+    {
+      "slug": "natural-language-inference",
+      "name": "自然语言推理（文本蕴含）",
+      "en": "Natural Language Inference",
+      "aliases": [
+        "NLI",
+        "文本蕴含",
+        "蕴含识别",
+        "文本蕴含识别",
+        "Textual Entailment",
+        "RTE",
+        "SNLI"
+      ],
+      "domain": "ai",
+      "category": "AI 怎么回答",
+      "level": "adv",
+      "kind": "sourced",
+      "definition": "自然语言推理是给模型两句话，让它判断前一句能否推出后一句，结果分为蕴含、矛盾、中立三类，也叫文本蕴含识别。2015 年 8 月发布的 SNLI 数据集有 57 万对人工标注的句子。研究者用它来自动检查 AI 回答里的每句话有没有被所引的资料支持。",
+      "url": "https://geoxuexi.cn/glossary/natural-language-inference/"
     },
     {
       "slug": "mmr",
